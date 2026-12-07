@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning AI: 5 things in AI, 2 minutes</title>
+<meta name="description" content="A daily AI brief. Five things that happened, why they matter, in two minutes.">
+<link rel="canonical" href="https://themorningai.com/">
+<style>
+  :root { --ink:#1d1b19; --paper:#fbf7f0; --accent:#e8590c; --muted:#6b645c; --line:#e6dfd3; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { max-width:680px; margin:0 auto; padding:0 20px; }
+  header { padding:32px 0 20px; border-bottom:3px solid var(--ink); }
+  .brand { font:800 28px/1 system-ui, sans-serif; letter-spacing:-.5px; }
+  .brand span { color:var(--accent); }
+  .tag { color:var(--muted); font:15px system-ui, sans-serif; margin-top:6px; }
+  .date { font:600 13px system-ui, sans-serif; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:28px 0 4px; }
+  h1 { font:800 30px/1.2 system-ui, sans-serif; margin:0 0 20px; }
+  .item { padding:18px 0; border-bottom:1px solid var(--line); }
+  .item h2 { font:700 20px/1.3 system-ui, sans-serif; margin:0 0 6px; }
+  .item p { margin:0 0 6px; }
+  .why { color:var(--muted); font-size:16px; }
+  .src { font:14px system-ui, sans-serif; }
+  a { color:var(--accent); }
+  .box { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:22px 0; }
+  .box b { font-family:system-ui, sans-serif; }
+  .cta { background:var(--ink); color:#fff; border-radius:12px; padding:26px 22px; margin:34px 0; text-align:center; }
+  .cta h3 { font:800 22px system-ui, sans-serif; margin:0 0 6px; }
+  .cta p { margin:0 0 16px; color:#d8d2c8; font-size:16px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font:700 16px system-ui, sans-serif; padding:12px 22px; border-radius:8px; }
+  .sample { background:#fff3e0; border:1px dashed var(--accent); color:#7a3a05; font:14px system-ui, sans-serif; padding:8px 12px; border-radius:8px; margin:20px 0 0; }
+  nav.archive { font:15px system-ui, sans-serif; margin:10px 0 30px; }
+  footer { border-top:1px solid var(--line); padding:20px 0 40px; color:var(--muted); font:14px system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">The Morning <span>AI</span></div>
+    <div class="tag">Five things in AI. Two minutes. Before your coffee gets cold.</div>
+  </header>
+
+  <main>
+    <div class="sample">Layout preview. Real issues replace this block each morning.</div>
+
+    <div class="date" id="issue-date">Today's issue</div>
+    <h1>The five things worth knowing</h1>
+
+    <!-- ISSUE:START -->
+    <div class="item">
+      <h2>1. Headline in plain words</h2>
+      <p>One sentence on what happened.</p>
+      <p class="why"><b>Why it matters:</b> one sentence on what it means for you.</p>
+      <div class="src"><a href="#">Source</a></div>
+    </div>
+    <div class="item">
+      <h2>2. Headline in plain words</h2>
+      <p>One sentence on what happened.</p>
+      <p class="why"><b>Why it matters:</b> one sentence on what it means for you.</p>
+      <div class="src"><a href="#">Source</a></div>
+    </div>
+    <div class="item">
+      <h2>3. Headline in plain words</h2>
+      <p>One sentence on what happened.</p>
+      <p class="why"><b>Why it matters:</b> one sentence on what it means for you.</p>
+      <div class="src"><a href="#">Source</a></div>
+    </div>
+    <div class="item">
+      <h2>4. Headline in plain words</h2>
+      <p>One sentence on what happened.</p>
+      <p class="why"><b>Why it matters:</b> one sentence on what it means for you.</p>
+      <div class="src"><a href="#">Source</a></div>
+    </div>
+    <div class="item">
+      <h2>5. Headline in plain words</h2>
+      <p>One sentence on what happened.</p>
+      <p class="why"><b>Why it matters:</b> one sentence on what it means for you.</p>
+      <div class="src"><a href="#">Source</a></div>
+    </div>
+    <div class="box"><b>Worth a click:</b> one longer read, one line on why.</div>
+    <div class="box"><b>Number of the day:</b> one stat, one line of context.</div>
+    <!-- ISSUE:END -->
+
+    <div class="cta">
+      <h3>Get it in your inbox</h3>
+      <p>Same five things, delivered every morning. Free.</p>
+      <!-- Replace href with your Beehiiv subscribe URL -->
+      <a class="btn" href="https://tooproductive.com/subscribe">Subscribe</a>
+    </div>
+
+    <nav class="archive"><a href="archive/">Past issues</a></nav>
+  </main>
+
+  <footer>
+    The Morning AI is an independent daily AI brief. Summaries are written with AI assistance and link to their sources. Always check the source before you rely on it.
+  </footer>
+</div>
+<script>
+  var d = new Date();
+  document.getElementById('issue-date').textContent =
+    d.toLocaleDateString('en-GB', { weekday:'long', day:'numeric', month:'long', year:'numeric' });
+</script>
+</body>
+</html>
