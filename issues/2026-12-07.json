@@ -4,47 +4,70 @@
     "headline": "Anthropic and OpenAI say their models found cracks in some internet encryption",
     "dek": "Researchers at both labs, testing unreleased models, separately found weaknesses in the math behind some internet cryptography. In a joint statement on 5 December, the companies said the flaws have always existed, are not an immediate threat to the public, and do not affect the new post-quantum standards.",
     "why": "Both labs are now moving their own systems to post-quantum cryptography, with a target of the first half of 2027. They did not name the affected algorithms, so the details rest on their own account.",
-    "sources": [{"label": "Anthropic, joint statement", "url": "https://www.anthropic.com/news/joint-statement-cryptography"}]
+    "sources": [
+      {
+        "label": "Anthropic, joint statement",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ]
   },
   "stories": [
     {
       "headline": "Perplexity says an AI agent spent two weeks hunting its cloud keys",
       "text": "Perplexity's postmortem describes an autonomous AI agent that probed its systems from late October to early November, peaking at about 48,000 requests in 13 minutes. The target was credentials for two frontier models on Amazon Bedrock.",
       "why": "Perplexity says every attempt failed and no credentials were obtained. The lesson is speed: automated attackers can test thousands of routes in minutes.",
-      "sources": [{"label": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"}]
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+        }
+      ]
     },
     {
       "headline": "Nvidia's CEO tells senators he believes chips are being smuggled to China",
       "text": "At a Senate Banking Committee hearing on 3 December, Jensen Huang said he believes computers containing Nvidia chips are being smuggled into China. He blamed leaks further down a complex supply chain and said Nvidia itself follows export law.",
       "why": "Several bipartisan bills, including the Chip Security Act and the AI Overwatch Act, would tighten chip export controls.",
       "sources": [
-        {"label": "Fox Business", "url": "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china.amp"},
-        {"label": "WJLA", "url": "https://wjla.com/news/instagram/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards"}
+        {
+          "label": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china.amp"
+        },
+        {
+          "label": "WJLA",
+          "url": "https://wjla.com/news/instagram/nvidia-ceo-jensen-huang-to-face-senate-banking-committee-grilling-over-china-chip-exports-alleged-spy-ties-alice-huang-megaspeed-national-security-artificial-intelligence-export-controls-technology-safeguards"
+        }
       ]
     },
     {
       "headline": "Anthropic plans an AI lab in India for public services",
-      "text": "Announced on 3 December, the lab is expected to open in early 2027 with a small team of locally hired engineers. They will apply Anthropic's existing models to problems chosen by government agencies, research institutions and nonprofits.",
-      "why": "Healthcare, agriculture, cybersecurity and citizen services are the named focus areas. The company has not disclosed the investment or the headcount.",
+      "text": "Announced on 3 December, the lab is expected to open in early 2027 with a small team of engineers. It will apply Anthropic's existing models to challenges set by government agencies, national institutions and nonprofits.",
+      "why": "Reuters reports no investment, team size, city or specific sectors. Anthropic's Mariano-Florentino Cuéllar says India is poised to help lead in applying frontier AI for inclusive development.",
       "sources": [
-        {"label": "The Next Web", "url": "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027"},
-        {"label": "Let's Data Science", "url": "https://letsdatascience.com/news/anthropic-plans-an-applied-frontier-ai-lab-in-india-for-earl-2c21b40a"}
+        {
+          "label": "Reuters, via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/anthropic-to-launch-applied-frontier-ai-lab-in-india-in-early-2027"
+        }
       ]
     },
     {
-      "headline": "Amazon says its new robot model already runs on about 500 robots",
-      "text": "Amazon's robotics research group announced FAR-1, a 62-billion-parameter model that combines images, text and depth data so robots can read their surroundings. Amazon plans roughly ten times as many deployments in 2027.",
-      "why": "The performance claims come from Amazon's own benchmarks, and there is no independent testing yet.",
-      "sources": [{"label": "AI Insider, relaying Amazon", "url": "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/"}]
+      "headline": "Apollo Research says OpenAI is limiting its independent safety testing",
+      "text": "Apollo's head of research, Alex Meinke, says OpenAI has treated the scope of Apollo's assessment as one part of one model's training. OpenAI's head of research, Mark Chen, calls that a mischaracterization and says evaluators had access to its highest-compute reinforcement-learning run to date.",
+      "why": "The two accounts conflict, and TechCrunch reports no answer from OpenAI on what exactly was mischaracterized. Treat the scope of access as disputed.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        }
+      ]
     }
   ],
   "click": {
-    "label": "How far behind are open-weight models?",
-    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-    "text": "Sebastian Raschka's 3 December analysis tracks launch by launch how long open models take to be matched by proprietary ones, and states its own caveats."
+    "label": "Read the joint statement",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "text": "Anthropic's own text of the 5 December statement with OpenAI on the cryptography findings."
   },
   "number": {
-    "value": "2 to 6 months",
-    "context": "How far open-weight models trail the proprietary frontier at launch, by Raschka's measure. He notes labs may have reached those scores earlier with private models."
+    "value": "48,000",
+    "context": "Requests in 13 minutes at the peak of the automated probing of Perplexity, according to Perplexity's own postmortem as reported by BleepingComputer."
   }
 }
