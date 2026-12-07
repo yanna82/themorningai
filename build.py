@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""Render The Morning AI from issues/*.json.
+
+Usage: python3 build.py
+Writes: index.html (latest issue), issues/YYYY-MM-DD.html (one per issue), archive/index.html.
+No dependencies beyond the Python standard library.
+"""
+import json, glob, os, html, datetime
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+CSS = open(os.path.join(ROOT, "template.css"), encoding="utf-8").read()
+TAGLINE = "Everything in AI worth knowing before your coffee gets cold."
+DISCLAIMER = ("The Morning AI is an independent daily AI brief. Summaries are written with AI assistance "
+              "and link to their sources. Always check the source before you rely on it.")
+
+
+def e(s):
+    return html.escape(str(s), quote=True)
+
+
+def long_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return d.strftime("%A, ") + str(d.day) + d.strftime(" %B %Y")
+
+
+def sources_html(sources):
+    links = " &middot; ".join(
+        '<a href="%s" rel="noopener">%s</a>' % (e(s["url"]), e(s["label"])) for s in sources)
+    return '<div class="src">Source: %s</div>' % links
+
+
+def why_html(text):
+    return '<div class="why"><b>Why it matters</b>%s</div>' % e(text)
+
+
+def page(issue, base):
+    """base is the relative path back to the site root ('' for index, '../' for issues/)."""
+    lead = issue["lead"]
+    out = []
+    out.append('<article class="lead">\n<div class="kicker">Top story</div>\n<h2>%s</h2>\n<p class="dek">%s</p>\n%s\n%s\n</article>'
+               % (e(lead["headline"]), e(lead["dek"]), why_html(lead["why"]), sources_html(lead["sources"])))
+    cards = []
+    for i, s in enumerate(issue["stories"], start=2):
+        cards.append('<article class="story">\n<div class="kicker">%02d</div>\n<h3>%s</h3>\n<p>%s</p>\n%s\n%s\n</article>'
+                     % (i, e(s["headline"]), e(s["text"]), why_html(s["why"]), sources_html(s["sources"])))
+    out.append('<section class="grid">\n%s\n</section>' % "\n".join(cards))
+    c, n = issue["click"], issue["number"]
+    out.append('<section class="extras">\n<div class="extra">\n<h4>Worth a click</h4>\n<p><a href="%s" rel="noopener">%s</a>. %s</p>\n</div>\n'
+               '<div class="extra">\n<h4>Number of the day</h4>\n<div class="big">%s</div>\n<p>%s</p>\n</div>\n</section>'
+               % (e(c["url"]), e(c["label"]), e(c["text"]), e(n["value"]), e(n["context"])))
+    body = "\n".join(out)
+    title = "The Morning AI: " + lead["headline"]
+    desc = lead["dek"][:155]
+    return """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%(title)s</title>
+<meta name="description" content="%(desc)s">
+<link rel="canonical" href="https://themorningai.com/%(canon)s">
+<style>
+%(css)s</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>%(date)s</span><span>Five stories. Two minutes.</span></div>
+  <header class="masthead">
+    <h1><a href="%(base)s./" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>%(tag)s</p>
+  </header>
+  <main>
+%(body)s
+    <div class="coming">A new issue every morning. Bookmark this page.</div>
+    <nav class="archive"><a href="%(base)sarchive/">Past issues</a></nav>
+  </main>
+  <footer>%(disc)s</footer>
+</div>
+</body>
+</html>
+""" % dict(title=e(title), desc=e(desc), canon=("" if base == "" else "issues/%s.html" % issue["date"]),
+           css=CSS, date=e(long_date(issue["date"])), base=base, tag=e(TAGLINE), body=body, disc=e(DISCLAIMER))
+
+
+def archive(issues):
+    items = "\n".join(
+        '<li><a href="../issues/%s.html"><span class="d">%s</span> %s</a></li>'
+        % (i["date"], e(long_date(i["date"])), e(i["lead"]["headline"])) for i in issues)
+    return """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Past issues | The Morning AI</title>
+<style>
+%(css)s
+  ul.list { list-style:none; padding:0; margin:24px 0; }
+  ul.list li { padding:14px 0; border-bottom:1px solid var(--line); }
+  ul.list a { color:var(--ink); text-decoration:none; font:700 20px/1.3 Georgia, serif; }
+  ul.list a:hover { color:var(--accent); }
+  ul.list .d { display:block; font:600 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <h1><a href="../" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Past issues</p>
+  </header>
+  <main><ul class="list">
+%(items)s
+  </ul></main>
+  <footer>%(disc)s</footer>
+</div>
+</body>
+</html>
+""" % dict(css=CSS, items=items, disc=e(DISCLAIMER))
+
+
+def main():
+    issues = []
+    for p in sorted(glob.glob(os.path.join(ROOT, "issues", "*.json")), reverse=True):
+        issues.append(json.load(open(p, encoding="utf-8")))
+    if not issues:
+        raise SystemExit("no issues found")
+    for i in issues:
+        open(os.path.join(ROOT, "issues", i["date"] + ".html"), "w", encoding="utf-8").write(page(i, "../"))
+    open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(page(issues[0], ""))
+    os.makedirs(os.path.join(ROOT, "archive"), exist_ok=True)
+    open(os.path.join(ROOT, "archive", "index.html"), "w", encoding="utf-8").write(archive(issues))
+    print("built %d issue(s); latest %s" % (len(issues), issues[0]["date"]))
+
+
+if __name__ == "__main__":
+    main()
