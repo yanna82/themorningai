@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-08",
+  "lead": {
+    "headline": "Nvidia and other AI stocks pull Wall Street lower",
+    "dek": "On 7 December the Nasdaq fell 1.5% and the S&P 500 fell 1%, according to AP. Nvidia lost 5.7% and Micron 6.7%. AP points to Nvidia's delayed quarterly report, continued scrutiny of CEO Jensen Huang, and growing doubt that AI will earn enough to justify the heavy spending.",
+    "why": "The question for investors is whether the money going into AI will pay off. Not all of the drop was about AI: Tesla fell more than 10% after ending merger talks with SpaceX.",
+    "sources": [
+      {
+        "label": "AP, via Yahoo Finance",
+        "url": "https://ca.finance.yahoo.com/news/asian-shares-mostly-decline-caution-064121977.html"
+      },
+      {
+        "label": "AFP, via Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "headline": "US Attorney General says he has no evidence Nvidia broke criminal law",
+      "text": "Todd Blanche said on Sunday news shows on 6 December that the Justice Department has no evidence Nvidia is violating criminal laws. He said the department has several investigations into how companies get servers to China.",
+      "why": "This is new since Huang's testimony to Congress. Not everyone agrees: TechCrunch reports that Senator Elizabeth Warren has suggested Huang lied to Congress and should be prosecuted.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI asks courts to dismiss lawsuits over the Tumbler Ridge school shooting",
+      "text": "In filings on 7 December, OpenAI argued it had no legal duty to alert police about the shooter's use of ChatGPT. Days earlier, a federal judge ruled that parts of the lawsuits quoting those chats can be made public, with limited redactions.",
+      "why": "The cases could test what an AI company must do when it sees warning signs. Families accuse OpenAI of negligence and of aiding the shooter. OpenAI says they quote the chats selectively. No court has ruled on the claims.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+        }
+      ]
+    },
+    {
+      "headline": "American Bar Association website stays down after what it calls AI-powered attacks",
+      "text": "The group took its site offline on 24 November, citing a high volume of AI-powered malicious activity. BleepingComputer reports that it has given no date for its return and that online membership renewals are disrupted.",
+      "why": "The ABA has not said how AI was used or whether its systems were breached. It denies receiving a ransom demand.",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack"
+        }
+      ]
+    },
+    {
+      "headline": "Cohere releases a new open transcription model and a small version",
+      "text": "Launched on 7 December, Transcribe 2 turns speech into text and now adds word-level timestamps and automatic language detection. A smaller Nano model, with 450 million parameters, can run on consumer devices.",
+      "why": "Running on your own device is an option for people who build dictation tools. Cohere says Transcribe 2 makes fewer errors than the last version and tops the open models on a Hugging Face leaderboard. Those are the company's claims.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        }
+      ]
+    }
+  ],
+  "click": {
+    "label": "Read the Justice Department's announcement",
+    "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+    "text": "Published on 3 December, it introduces guidance on how prosecutors will judge compliance programs at companies that build or use advanced AI."
+  },
+  "number": {
+    "value": "5.7%",
+    "context": "The fall in Nvidia's share price on 7 December, according to AP."
+  }
+}
