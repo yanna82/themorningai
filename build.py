@@ -33,6 +33,24 @@ def why_html(text):
     return '<div class="why"><b>Why it matters</b>%s</div>' % e(text)
 
 
+def tool_html(t):
+    meta = []
+    if t.get("good_for"):
+        meta.append("Good for: " + e(t["good_for"]))
+    if t.get("price"):
+        meta.append("Price: " + e(t["price"]))
+    meta = ('<p class="meta">%s</p>' % " &middot; ".join(meta)) if meta else ""
+    link = ('<p class="go"><a href="%s" rel="noopener">%s</a></p>'
+            % (e(t["url"]), e(t.get("label") or "Take a look"))) if t.get("url") else ""
+    return ('<section class="tool">\n<h4>Tool of the day</h4>\n<h3>%s</h3>\n<p>%s</p>\n%s\n%s\n%s\n</section>'
+            % (e(t["name"]), e(t["text"]), meta, link, sources_html(t["sources"])))
+
+
+def fact_html(f):
+    return ('<section class="fact">\n<h4>Small but true</h4>\n<p>%s</p>\n%s\n</section>'
+            % (e(f["text"]), sources_html(f["sources"])))
+
+
 def page(issue, base):
     """base is the relative path back to the site root ('' for index, '../' for issues/)."""
     lead = issue["lead"]
@@ -41,13 +59,18 @@ def page(issue, base):
                % (e(lead["headline"]), e(lead["dek"]), why_html(lead["why"]), sources_html(lead["sources"])))
     cards = []
     for i, s in enumerate(issue["stories"], start=2):
-        cards.append('<article class="story">\n<div class="kicker">%02d</div>\n<h3>%s</h3>\n<p>%s</p>\n%s\n%s\n</article>'
-                     % (i, e(s["headline"]), e(s["text"]), why_html(s["why"]), sources_html(s["sources"])))
+        kick = e(s["tag"]) if s.get("tag") else "%02d" % i
+        cards.append('<article class="story">\n<div class="kicker">%s</div>\n<h3>%s</h3>\n<p>%s</p>\n%s\n%s\n</article>'
+                     % (kick, e(s["headline"]), e(s["text"]), why_html(s["why"]), sources_html(s["sources"])))
     out.append('<section class="grid">\n%s\n</section>' % "\n".join(cards))
     c, n = issue["click"], issue["number"]
     out.append('<section class="extras">\n<div class="extra">\n<h4>Worth a click</h4>\n<p><a href="%s" rel="noopener">%s</a>. %s</p>\n</div>\n'
                '<div class="extra">\n<h4>Number of the day</h4>\n<div class="big">%s</div>\n<p>%s</p>\n</div>\n</section>'
                % (e(c["url"]), e(c["label"]), e(c["text"]), e(n["value"]), e(n["context"])))
+    if issue.get("tool"):
+        out.append(tool_html(issue["tool"]))
+    if issue.get("fact"):
+        out.append(fact_html(issue["fact"]))
     body = "\n".join(out)
     title = "The Morning AI: " + lead["headline"]
     desc = lead["dek"][:155]
@@ -61,6 +84,8 @@ def page(issue, base):
 <link rel="canonical" href="https://themorningai.com/%(canon)s">
 <style>
 %(css)s</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -100,6 +125,8 @@ def archive(issues):
   ul.list a:hover { color:var(--accent); }
   ul.list .d { display:block; font:600 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:2px; }
 </style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="wrap">
