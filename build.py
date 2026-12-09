@@ -29,6 +29,22 @@ def sources_html(sources):
     return '<div class="src">Source: %s</div>' % links
 
 
+def fig_html(img, base):
+    """Optional image: {"src": "images/x.jpg", "alt": "...", "credit": "Name / Unsplash", "credit_url": "...", "license": "Unsplash License", "ai": false}"""
+    if not img:
+        return ""
+    credit = e(img.get("credit", ""))
+    if img.get("credit_url"):
+        credit = '<a href="%s" rel="noopener">%s</a>' % (e(img["credit_url"]), credit)
+    bits = [credit] if credit else []
+    if img.get("license"):
+        bits.append(e(img["license"]))
+    if img.get("ai"):
+        bits.append("AI-generated illustration")
+    return ('<figure class="pic"><img src="%s%s" alt="%s" loading="lazy"><figcaption>%s</figcaption></figure>'
+            % (base, e(img["src"]), e(img.get("alt", "")), " &middot; ".join(bits)))
+
+
 def why_html(text):
     return '<div class="why"><b>Why it matters</b>%s</div>' % e(text)
 
@@ -55,13 +71,13 @@ def page(issue, base):
     """base is the relative path back to the site root ('' for index, '../' for issues/)."""
     lead = issue["lead"]
     out = []
-    out.append('<article class="lead">\n<div class="kicker">Top story</div>\n<h2>%s</h2>\n<p class="dek">%s</p>\n%s\n%s\n</article>'
-               % (e(lead["headline"]), e(lead["dek"]), why_html(lead["why"]), sources_html(lead["sources"])))
+    out.append('<article class="lead">\n<div class="kicker">Top story</div>\n%s<h2>%s</h2>\n<p class="dek">%s</p>\n%s\n%s\n</article>'
+               % (fig_html(lead.get("image"), base), e(lead["headline"]), e(lead["dek"]), why_html(lead["why"]), sources_html(lead["sources"])))
     cards = []
     for i, s in enumerate(issue["stories"], start=2):
         kick = e(s["tag"]) if s.get("tag") else "%02d" % i
-        cards.append('<article class="story">\n<div class="kicker">%s</div>\n<h3>%s</h3>\n<p>%s</p>\n%s\n%s\n</article>'
-                     % (kick, e(s["headline"]), e(s["text"]), why_html(s["why"]), sources_html(s["sources"])))
+        cards.append('<article class="story">\n<div class="kicker">%s</div>\n%s<h3>%s</h3>\n<p>%s</p>\n%s\n%s\n</article>'
+                     % (kick, fig_html(s.get("image"), base), e(s["headline"]), e(s["text"]), why_html(s["why"]), sources_html(s["sources"])))
     out.append('<section class="grid">\n%s\n</section>' % "\n".join(cards))
     c, n = issue["click"], issue["number"]
     out.append('<section class="extras">\n<div class="extra">\n<h4>Worth a click</h4>\n<p><a href="%s" rel="noopener">%s</a>. %s</p>\n</div>\n'

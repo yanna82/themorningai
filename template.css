@@ -70,3 +70,7 @@
     .fact p { margin:0 auto; max-width:820px; }
     .coming, nav.archive { grid-column:1 / -1; }
   }
+  figure.pic { margin:0 0 14px; }
+  figure.pic img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; background:#e8e0d0; }
+  figure.pic figcaption { font:12px/1.4 system-ui, sans-serif; color:var(--muted); margin-top:5px; }
+  figure.pic figcaption a { color:var(--muted); }
