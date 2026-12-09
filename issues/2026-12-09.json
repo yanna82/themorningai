@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-09",
+  "lead": {
+    "headline": "Microsoft asks Congress for the power to stop dangerous AI releases",
+    "dek": "In a blog post on 8 December, Microsoft president Brad Smith set out a five-step plan and urged Congress to pass broad AI safety legislation in the first half of 2027. It includes government testing of the most advanced models, legal authority to halt or delay their release, and limits on the most dangerous uses, such as private AI built to break encryption.",
+    "why": "One of the biggest sellers of AI is asking for a brake on its own industry. Smith also writes that AI agents are beginning to talk to each other in a language humans do not understand, but the post gives no examples or studies to back that up. Nothing changes for your apps until Congress acts, and it has not yet.",
+    "sources": [
+      {
+        "label": "Microsoft",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Scams and security",
+      "headline": "TeamViewer tells users to update now",
+      "text": "On 8 December TeamViewer urged customers to install a fix for a serious flaw that could let an attacker view a device remotely without a password, TechCrunch reports. The company says it has no sign anyone has used it yet, and has added protections on its own servers in the meantime.",
+      "why": "If you or a relative use TeamViewer so someone can help with a computer, update it today. TeamViewer says its server changes do not replace the update, and that until a device is updated, the app and its services should be stopped.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+        }
+      ]
+    },
+    {
+      "tag": "Everyday apps",
+      "headline": "Google's new image model lets you edit one thing in a photo and leave the rest alone",
+      "text": "Google released Nano Banana 3 on 8 December in the Gemini app and Google Search. In Gemini it can pick out separate objects in a picture so you can change one, save a custom style from your own reference images, and make transparent backgrounds for stickers and icons. In Search you can create an image, or upload one to edit through the plus menu or Google Lens.",
+      "why": "Quick photo fixes no longer need an editing app. It is for signed in users aged 18 and over, and limits depend on your subscription. Google says every image made or edited in Gemini carries an invisible SynthID watermark and Content Credentials, so it can be identified as AI later. The quality claims are Google's own.",
+      "sources": [
+        {
+          "label": "Google, Gemini app",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        },
+        {
+          "label": "Google, Search",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      ]
+    },
+    {
+      "tag": "Science and health",
+      "headline": "Mathematicians are split over a year of AI proofs",
+      "text": "CNN reports that Imperial College's Kevin Buzzard ran a 1 million pound project to turn the proof of Fermat's Last Theorem into code a computer can check, and that Anthropic's model did the same work in 11 days. An Anthropic employee says he used Claude to solve the Riemann Hypothesis; Buzzard told CNN he has no doubt the proof is correct, but no one fully understands it yet. Meanwhile more than 1,000 mathematicians have joined a new group pledging not to work with AI companies.",
+      "why": "Expect more headlines saying AI solved a famous problem. The useful question to ask is whether independent experts have checked the proof, which in maths, as Buzzard puts it, has rules like chess.",
+      "sources": [
+        {
+          "label": "CNN, via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/08/did-ai-kill-math-how-the-field-has-changed-forever/"
+        }
+      ]
+    },
+    {
+      "tag": "Creators and culture",
+      "headline": "Vevo is shutting down",
+      "text": "The music video company announced on 8 December that it will wind down, phasing out sales and video operations through the first quarter of 2027, TechCrunch reports. Vevo was set up in 2009 by Universal Music Group, Sony Music and Google.",
+      "why": "Your favourite videos are not going away: artists' music videos stay available on their official YouTube channels. You may just stop seeing the Vevo name on them. The company did not give a reason.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "Have I Been Pwned",
+    "text": "Type in your email address and it tells you which known data breaches it has turned up in. Notify Me sends you an alert if it appears in a future one, and a separate Passwords check covers leaked passwords. The site tracks 1,060 breached websites and more than 18 billion breached accounts, and its FAQ says searches are not logged.",
+    "good_for": "Anyone wondering which passwords to change first",
+    "price": "Free to check your email. Subscriptions are for organisations searching larger domains",
+    "url": "https://haveibeenpwned.com/",
+    "label": "Check your email",
+    "sources": [
+      {
+        "label": "Have I Been Pwned",
+        "url": "https://haveibeenpwned.com/"
+      },
+      {
+        "label": "Have I Been Pwned FAQ",
+        "url": "https://haveibeenpwned.com/faqs"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The first webcam was pointed at a coffee pot. Researchers at Cambridge University's computer lab pointed a camera at it in late 1991, and it went on the web in November 1993. When it was switched off in August 2001, the pot was sold on eBay to Spiegel Online for 3,350 pounds.",
+    "sources": [
+      {
+        "label": "University of Cambridge",
+        "url": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read the OECD report",
+    "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html",
+    "text": "Published on 30 November, it draws on surveys in 14 countries. Few firms say AI has played a major role in job cuts, but the OECD finds early career and low skilled workers face more risk, and workers remain worried about job security."
+  },
+  "number": {
+    "value": "36.9 billion dollars",
+    "context": "Raised by Asia Pacific borrowers for data centres in 2026 up to 2 December, up 45% on 2025 and the most since 2021, according to Dealogic data cited by Reuters."
+  }
+}

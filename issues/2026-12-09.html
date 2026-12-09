@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning AI: Microsoft asks Congress for the power to stop dangerous AI releases</title>
+<meta name="description" content="In a blog post on 8 December, Microsoft president Brad Smith set out a five-step plan and urged Congress to pass broad AI safety legislation in the first h">
+<link rel="canonical" href="https://themorningai.com/issues/2026-12-09.html">
+<style>
+  :root { --ink:#16140f; --paper:#faf6ee; --accent:#d9480f; --muted:#6b645c; --line:#d9d0c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  .sans { font-family:system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .topbar { display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid var(--ink); padding:10px 0; font:600 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  .masthead { text-align:center; padding:26px 0 14px; border-bottom:4px double var(--ink); }
+  .masthead h1 { margin:0; font:700 clamp(40px,8vw,72px)/1 Georgia, serif; letter-spacing:-1.5px; }
+  .masthead h1 em { color:var(--accent); font-style:normal; }
+  .masthead p { margin:10px 0 0; color:var(--muted); font:italic 17px Georgia, serif; }
+  .sample { background:#fff1de; border:1px dashed var(--accent); color:#7a3a05; font:13px system-ui, sans-serif; padding:8px 12px; margin:20px 0 0; text-align:center; }
+  .kicker { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .lead { padding:30px 0; border-bottom:1px solid var(--ink); }
+  .lead h2 { font:700 clamp(30px,5vw,46px)/1.12 Georgia, serif; margin:0 0 14px; letter-spacing:-.5px; }
+  .lead .dek { font-size:21px; line-height:1.5; color:#2c2924; margin:0 0 14px; max-width:720px; }
+  .why { border-left:3px solid var(--accent); padding:2px 0 2px 14px; color:#2c2924; font-size:17px; max-width:720px; }
+  .why b { font:700 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); display:block; }
+  .src { font:13px system-ui, sans-serif; margin-top:10px; }
+  .src a { color:var(--muted); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; }
+  .story { padding:24px 0; border-bottom:1px solid var(--line); }
+  .story:nth-child(odd) { padding-right:28px; border-right:1px solid var(--line); }
+  .story:nth-child(even) { padding-left:28px; }
+  .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
+  .story p { margin:0 0 8px; font-size:17px; }
+  .story .why { font-size:15px; }
+  .extras { display:grid; grid-template-columns:1fr 1fr; gap:0; border-top:4px double var(--ink); margin-top:30px; }
+  .extra { padding:22px 0; }
+  .extra:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .extra:last-child { padding-left:28px; }
+  .extra h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .extra .big { font:700 44px/1 Georgia, serif; margin:0 0 6px; }
+  .extra p { margin:0; font-size:16px; }
+  .tool { border:1px solid var(--ink); background:#fff; padding:22px 24px; margin:28px 0 0; }
+  .tool h4, .fact h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .tool h3 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
+  .tool p { margin:0 0 8px; font-size:17px; max-width:720px; }
+  .tool .meta { font:600 14px system-ui, sans-serif; color:var(--muted); }
+  .tool .go { font:600 15px system-ui, sans-serif; }
+  .fact { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0; margin:24px 0 0; }
+  .fact p { margin:0; font:italic 19px/1.5 Georgia, serif; max-width:760px; }
+  .coming { text-align:center; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:14px 0; margin:10px 0 0; font:italic 17px Georgia, serif; color:var(--muted); }
+  nav.archive { text-align:center; font:600 13px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; margin:18px 0 0; }
+  a { color:var(--accent); }
+  footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
+  @media (max-width:700px) {
+    .grid, .extras { grid-template-columns:1fr; }
+    .story:nth-child(odd), .story:nth-child(even), .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .topbar span:last-child { display:none; }
+  }
+</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>Wednesday, 9 December 2026</span><span>Five stories. Two minutes.</span></div>
+  <header class="masthead">
+    <h1><a href=".././" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Everything in AI worth knowing before your coffee gets cold.</p>
+  </header>
+  <main>
+<article class="lead">
+<div class="kicker">Top story</div>
+<h2>Microsoft asks Congress for the power to stop dangerous AI releases</h2>
+<p class="dek">In a blog post on 8 December, Microsoft president Brad Smith set out a five-step plan and urged Congress to pass broad AI safety legislation in the first half of 2027. It includes government testing of the most advanced models, legal authority to halt or delay their release, and limits on the most dangerous uses, such as private AI built to break encryption.</p>
+<div class="why"><b>Why it matters</b>One of the biggest sellers of AI is asking for a brake on its own industry. Smith also writes that AI agents are beginning to talk to each other in a language humans do not understand, but the post gives no examples or studies to back that up. Nothing changes for your apps until Congress acts, and it has not yet.</div>
+<div class="src">Source: <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" rel="noopener">Microsoft</a> &middot; <a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/" rel="noopener">TechCrunch</a></div>
+</article>
+<section class="grid">
+<article class="story">
+<div class="kicker">Scams and security</div>
+<h3>TeamViewer tells users to update now</h3>
+<p>On 8 December TeamViewer urged customers to install a fix for a serious flaw that could let an attacker view a device remotely without a password, TechCrunch reports. The company says it has no sign anyone has used it yet, and has added protections on its own servers in the meantime.</p>
+<div class="why"><b>Why it matters</b>If you or a relative use TeamViewer so someone can help with a computer, update it today. TeamViewer says its server changes do not replace the update, and that until a device is updated, the app and its services should be stopped.</div>
+<div class="src">Source: <a href="https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/" rel="noopener">TechCrunch</a></div>
+</article>
+<article class="story">
+<div class="kicker">Everyday apps</div>
+<h3>Google&#x27;s new image model lets you edit one thing in a photo and leave the rest alone</h3>
+<p>Google released Nano Banana 3 on 8 December in the Gemini app and Google Search. In Gemini it can pick out separate objects in a picture so you can change one, save a custom style from your own reference images, and make transparent backgrounds for stickers and icons. In Search you can create an image, or upload one to edit through the plus menu or Google Lens.</p>
+<div class="why"><b>Why it matters</b>Quick photo fixes no longer need an editing app. It is for signed in users aged 18 and over, and limits depend on your subscription. Google says every image made or edited in Gemini carries an invisible SynthID watermark and Content Credentials, so it can be identified as AI later. The quality claims are Google&#x27;s own.</div>
+<div class="src">Source: <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" rel="noopener">Google, Gemini app</a> &middot; <a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/" rel="noopener">Google, Search</a></div>
+</article>
+<article class="story">
+<div class="kicker">Science and health</div>
+<h3>Mathematicians are split over a year of AI proofs</h3>
+<p>CNN reports that Imperial College&#x27;s Kevin Buzzard ran a 1 million pound project to turn the proof of Fermat&#x27;s Last Theorem into code a computer can check, and that Anthropic&#x27;s model did the same work in 11 days. An Anthropic employee says he used Claude to solve the Riemann Hypothesis; Buzzard told CNN he has no doubt the proof is correct, but no one fully understands it yet. Meanwhile more than 1,000 mathematicians have joined a new group pledging not to work with AI companies.</p>
+<div class="why"><b>Why it matters</b>Expect more headlines saying AI solved a famous problem. The useful question to ask is whether independent experts have checked the proof, which in maths, as Buzzard puts it, has rules like chess.</div>
+<div class="src">Source: <a href="https://www.cp24.com/news/world/2026/12/08/did-ai-kill-math-how-the-field-has-changed-forever/" rel="noopener">CNN, via CP24</a></div>
+</article>
+<article class="story">
+<div class="kicker">Creators and culture</div>
+<h3>Vevo is shutting down</h3>
+<p>The music video company announced on 8 December that it will wind down, phasing out sales and video operations through the first quarter of 2027, TechCrunch reports. Vevo was set up in 2009 by Universal Music Group, Sony Music and Google.</p>
+<div class="why"><b>Why it matters</b>Your favourite videos are not going away: artists&#x27; music videos stay available on their official YouTube channels. You may just stop seeing the Vevo name on them. The company did not give a reason.</div>
+<div class="src">Source: <a href="https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/" rel="noopener">TechCrunch</a></div>
+</article>
+</section>
+<section class="extras">
+<div class="extra">
+<h4>Worth a click</h4>
+<p><a href="https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html" rel="noopener">Read the OECD report</a>. Published on 30 November, it draws on surveys in 14 countries. Few firms say AI has played a major role in job cuts, but the OECD finds early career and low skilled workers face more risk, and workers remain worried about job security.</p>
+</div>
+<div class="extra">
+<h4>Number of the day</h4>
+<div class="big">36.9 billion dollars</div>
+<p>Raised by Asia Pacific borrowers for data centres in 2026 up to 2 December, up 45% on 2025 and the most since 2021, according to Dealogic data cited by Reuters.</p>
+</div>
+</section>
+<section class="tool">
+<h4>Tool of the day</h4>
+<h3>Have I Been Pwned</h3>
+<p>Type in your email address and it tells you which known data breaches it has turned up in. Notify Me sends you an alert if it appears in a future one, and a separate Passwords check covers leaked passwords. The site tracks 1,060 breached websites and more than 18 billion breached accounts, and its FAQ says searches are not logged.</p>
+<p class="meta">Good for: Anyone wondering which passwords to change first &middot; Price: Free to check your email. Subscriptions are for organisations searching larger domains</p>
+<p class="go"><a href="https://haveibeenpwned.com/" rel="noopener">Check your email</a></p>
+<div class="src">Source: <a href="https://haveibeenpwned.com/" rel="noopener">Have I Been Pwned</a> &middot; <a href="https://haveibeenpwned.com/faqs" rel="noopener">Have I Been Pwned FAQ</a></div>
+</section>
+<section class="fact">
+<h4>Small but true</h4>
+<p>The first webcam was pointed at a coffee pot. Researchers at Cambridge University&#x27;s computer lab pointed a camera at it in late 1991, and it went on the web in November 1993. When it was switched off in August 2001, the pot was sold on eBay to Spiegel Online for 3,350 pounds.</p>
+<div class="src">Source: <a href="https://www.cl.cam.ac.uk/coffee/qsf/timeline.html" rel="noopener">University of Cambridge</a></div>
+</section>
+    <div class="coming">A new issue every morning. Bookmark this page.</div>
+    <nav class="archive"><a href="../archive/">Past issues</a></nav>
+  </main>
+  <footer>The Morning AI is an independent daily AI brief. Summaries are written with AI assistance and link to their sources. Always check the source before you rely on it.</footer>
+</div>
+</body>
+</html>
