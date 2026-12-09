@@ -103,6 +103,12 @@
   },
   "number": {
     "value": "36.9 billion dollars",
-    "context": "Raised by Asia Pacific borrowers for data centres in 2026 up to 2 December, up 45% on 2025 and the most since 2021, according to Dealogic data cited by Reuters."
+    "context": "Raised by Asia Pacific borrowers for data centres in 2026 up to 2 December, up 45% on 2025 and the most since 2021, according to Dealogic data cited by Reuters.",
+    "sources": [
+      {
+        "label": "Reuters, via Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782"
+      }
+    ]
   }
 }

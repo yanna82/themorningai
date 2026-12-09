@@ -65,8 +65,9 @@ def page(issue, base):
     out.append('<section class="grid">\n%s\n</section>' % "\n".join(cards))
     c, n = issue["click"], issue["number"]
     out.append('<section class="extras">\n<div class="extra">\n<h4>Worth a click</h4>\n<p><a href="%s" rel="noopener">%s</a>. %s</p>\n</div>\n'
-               '<div class="extra">\n<h4>Number of the day</h4>\n<div class="big">%s</div>\n<p>%s</p>\n</div>\n</section>'
-               % (e(c["url"]), e(c["label"]), e(c["text"]), e(n["value"]), e(n["context"])))
+               '<div class="extra">\n<h4>Number of the day</h4>\n<div class="big">%s</div>\n<p>%s</p>%s\n</div>\n</section>'
+               % (e(c["url"]), e(c["label"]), e(c["text"]), e(n["value"]), e(n["context"]),
+                  sources_html(n["sources"]) if n.get("sources") else ""))
     if issue.get("tool"):
         out.append(tool_html(issue["tool"]))
     if issue.get("fact"):
