@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning AI: ChatGPT will now warn, end chats and pause accounts over violent talk</title>
+<meta name="description" content="OpenAI said on 9 December that ChatGPT is adding in-chat warnings for people who seem fixated on violence against others. It can now end such a conversatio">
+<link rel="canonical" href="https://themorningai.com/issues/2026-12-10.html">
+<style>
+  :root { --ink:#16140f; --paper:#faf6ee; --accent:#d9480f; --muted:#6b645c; --line:#d9d0c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  .sans { font-family:system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .topbar { display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid var(--ink); padding:10px 0; font:600 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  .masthead { text-align:center; padding:26px 0 14px; border-bottom:4px double var(--ink); }
+  .masthead h1 { margin:0; font:700 clamp(40px,8vw,72px)/1 Georgia, serif; letter-spacing:-1.5px; }
+  .masthead h1 em { color:var(--accent); font-style:normal; }
+  .masthead p { margin:10px 0 0; color:var(--muted); font:italic 17px Georgia, serif; }
+  .sample { background:#fff1de; border:1px dashed var(--accent); color:#7a3a05; font:13px system-ui, sans-serif; padding:8px 12px; margin:20px 0 0; text-align:center; }
+  .kicker { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .lead { padding:30px 0; border-bottom:1px solid var(--ink); }
+  .lead h2 { font:700 clamp(30px,5vw,46px)/1.12 Georgia, serif; margin:0 0 14px; letter-spacing:-.5px; }
+  .lead .dek { font-size:21px; line-height:1.5; color:#2c2924; margin:0 0 14px; max-width:720px; }
+  .why { border-left:3px solid var(--accent); padding:2px 0 2px 14px; color:#2c2924; font-size:17px; max-width:720px; }
+  .why b { font:700 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); display:block; }
+  .src { font:13px system-ui, sans-serif; margin-top:10px; }
+  .src a { color:var(--muted); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; }
+  .story { padding:24px 0; border-bottom:1px solid var(--line); }
+  .story:nth-child(odd) { padding-right:28px; border-right:1px solid var(--line); }
+  .story:nth-child(even) { padding-left:28px; }
+  .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
+  .story p { margin:0 0 8px; font-size:17px; }
+  .story .why { font-size:15px; }
+  .extras { display:grid; grid-template-columns:1fr 1fr; gap:0; border-top:4px double var(--ink); margin-top:30px; }
+  .extra { padding:22px 0; }
+  .extra:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .extra:last-child { padding-left:28px; }
+  .extra h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .extra .big { font:700 44px/1 Georgia, serif; margin:0 0 6px; }
+  .extra p { margin:0; font-size:16px; }
+  .tool { border:1px solid var(--ink); background:#fff; padding:22px 24px; margin:28px 0 0; }
+  .tool h4, .fact h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .tool h3 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
+  .tool p { margin:0 0 8px; font-size:17px; max-width:720px; }
+  .tool .meta { font:600 14px system-ui, sans-serif; color:var(--muted); }
+  .tool .go { font:600 15px system-ui, sans-serif; }
+  .fact { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0; margin:24px 0 0; }
+  .fact p { margin:0; font:italic 19px/1.5 Georgia, serif; max-width:760px; }
+  .coming { text-align:center; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:14px 0; margin:10px 0 0; font:italic 17px Georgia, serif; color:var(--muted); }
+  nav.archive { text-align:center; font:600 13px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; margin:18px 0 0; }
+  a { color:var(--accent); }
+  footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
+  @media (max-width:700px) {
+    .grid, .extras { grid-template-columns:1fr; }
+    .story:nth-child(odd), .story:nth-child(even), .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .topbar span:last-child { display:none; }
+  }
+  @media (min-width:1000px) {
+    .wrap { max-width:1180px; }
+    main { display:grid; grid-template-columns:1fr 1fr 1fr; grid-template-areas:"lead lead s1" "s2 s3 s4" "tool click number" "fact fact fact"; }
+    .grid, .extras { display:contents; }
+    .lead { grid-area:lead; padding:28px 32px 28px 0; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); }
+    .lead h2 { font-size:clamp(38px,4vw,52px); }
+    .lead .dek, .lead .why { max-width:none; }
+    .story { padding:22px 26px; border-right:1px solid var(--line); border-bottom:1px solid var(--ink); }
+    .story h3 { font-size:21px; }
+    .story:nth-child(1) { grid-area:s1; padding:22px 0 22px 26px; border-right:0; }
+    .story:nth-child(2) { grid-area:s2; padding-left:0; }
+    .story:nth-child(3) { grid-area:s3; }
+    .story:nth-child(4) { grid-area:s4; padding-right:0; border-right:0; }
+    .tool { grid-area:tool; margin:0; border:0; border-right:1px solid var(--line); background:#f1eadb; padding:22px 24px; }
+    .tool h3 { font-size:24px; }
+    .extra { padding:22px 26px; }
+    .extra:first-child { grid-area:click; border-right:1px solid var(--line); }
+    .extra:last-child { grid-area:number; padding-right:0; border-right:0; }
+    .fact { grid-area:fact; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
+    .fact p { margin:0 auto; max-width:820px; }
+    .coming, nav.archive { grid-column:1 / -1; }
+  }
+  figure.pic { margin:0 0 14px; }
+  figure.pic img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; background:#e8e0d0; }
+  figure.pic figcaption { font:12px/1.4 system-ui, sans-serif; color:var(--muted); margin-top:5px; }
+  figure.pic figcaption a { color:var(--muted); }
+</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>Thursday, 10 December 2026</span><span>Five stories. Two minutes.</span></div>
+  <header class="masthead">
+    <h1><a href=".././" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Everything in AI worth knowing before your coffee gets cold.</p>
+  </header>
+  <main>
+<article class="lead">
+<div class="kicker">Top story</div>
+<h2>ChatGPT will now warn, end chats and pause accounts over violent talk</h2>
+<p class="dek">OpenAI said on 9 December that ChatGPT is adding in-chat warnings for people who seem fixated on violence against others. It can now end such a conversation for good, and may pause an account for 24 hours if the pattern carries on across chats. OpenAI built the system with Moonshot, a group that works on violence prevention.</p>
+<div class="why"><b>Why it matters</b>OpenAI says asking about violence in the news, or how to stay safe from it, should not trigger these steps on its own; the target is persistent, worrying interest. Parents with a linked teen account may be told if their teen&#x27;s chat is closed or the account is paused. OpenAI says accounts with the protections switched on sent 43% fewer messages signalling risk to others during the rollout, which is its own figure. The changes are arriving gradually.</div>
+<div class="src">Source: <a href="https://openai.com/index/violence-interventions-in-chatgpt/" rel="noopener">OpenAI</a></div>
+</article>
+<section class="grid">
+<article class="story">
+<div class="kicker">Scams and security</div>
+<h3>DoorDash breach exposed names, phone numbers and home addresses</h3>
+<p>Have I Been Pwned says the data stolen from DoorDash contains 273.9 million unique email addresses, along with names, phone numbers and delivery addresses, BleepingComputer reports. DoorDash disclosed on 3 December that attackers using AI tools had exploited a vulnerability it has not named.</p>
+<div class="why"><b>Why it matters</b>If you have ever ordered from DoorDash, expect scam texts and emails that know where you live. Passwords and payment cards were not taken, according to BleepingComputer, so the defence is suspicion: ignore unexpected delivery problem links and go to the app directly. More than half of the addresses had already turned up in earlier breaches.</div>
+<div class="src">Source: <a href="https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses" rel="noopener">BleepingComputer</a> &middot; <a href="https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/" rel="noopener">TechCrunch</a></div>
+</article>
+<article class="story">
+<div class="kicker">Rules and courts</div>
+<h3>The New York Times sues Musk&#x27;s AI company over Grok</h3>
+<p>The Times filed suit on the evening of 7 December, accusing SpaceXAI of training its Grok chatbot on Times journalism without permission, TechCrunch reports. The paper already has similar cases running against OpenAI, Microsoft and Perplexity.</p>
+<div class="why"><b>Why it matters</b>These cases will help decide whether chatbots have to pay for the news they summarise for you. The Times argues that if AI companies can copy reporting for free, newsrooms lose the money that pays for it. SpaceXAI had not responded when TechCrunch published.</div>
+<div class="src">Source: <a href="https://finance.yahoo.com/technology/ai/articles/york-times-sues-spacexai-allegedly-150122962.html" rel="noopener">TechCrunch, via Yahoo Finance</a></div>
+</article>
+<article class="story">
+<div class="kicker">Work and money</div>
+<h3>Only about half of eurozone workers who use AI say it helps</h3>
+<p>A European Central Bank survey released on 9 December found that 56% of workers who use AI on the job say it helps them get more done, and 47% say it improves the quality of their work, Reuters reports. The most common complaint was the time it takes to check and fix what the AI produces.</p>
+<div class="why"><b>Why it matters</b>If AI at work feels like extra proofreading, you have company. Most respondents expect no effect on pay in their sector over the next five years, though about a third think AI will push wages down.</div>
+<div class="src">Source: <a href="https://whbl.com/2026/12/09/only-half-of-euro-zone-workers-find-ai-useful-ecb-poll-shows/" rel="noopener">Reuters, via WHBL</a></div>
+</article>
+<article class="story">
+<div class="kicker">Creators and culture</div>
+<h3>Tidal starts deleting songs made entirely by AI</h3>
+<p>From 9 December, Tidal is removing tracks made wholly by generative AI, around 29 million of them, and expects to turn away 80,000 to 85,000 such songs a day, Engadget reports. Tidal says 43% of the tracks sent to it in the previous 90 days were flagged as AI generated.</p>
+<div class="why"><b>Why it matters</b>Subscribers should find less filler in search and recommendations. Tidal calls itself the first streaming service to ban such music outright and says 96% of AI songs never get a single play, both its own claims. It has not explained how it detects them.</div>
+<div class="src">Source: <a href="https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/" rel="noopener">Engadget</a></div>
+</article>
+</section>
+<section class="extras">
+<div class="extra">
+<h4>Worth a click</h4>
+<p><a href="https://openai.com/index/violence-interventions-in-chatgpt/" rel="noopener">Read OpenAI&#x27;s announcement</a>. OpenAI&#x27;s own 9 December account of the new ChatGPT warnings, chat endings and account pauses, including what does and does not trigger them.</p>
+</div>
+<div class="extra">
+<h4>Number of the day</h4>
+<div class="big">50 million</div>
+<p>AI-generated spam tracks Spotify says it removed from recommendations this year, on top of 75 million removed earlier, according to AFP. Spotify also announced about 400 job cuts on 9 December.</p><div class="src">Source: <a href="https://www.cp24.com/news/world/2026/12/09/spotify-to-lay-off-400-employees-more-cuts-possible-in-2027/" rel="noopener">AFP, via CP24</a></div>
+</div>
+</section>
+<section class="tool">
+<h4>Tool of the day</h4>
+<h3>Merlin Bird ID</h3>
+<p>Hold up your phone while a bird is singing and Sound ID names it as you listen. Photo ID works from a picture plus where you took it, and you can download a whole region&#x27;s birds to use offline. The Cornell Lab of Ornithology says Merlin covers about 11,000 species and that its photo identification is right around 98% of the time, which is the Lab&#x27;s own figure.</p>
+<p class="meta">Good for: Winter walks, curious kids, anyone with a bird feeder &middot; Price: Free</p>
+<p class="go"><a href="https://www.birds.cornell.edu/home/the-magic-of-merlin" rel="noopener">Meet Merlin</a></p>
+<div class="src">Source: <a href="https://www.birds.cornell.edu/home/the-magic-of-merlin" rel="noopener">Cornell Lab of Ornithology</a> &middot; <a href="https://apps.apple.com/us/app/-/id773457673" rel="noopener">Apple App Store</a></div>
+</section>
+<section class="fact">
+<h4>Small but true</h4>
+<p>The first thing ever sold on eBay was broken. Over Labor Day weekend in 1995, founder Pierre Omidyar listed a laser pointer that did not work even with new batteries, on a site then called AuctionWeb. It started at 1 dollar and sold for 14.83 dollars to a buyer named Mark Fraser.</p>
+<div class="src">Source: <a href="https://www.ebayinc.com/stories/news/meet-the-buyer-of-the-broken-laser-pointer/" rel="noopener">eBay</a> &middot; <a href="https://time.com/4018841/first-item-sold-listed-ebay/" rel="noopener">Time</a></div>
+</section>
+    <div class="coming">A new issue every morning. Bookmark this page.</div>
+    <nav class="archive"><a href="../archive/">Past issues</a></nav>
+  </main>
+  <footer>The Morning AI is an independent daily AI brief. Summaries are written with AI assistance and link to their sources. Always check the source before you rely on it.</footer>
+</div>
+</body>
+</html>

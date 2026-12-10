@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-10",
+  "lead": {
+    "headline": "ChatGPT will now warn, end chats and pause accounts over violent talk",
+    "dek": "OpenAI said on 9 December that ChatGPT is adding in-chat warnings for people who seem fixated on violence against others. It can now end such a conversation for good, and may pause an account for 24 hours if the pattern carries on across chats. OpenAI built the system with Moonshot, a group that works on violence prevention.",
+    "why": "OpenAI says asking about violence in the news, or how to stay safe from it, should not trigger these steps on its own; the target is persistent, worrying interest. Parents with a linked teen account may be told if their teen's chat is closed or the account is paused. OpenAI says accounts with the protections switched on sent 43% fewer messages signalling risk to others during the rollout, which is its own figure. The changes are arriving gradually.",
+    "sources": [
+      {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Scams and security",
+      "headline": "DoorDash breach exposed names, phone numbers and home addresses",
+      "text": "Have I Been Pwned says the data stolen from DoorDash contains 273.9 million unique email addresses, along with names, phone numbers and delivery addresses, BleepingComputer reports. DoorDash disclosed on 3 December that attackers using AI tools had exploited a vulnerability it has not named.",
+      "why": "If you have ever ordered from DoorDash, expect scam texts and emails that know where you live. Passwords and payment cards were not taken, according to BleepingComputer, so the defence is suspicion: ignore unexpected delivery problem links and go to the app directly. More than half of the addresses had already turned up in earlier breaches.",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+        }
+      ]
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "The New York Times sues Musk's AI company over Grok",
+      "text": "The Times filed suit on the evening of 7 December, accusing SpaceXAI of training its Grok chatbot on Times journalism without permission, TechCrunch reports. The paper already has similar cases running against OpenAI, Microsoft and Perplexity.",
+      "why": "These cases will help decide whether chatbots have to pay for the news they summarise for you. The Times argues that if AI companies can copy reporting for free, newsrooms lose the money that pays for it. SpaceXAI had not responded when TechCrunch published.",
+      "sources": [
+        {
+          "label": "TechCrunch, via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/york-times-sues-spacexai-allegedly-150122962.html"
+        }
+      ]
+    },
+    {
+      "tag": "Work and money",
+      "headline": "Only about half of eurozone workers who use AI say it helps",
+      "text": "A European Central Bank survey released on 9 December found that 56% of workers who use AI on the job say it helps them get more done, and 47% say it improves the quality of their work, Reuters reports. The most common complaint was the time it takes to check and fix what the AI produces.",
+      "why": "If AI at work feels like extra proofreading, you have company. Most respondents expect no effect on pay in their sector over the next five years, though about a third think AI will push wages down.",
+      "sources": [
+        {
+          "label": "Reuters, via WHBL",
+          "url": "https://whbl.com/2026/12/09/only-half-of-euro-zone-workers-find-ai-useful-ecb-poll-shows/"
+        }
+      ]
+    },
+    {
+      "tag": "Creators and culture",
+      "headline": "Tidal starts deleting songs made entirely by AI",
+      "text": "From 9 December, Tidal is removing tracks made wholly by generative AI, around 29 million of them, and expects to turn away 80,000 to 85,000 such songs a day, Engadget reports. Tidal says 43% of the tracks sent to it in the previous 90 days were flagged as AI generated.",
+      "why": "Subscribers should find less filler in search and recommendations. Tidal calls itself the first streaming service to ban such music outright and says 96% of AI songs never get a single play, both its own claims. It has not explained how it detects them.",
+      "sources": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "Merlin Bird ID",
+    "text": "Hold up your phone while a bird is singing and Sound ID names it as you listen. Photo ID works from a picture plus where you took it, and you can download a whole region's birds to use offline. The Cornell Lab of Ornithology says Merlin covers about 11,000 species and that its photo identification is right around 98% of the time, which is the Lab's own figure.",
+    "good_for": "Winter walks, curious kids, anyone with a bird feeder",
+    "price": "Free",
+    "url": "https://www.birds.cornell.edu/home/the-magic-of-merlin",
+    "label": "Meet Merlin",
+    "sources": [
+      {
+        "label": "Cornell Lab of Ornithology",
+        "url": "https://www.birds.cornell.edu/home/the-magic-of-merlin"
+      },
+      {
+        "label": "Apple App Store",
+        "url": "https://apps.apple.com/us/app/-/id773457673"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The first thing ever sold on eBay was broken. Over Labor Day weekend in 1995, founder Pierre Omidyar listed a laser pointer that did not work even with new batteries, on a site then called AuctionWeb. It started at 1 dollar and sold for 14.83 dollars to a buyer named Mark Fraser.",
+    "sources": [
+      {
+        "label": "eBay",
+        "url": "https://www.ebayinc.com/stories/news/meet-the-buyer-of-the-broken-laser-pointer/"
+      },
+      {
+        "label": "Time",
+        "url": "https://time.com/4018841/first-item-sold-listed-ebay/"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read OpenAI's announcement",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "text": "OpenAI's own 9 December account of the new ChatGPT warnings, chat endings and account pauses, including what does and does not trigger them."
+  },
+  "number": {
+    "value": "50 million",
+    "context": "AI-generated spam tracks Spotify says it removed from recommendations this year, on top of 75 million removed earlier, according to AFP. Spotify also announced about 400 job cuts on 9 December.",
+    "sources": [
+      {
+        "label": "AFP, via CP24",
+        "url": "https://www.cp24.com/news/world/2026/12/09/spotify-to-lay-off-400-employees-more-cuts-possible-in-2027/"
+      }
+    ]
+  }
+}
