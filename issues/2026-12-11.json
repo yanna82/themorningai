@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "lead": {
+    "headline": "Attacks knock state unemployment sites offline across the US",
+    "dek": "Cyberattacks have hit unemployment insurance systems in at least 17 US states, and at least seven took their claim portals offline, the Associated Press reported on 9 and 10 December. A state official told AP the attacks were AI-driven. The Labor Department's inspector general says it is investigating with federal and state partners.",
+    "why": "If you claim benefits in an affected state, use the phone line your state posts and expect delays; Texas and Wisconsin say claims are still being processed. States reported spikes in claims filed in the names of dead people and unusual changes to claimants' email and bank details, according to AP, so check that your own details have not been changed. If you get a benefits letter for a claim you never filed, someone is using your identity: report it to your state.",
+    "sources": [
+      {
+        "label": "AP, via ABC7 New York",
+        "url": "https://abc7ny.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/"
+      },
+      {
+        "label": "Engadget",
+        "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Rules and courts",
+      "headline": "A year into Australia's teen social media ban, fewer accounts but not less scrolling",
+      "text": "Australia's eSafety Commissioner published a six-month check on the under-16 ban on 10 December, a year after it took effect. Among 1,427 children aged 10 to 15, the share holding an account on a restricted platform fell from 49.3% to 42.3%, but reported use of those platforms in the previous four weeks did not change.",
+      "why": "Age limits are spreading, and this is the first hard evidence of what one does. The regulator found some good news: exposure to harmful content fell from 37.9% to 29.9%. But among children who kept an account, 44.8% said the platform had never asked them to check their age. Parents should not assume an app's age check is doing the job.",
+      "sources": [
+        {
+          "label": "eSafety Commissioner",
+          "url": "https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf"
+        }
+      ]
+    },
+    {
+      "tag": "Everyday apps and gadgets",
+      "headline": "Nothing's new earbuds have a meeting recorder in the case",
+      "text": "Nothing announced the Ear (note) on 8 December, at 199 dollars in the US. The charging case holds a microphone that Nothing says picks up voices up to 16 feet away, stores recordings, and passes them to its Essential app for transcripts and summaries.",
+      "why": "It is a note taker you would carry anyway, but check the fine print. The free plan covers 300 minutes of transcription a month, with paid plans for more. A light shows when the case is recording, and virtual calls get a spoken announcement. Nothing says it does not use the data for ad targeting but collects it to improve products unless you opt out in the app. It has not given a shipping date.",
+      "sources": [
+        {
+          "label": "Gizmodo",
+          "url": "https://gizmodo.com/nothing-ear-note-price-release-date-2000849852"
+        },
+        {
+          "label": "9to5Google",
+          "url": "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/"
+        }
+      ]
+    },
+    {
+      "tag": "Science and health",
+      "headline": "A PhD student and a chatbot spot a possible new dwarf planet",
+      "text": "Anthropic said on 8 December that University of Toronto PhD student Nolan Koblischke used its Claude model to comb old public telescope images and found a bright dwarf planet candidate beyond Neptune in just under five hours. An MIT team led by Te Han found the same object independently.",
+      "why": "Discoveries can still hide in data anyone can download, and AI makes the searching faster. The object is estimated at 700 to 900 kilometres across, about a third the width of Pluto, and the measurements have gone to the Minor Planet Center. Until that body confirms it, it stays a candidate. And no, it is not Planet Nine.",
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+        }
+      ]
+    },
+    {
+      "tag": "Chips, energy and data centres",
+      "headline": "A Republican senator wants a one-year freeze on new AI data centres",
+      "text": "Senator Josh Hawley of Missouri introduced the Moratorium on AI Data Centers Act on 9 December. It would pause building or upgrading AI data centres for a year, lifting the pause for a site only if it pays its own utility costs, pays landowners 150% of fair market value when land is seized, holds local hearings, discloses its subsidies and avoids secrecy agreements.",
+      "why": "The fight over data centres is now about your power bill. Hawley says families should get guarantees of no rate increases. A bill from one senator is a long way from law, but it shows power bills are now part of the argument in Washington.",
+      "sources": [
+        {
+          "label": "Office of Senator Hawley",
+          "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "IdentityTheft.gov",
+    "text": "The US Federal Trade Commission's site walks you through what happened, then produces an official identity theft report and a personal recovery plan with sample letters. The FTC lists it as the place to report an unemployment claim someone filed in your name, alongside telling your state and freezing your credit. It is a form, not a chatbot, which today feels like a feature.",
+    "good_for": "Anyone in the US whose details may have been misused",
+    "price": "Free (US only)",
+    "url": "https://www.consumer.ftc.gov/consumer-alerts/2026/02/got-letter-about-unemployment-benefits-you-didnt-file-thats-identity-theft",
+    "label": "Read the FTC's steps",
+    "sources": [
+      {
+        "label": "FTC",
+        "url": "https://www.consumer.ftc.gov/consumer-alerts/2026/02/got-letter-about-unemployment-benefits-you-didnt-file-thats-identity-theft"
+      },
+      {
+        "label": "US Department of Labor",
+        "url": "https://www.dol.gov/agencies/eta/uiidtheft"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The first emoji set had just 176 symbols, each drawn on a grid of 12 by 12 pixels. Shigetaka Kurita designed them for the Japanese carrier NTT DOCOMO, and they went out to phones and pagers in 1999. They are now in the permanent collection of New York's Museum of Modern Art.",
+    "sources": [
+      {
+        "label": "MoMA",
+        "url": "https://www.moma.org/collection/works/196070?locale=en"
+      },
+      {
+        "label": "CBS News",
+        "url": "https://www.cbsnews.com/news/original-emojis-now-at-the-museum-of-modern-art"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read eSafety's six-month report",
+    "url": "https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf",
+    "text": "The Australian regulator's own survey of 1,427 children and their parents, covering what changed after the under-16 ban and what stayed the same."
+  },
+  "number": {
+    "value": "8 gigawatts",
+    "context": "Planned size of Nscale's Monarch data centre campus in West Virginia, where the company paused construction this week while it seeks financing, TechCrunch reported on 10 December. Anthropic was due to use part of it.",
+    "sources": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      }
+    ]
+  }
+}

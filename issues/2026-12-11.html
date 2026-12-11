@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning AI: Attacks knock state unemployment sites offline across the US</title>
+<meta name="description" content="Cyberattacks have hit unemployment insurance systems in at least 17 US states, and at least seven took their claim portals offline, the Associated Press re">
+<link rel="canonical" href="https://themorningai.com/issues/2026-12-11.html">
+<style>
+  :root { --ink:#16140f; --paper:#faf6ee; --accent:#d9480f; --muted:#6b645c; --line:#d9d0c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  .sans { font-family:system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .topbar { display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid var(--ink); padding:10px 0; font:600 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  .masthead { text-align:center; padding:26px 0 14px; border-bottom:4px double var(--ink); }
+  .masthead h1 { margin:0; font:700 clamp(40px,8vw,72px)/1 Georgia, serif; letter-spacing:-1.5px; }
+  .masthead h1 em { color:var(--accent); font-style:normal; }
+  .masthead p { margin:10px 0 0; color:var(--muted); font:italic 17px Georgia, serif; }
+  .sample { background:#fff1de; border:1px dashed var(--accent); color:#7a3a05; font:13px system-ui, sans-serif; padding:8px 12px; margin:20px 0 0; text-align:center; }
+  .kicker { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .lead { padding:30px 0; border-bottom:1px solid var(--ink); }
+  .lead h2 { font:700 clamp(30px,5vw,46px)/1.12 Georgia, serif; margin:0 0 14px; letter-spacing:-.5px; }
+  .lead .dek { font-size:21px; line-height:1.5; color:#2c2924; margin:0 0 14px; max-width:720px; }
+  .why { border-left:3px solid var(--accent); padding:2px 0 2px 14px; color:#2c2924; font-size:17px; max-width:720px; }
+  .why b { font:700 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); display:block; }
+  .src { font:13px system-ui, sans-serif; margin-top:10px; }
+  .src a { color:var(--muted); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; }
+  .story { padding:24px 0; border-bottom:1px solid var(--line); }
+  .story:nth-child(odd) { padding-right:28px; border-right:1px solid var(--line); }
+  .story:nth-child(even) { padding-left:28px; }
+  .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
+  .story p { margin:0 0 8px; font-size:17px; }
+  .story .why { font-size:15px; }
+  .extras { display:grid; grid-template-columns:1fr 1fr; gap:0; border-top:4px double var(--ink); margin-top:30px; }
+  .extra { padding:22px 0; }
+  .extra:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .extra:last-child { padding-left:28px; }
+  .extra h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .extra .big { font:700 44px/1 Georgia, serif; margin:0 0 6px; }
+  .extra p { margin:0; font-size:16px; }
+  .tool { border:1px solid var(--ink); background:#fff; padding:22px 24px; margin:28px 0 0; }
+  .tool h4, .fact h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .tool h3 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
+  .tool p { margin:0 0 8px; font-size:17px; max-width:720px; }
+  .tool .meta { font:600 14px system-ui, sans-serif; color:var(--muted); }
+  .tool .go { font:600 15px system-ui, sans-serif; }
+  .fact { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0; margin:24px 0 0; }
+  .fact p { margin:0; font:italic 19px/1.5 Georgia, serif; max-width:760px; }
+  .coming { text-align:center; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:14px 0; margin:10px 0 0; font:italic 17px Georgia, serif; color:var(--muted); }
+  nav.archive { text-align:center; font:600 13px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; margin:18px 0 0; }
+  a { color:var(--accent); }
+  footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
+  @media (max-width:700px) {
+    .grid, .extras { grid-template-columns:1fr; }
+    .story:nth-child(odd), .story:nth-child(even), .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .topbar span:last-child { display:none; }
+  }
+  @media (min-width:1000px) {
+    .wrap { max-width:1180px; }
+    main { display:grid; grid-template-columns:1fr 1fr 1fr; grid-template-areas:"lead lead s1" "s2 s3 s4" "tool click number" "fact fact fact"; }
+    .grid, .extras { display:contents; }
+    .lead { grid-area:lead; padding:28px 32px 28px 0; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); }
+    .lead h2 { font-size:clamp(38px,4vw,52px); }
+    .lead .dek, .lead .why { max-width:none; }
+    .story { padding:22px 26px; border-right:1px solid var(--line); border-bottom:1px solid var(--ink); }
+    .story h3 { font-size:21px; }
+    .story:nth-child(1) { grid-area:s1; padding:22px 0 22px 26px; border-right:0; }
+    .story:nth-child(2) { grid-area:s2; padding-left:0; }
+    .story:nth-child(3) { grid-area:s3; }
+    .story:nth-child(4) { grid-area:s4; padding-right:0; border-right:0; }
+    .tool { grid-area:tool; margin:0; border:0; border-right:1px solid var(--line); background:#f1eadb; padding:22px 24px; }
+    .tool h3 { font-size:24px; }
+    .extra { padding:22px 26px; }
+    .extra:first-child { grid-area:click; border-right:1px solid var(--line); }
+    .extra:last-child { grid-area:number; padding-right:0; border-right:0; }
+    .fact { grid-area:fact; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
+    .fact p { margin:0 auto; max-width:820px; }
+    .coming, nav.archive { grid-column:1 / -1; }
+  }
+  figure.pic { margin:0 0 14px; }
+  figure.pic img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; background:#e8e0d0; }
+  figure.pic figcaption { font:12px/1.4 system-ui, sans-serif; color:var(--muted); margin-top:5px; }
+  figure.pic figcaption a { color:var(--muted); }
+</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>Friday, 11 December 2026</span><span>Five stories. Two minutes.</span></div>
+  <header class="masthead">
+    <h1><a href=".././" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Everything in AI worth knowing before your coffee gets cold.</p>
+  </header>
+  <main>
+<article class="lead">
+<div class="kicker">Top story</div>
+<h2>Attacks knock state unemployment sites offline across the US</h2>
+<p class="dek">Cyberattacks have hit unemployment insurance systems in at least 17 US states, and at least seven took their claim portals offline, the Associated Press reported on 9 and 10 December. A state official told AP the attacks were AI-driven. The Labor Department&#x27;s inspector general says it is investigating with federal and state partners.</p>
+<div class="why"><b>Why it matters</b>If you claim benefits in an affected state, use the phone line your state posts and expect delays; Texas and Wisconsin say claims are still being processed. States reported spikes in claims filed in the names of dead people and unusual changes to claimants&#x27; email and bank details, according to AP, so check that your own details have not been changed. If you get a benefits letter for a claim you never filed, someone is using your identity: report it to your state.</div>
+<div class="src">Source: <a href="https://abc7ny.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/" rel="noopener">AP, via ABC7 New York</a> &middot; <a href="https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/" rel="noopener">Engadget</a></div>
+</article>
+<section class="grid">
+<article class="story">
+<div class="kicker">Rules and courts</div>
+<h3>A year into Australia&#x27;s teen social media ban, fewer accounts but not less scrolling</h3>
+<p>Australia&#x27;s eSafety Commissioner published a six-month check on the under-16 ban on 10 December, a year after it took effect. Among 1,427 children aged 10 to 15, the share holding an account on a restricted platform fell from 49.3% to 42.3%, but reported use of those platforms in the previous four weeks did not change.</p>
+<div class="why"><b>Why it matters</b>Age limits are spreading, and this is the first hard evidence of what one does. The regulator found some good news: exposure to harmful content fell from 37.9% to 29.9%. But among children who kept an account, 44.8% said the platform had never asked them to check their age. Parents should not assume an app&#x27;s age check is doing the job.</div>
+<div class="src">Source: <a href="https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf" rel="noopener">eSafety Commissioner</a></div>
+</article>
+<article class="story">
+<div class="kicker">Everyday apps and gadgets</div>
+<h3>Nothing&#x27;s new earbuds have a meeting recorder in the case</h3>
+<p>Nothing announced the Ear (note) on 8 December, at 199 dollars in the US. The charging case holds a microphone that Nothing says picks up voices up to 16 feet away, stores recordings, and passes them to its Essential app for transcripts and summaries.</p>
+<div class="why"><b>Why it matters</b>It is a note taker you would carry anyway, but check the fine print. The free plan covers 300 minutes of transcription a month, with paid plans for more. A light shows when the case is recording, and virtual calls get a spoken announcement. Nothing says it does not use the data for ad targeting but collects it to improve products unless you opt out in the app. It has not given a shipping date.</div>
+<div class="src">Source: <a href="https://gizmodo.com/nothing-ear-note-price-release-date-2000849852" rel="noopener">Gizmodo</a> &middot; <a href="https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/" rel="noopener">9to5Google</a></div>
+</article>
+<article class="story">
+<div class="kicker">Science and health</div>
+<h3>A PhD student and a chatbot spot a possible new dwarf planet</h3>
+<p>Anthropic said on 8 December that University of Toronto PhD student Nolan Koblischke used its Claude model to comb old public telescope images and found a bright dwarf planet candidate beyond Neptune in just under five hours. An MIT team led by Te Han found the same object independently.</p>
+<div class="why"><b>Why it matters</b>Discoveries can still hide in data anyone can download, and AI makes the searching faster. The object is estimated at 700 to 900 kilometres across, about a third the width of Pluto, and the measurements have gone to the Minor Planet Center. Until that body confirms it, it stays a candidate. And no, it is not Planet Nine.</div>
+<div class="src">Source: <a href="https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data" rel="noopener">Anthropic</a></div>
+</article>
+<article class="story">
+<div class="kicker">Chips, energy and data centres</div>
+<h3>A Republican senator wants a one-year freeze on new AI data centres</h3>
+<p>Senator Josh Hawley of Missouri introduced the Moratorium on AI Data Centers Act on 9 December. It would pause building or upgrading AI data centres for a year, lifting the pause for a site only if it pays its own utility costs, pays landowners 150% of fair market value when land is seized, holds local hearings, discloses its subsidies and avoids secrecy agreements.</p>
+<div class="why"><b>Why it matters</b>The fight over data centres is now about your power bill. Hawley says families should get guarantees of no rate increases. A bill from one senator is a long way from law, but it shows power bills are now part of the argument in Washington.</div>
+<div class="src">Source: <a href="https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/" rel="noopener">Office of Senator Hawley</a></div>
+</article>
+</section>
+<section class="extras">
+<div class="extra">
+<h4>Worth a click</h4>
+<p><a href="https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf" rel="noopener">Read eSafety&#x27;s six-month report</a>. The Australian regulator&#x27;s own survey of 1,427 children and their parents, covering what changed after the under-16 ban and what stayed the same.</p>
+</div>
+<div class="extra">
+<h4>Number of the day</h4>
+<div class="big">8 gigawatts</div>
+<p>Planned size of Nscale&#x27;s Monarch data centre campus in West Virginia, where the company paused construction this week while it seeks financing, TechCrunch reported on 10 December. Anthropic was due to use part of it.</p><div class="src">Source: <a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" rel="noopener">TechCrunch</a></div>
+</div>
+</section>
+<section class="tool">
+<h4>Tool of the day</h4>
+<h3>IdentityTheft.gov</h3>
+<p>The US Federal Trade Commission&#x27;s site walks you through what happened, then produces an official identity theft report and a personal recovery plan with sample letters. The FTC lists it as the place to report an unemployment claim someone filed in your name, alongside telling your state and freezing your credit. It is a form, not a chatbot, which today feels like a feature.</p>
+<p class="meta">Good for: Anyone in the US whose details may have been misused &middot; Price: Free (US only)</p>
+<p class="go"><a href="https://www.consumer.ftc.gov/consumer-alerts/2026/02/got-letter-about-unemployment-benefits-you-didnt-file-thats-identity-theft" rel="noopener">Read the FTC&#x27;s steps</a></p>
+<div class="src">Source: <a href="https://www.consumer.ftc.gov/consumer-alerts/2026/02/got-letter-about-unemployment-benefits-you-didnt-file-thats-identity-theft" rel="noopener">FTC</a> &middot; <a href="https://www.dol.gov/agencies/eta/uiidtheft" rel="noopener">US Department of Labor</a></div>
+</section>
+<section class="fact">
+<h4>Small but true</h4>
+<p>The first emoji set had just 176 symbols, each drawn on a grid of 12 by 12 pixels. Shigetaka Kurita designed them for the Japanese carrier NTT DOCOMO, and they went out to phones and pagers in 1999. They are now in the permanent collection of New York&#x27;s Museum of Modern Art.</p>
+<div class="src">Source: <a href="https://www.moma.org/collection/works/196070?locale=en" rel="noopener">MoMA</a> &middot; <a href="https://www.cbsnews.com/news/original-emojis-now-at-the-museum-of-modern-art" rel="noopener">CBS News</a></div>
+</section>
+    <div class="coming">A new issue every morning. Bookmark this page.</div>
+    <nav class="archive"><a href="../archive/">Past issues</a></nav>
+  </main>
+  <footer>The Morning AI is an independent daily AI brief. Summaries are written with AI assistance and link to their sources. Always check the source before you rely on it.</footer>
+</div>
+</body>
+</html>
