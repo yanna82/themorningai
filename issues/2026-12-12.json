@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-12",
+  "lead": {
+    "headline": "Ryanair says a payment firm breach exposed 500,000 passengers' booking details",
+    "dek": "Ryanair said on 11 December that a breach at its payment provider APEXX exposed the names, contact details and booking references of about 500,000 passengers. The unauthorised access happened on or around 3 December, according to Ryanair's notices. The airline says no payment information was taken, and it has stopped sending payments through APEXX until the incident is resolved.",
+    "why": "A booking reference plus your name and email is exactly what a convincing fake 'problem with your flight' message needs. Ryanair warns of targeted phishing and says it will never ask for your full card number or security code by email, text or phone. For now, changes to names, dates, times and routes cannot be made online and go through customer service, so a link offering to 'fix' your booking deserves extra suspicion. Reuters reports that APEXX also counts Virgin Atlantic, Jet2, ASOS and TUI as clients.",
+    "sources": [
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+      },
+      {
+        "label": "Al Jazeera, with Reuters",
+        "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Work and money",
+      "headline": "An Anthropic co-founder is giving a share to nearly 20 million American kids",
+      "text": "Tom Brown, a co-founder of Anthropic, and his wife Michelle will give part of their Anthropic stock to every American child born from 2022 through 2026, TechCrunch reported on 11 December. Each child gets a share through a Trump Account, the tax-advantaged savings account for under-18s. TechCrunch puts the gift at about 2.4 billion dollars at that day's share price, roughly 8% of Brown's holding.",
+      "why": "If you have a child born in those years, a slice of an AI company may be headed their way. How the share reaches each child has not been spelled out yet, so watch for details on the Trump Account side. Kids generally have to keep donated shares for five years or through the year they turn 17, whichever ends first. Brown says this is just the start of their giving.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+        }
+      ]
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "Rocket Money to pay 27.5 million dollars over savings claims and hard cancellations",
+      "text": "The US Federal Trade Commission and five states said on 10 December that Rocket Money, the subscription-tracking app, will pay 27.5 million dollars to settle claims. The complaint says the app advertised average savings of over 700 dollars a year while its own data showed most users saved nothing, and that cancelling Premium could take as many as fifteen screens. The order still needs a judge's signature.",
+      "why": "An app that promises to cancel your subscriptions was, the FTC alleges, hard to cancel itself. The order would require Rocket Money to make cancelling easy and to get clear consent before charging. If you use it, check which paid tiers or auto-renewing services you are signed up for. The FTC has not said whether any of the money will go back to users.",
+      "sources": [
+        {
+          "label": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions"
+        }
+      ]
+    },
+    {
+      "tag": "Science and health",
+      "headline": "Radiologists and AI read brain tumour scans better as a team",
+      "text": "A team led by James Ruffle at University College London had 11 consultant radiologists read brain tumour MRI scans with and without help from an AI model, across 564 cases. The task was to predict, from scans taken without contrast dye, where a tumour would light up once dye was injected. With AI support, the radiologists' accuracy rose from 69.8% to 74.3% and their time per case fell from 45.6 to 30.6 seconds. The AI also did better when radiologists corrected it.",
+      "why": "The most likely future for your scan is a doctor plus a machine, not a machine alone. This was a controlled study, not a hospital rollout, but it points to faster reports without cutting doctors out. The study was published in Nature Communications, AuntMinnie reported on 10 December.",
+      "sources": [
+        {
+          "label": "Ruffle et al., preprint",
+          "url": "https://arxiv.org/pdf/2512.19707"
+        },
+        {
+          "label": "AuntMinnie",
+          "url": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/16581087/humanai-collaboration-improves-brain-tumor-assessment"
+        }
+      ]
+    },
+    {
+      "tag": "Chips, energy and data centres",
+      "headline": "SpaceX is building a six-storey wall to quiet its data centre neighbours",
+      "text": "SpaceX is building a 64-foot wall at the power plant serving its Colossus data centres in Southaven, Mississippi, TechCrunch reported on 11 December. Residents have complained about noise for more than a year, and a lawsuit accuses the company of subjecting them to near-constant noise. The city's mayor has said the wall should be working by the end of January.",
+      "why": "AI's power needs now show up as noise next door, not just on a bill. TechCrunch notes the wall will do nothing about air pollution: an MIT study it cites found nitrogen oxide emissions near one site 19 times what turbines with standard controls would release. A wall stops sound, not air. If a data centre is proposed near you, local hearings are where noise and emissions limits get set.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "Gemini's 'Is this AI-generated?' check",
+    "text": "Upload one image, video or audio file to the Gemini app or gemini.google.com and ask whether it was made with AI. Gemini looks for SynthID, Google's invisible watermark, and reads Content Credentials, the edit history some cameras and apps attach to files. It is quick and plain-spoken, but a clean result only rules out Google's own AI: other tools may leave no watermark at all.",
+    "good_for": "Anyone sent a photo or clip that seems too good to be true",
+    "price": "Free in the Gemini app with a Google account; about 10 checks of each type per day",
+    "url": "https://support.google.com/gemini/answer/16722517?hl=en",
+    "label": "See how it works",
+    "sources": [
+      {
+        "label": "Google Gemini Help",
+        "url": "https://support.google.com/gemini/answer/16722517?hl=en"
+      },
+      {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/products/ai-image-verification-gemini-app/"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The first text message was a Christmas card. On 3 December 1992, engineer Neil Papworth typed 'Merry Christmas' on a desktop computer and sent it to Vodafone's Richard Jarvis, who read it on an Orbitel 901 phone. Jarvis could not reply: phones back then could not send texts.",
+    "sources": [
+      {
+        "label": "Vodafone",
+        "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
+      },
+      {
+        "label": "NPR",
+        "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read the FTC's Rocket Money announcement",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+    "text": "The regulator's own account of what it says Rocket Money did, including the cancellation flow, and what the proposed order would require."
+  },
+  "number": {
+    "value": "20.9 billion dollars",
+    "context": "Losses reported to the FBI's Internet Crime Complaint Center in 2025, up 26% on 2024, according to the US Treasury's 2026 seasonal scam advisory. Treasury says to verify anyone claiming to be a bank or relative through a separate, known channel.",
+    "sources": [
+      {
+        "label": "US Treasury",
+        "url": "https://home.treasury.gov/system/files/136/Treasury%20OCCIP%202026%20Seasonal%20Scam%20Advisory.pdf"
+      }
+    ]
+  }
+}
