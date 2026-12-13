@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-13",
+  "lead": {
+    "headline": "OpenAI releases GPT-6.3 Astra, a month after a model people didn't love",
+    "dek": "OpenAI began rolling out GPT-6.3 Astra in ChatGPT and Codex on 11 December, for Plus, Pro, Business, Edu and Enterprise users. It can take in audio and video directly, and OpenAI says Plus, Pro and Business users get three times as much Astra use as they had with GPT-6.2 on the same plan. Sam Altman told Fortune that 'clearly, there was stuff people didn't like about 6.2,' which arrived only a month earlier.",
+    "why": "If you pay for ChatGPT, you can now upload a voice memo or a video clip and ask about it, rather than pasting a transcript. More included use means fewer 'limit reached' messages on the same plan. The speed and efficiency gains are OpenAI's own claims, so judge it on your own tasks. Fortune's report does not mention the free tier, so free users should not expect it yet.",
+    "sources": [
+      {
+        "label": "Fortune",
+        "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+      },
+      {
+        "label": "VentureBeat",
+        "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Everyday apps and gadgets",
+      "headline": "A Logitech cloud outage left Harmony TV remotes stuck for days",
+      "text": "Logitech's Harmony cloud services went down on 9 December, BleepingComputer reported on 11 December. Remotes stopped responding or lagged by up to ten minutes, and the app, the MyHarmony site and Alexa and Google Assistant controls stopped working. Logitech said it took the services offline for security maintenance and expected to restore them within 24 hours, then posted no updates for nearly two days.",
+      "why": "A remote that needs a distant server to change the channel is a remote someone else can switch off. Owners report that unplugging the Hub from the internet and rebooting it brings back local control. When you buy a smart gadget, check whether its basic job works without the company's cloud.",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+        }
+      ]
+    },
+    {
+      "tag": "Scams and security",
+      "headline": "A cyberattack switches off Czechia's digital ID app",
+      "text": "Czechia's Interior Ministry shut down its whole IT network on 11 December after what Interior Minister Lubomír Metnár called a 'very serious and powerful' cyberattack, BleepingComputer reported. The Citizen Portal and the eDoklady app, which lets people prove their identity with a phone instead of an ID card, went offline. ID card, passport and driving licence procedures were suspended. The minister believes cutting the network quickly prevented data theft, though forensic work continues.",
+      "why": "It is the second time in two weeks: the same services were taken down after an attempted attack on 28 November, The Record reported. A digital ID in your phone is handy until the server behind it goes dark, so keep the physical card with you when you travel or need to prove who you are.",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+        },
+        {
+          "label": "The Record",
+          "url": "https://therecord.media/czechia-cyberattack-europe-hackers"
+        }
+      ]
+    },
+    {
+      "tag": "Chips, energy and data centres",
+      "headline": "Two-thirds of planned Texas data centres have no customer yet",
+      "text": "Texas's grid operator ERCOT published an audit on 10 December of the data centres and crypto mines asking to plug into its grid. Utility Dive reports that 429 sites are requesting about 177 gigawatts, nearly double the grid's record peak of 91 gigawatts set this summer. Two-thirds have no customer signed up to use them. The audit was ordered by Governor Greg Abbott.",
+      "why": "Headlines about AI's power hunger often add up projects that may never be built. This audit suggests a lot of that demand is speculative, which matters when utilities plan, and charge, for new power lines. ERCOT is due to brief Texas regulators on 17 December.",
+      "sources": [
+        {
+          "label": "Utility Dive",
+          "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+        },
+        {
+          "label": "Bloomberg, via Insurance Journal",
+          "url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm"
+        }
+      ]
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "Former OpenAI and Anthropic safety staff ask lawmakers to slow AI down",
+      "text": "Some former safety staff from OpenAI and Anthropic have joined Encode, a nonprofit pushing for AI rules, TechCrunch reported on 12 December. They back bills such as California's SB 27, which would let the state cap computing power for the most advanced AI research. Gavin Weinberg, who left Anthropic, said Claude led about 1% of Anthropic's research work in February and about 26% by August.",
+      "why": "The worry is AI being used to build the next AI faster than people can check it. These bills are proposals, not law, but Encode also co-sponsored SB 53, the 2025 California law that requires major AI developers to be more open about safety, so this group's ideas can travel. OpenAI pointed to times it paused or delayed training on safety grounds, and both companies say they support mandatory safety rules.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "Firefox Relay",
+    "text": "Relay gives you email masks: made-up addresses that forward mail to your real inbox, so a shop or game never learns your actual email. If a mask starts getting spam or turns up in a breach, you switch it off and the rest of your inbox carries on. The browser extension fills a fresh mask into sign-up forms, and you can also make them from the Relay dashboard on any browser or phone.",
+    "good_for": "Anyone tired of handing their real email to every shop, newsletter and app",
+    "price": "Free for 5 email masks; unlimited masks and phone masking are paid Premium tiers, which currently show a waitlist and are limited to certain countries",
+    "url": "https://relay.firefox.com/",
+    "label": "Open Firefox Relay",
+    "sources": [
+      {
+        "label": "Mozilla",
+        "url": "https://relay.firefox.com/"
+      },
+      {
+        "label": "Mozilla, Premium page",
+        "url": "https://relay.firefox.com/premium"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The first computer bug was an actual bug. On 9 September 1947, engineers working on Harvard's Mark II found a moth stuck in a relay, taped it into the logbook and wrote 'first actual case of bug being found.' The joke worked because 'bug' was already old slang: Thomas Edison was talking about bugs in electrical circuits in the 1870s.",
+    "sources": [
+      {
+        "label": "Smithsonian National Museum of American History",
+        "url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
+      },
+      {
+        "label": "Computer History Museum",
+        "url": "https://www.computerhistory.org/tdih/September/9/"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read ERCOT's data centre impact report",
+    "url": "https://www.ercot.com/about/legal/data-center-impact-rfi",
+    "text": "The Texas grid operator's own page for its December 2026 audit of data centres seeking power, with the full report to download."
+  },
+  "number": {
+    "value": "20,000",
+    "context": "Intrusion attempts from 1,300 computers in 15 minutes recorded by Greece's Ministry of Digital Governance on 9 December, according to the ministry as reported by BleepingComputer. The minister said the pattern resembles AI tool activity; no data leak has been found so far.",
+    "sources": [
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+      }
+    ]
+  }
+}

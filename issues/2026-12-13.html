@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning AI: OpenAI releases GPT-6.3 Astra, a month after a model people didn&#x27;t love</title>
+<meta name="description" content="OpenAI began rolling out GPT-6.3 Astra in ChatGPT and Codex on 11 December, for Plus, Pro, Business, Edu and Enterprise users. It can take in audio and vid">
+<link rel="canonical" href="https://themorningai.com/issues/2026-12-13.html">
+<style>
+  :root { --ink:#16140f; --paper:#faf6ee; --accent:#d9480f; --muted:#6b645c; --line:#d9d0c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  .sans { font-family:system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .topbar { display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid var(--ink); padding:10px 0; font:600 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  .masthead { text-align:center; padding:26px 0 14px; border-bottom:4px double var(--ink); }
+  .masthead h1 { margin:0; font:700 clamp(40px,8vw,72px)/1 Georgia, serif; letter-spacing:-1.5px; }
+  .masthead h1 em { color:var(--accent); font-style:normal; }
+  .masthead p { margin:10px 0 0; color:var(--muted); font:italic 17px Georgia, serif; }
+  .sample { background:#fff1de; border:1px dashed var(--accent); color:#7a3a05; font:13px system-ui, sans-serif; padding:8px 12px; margin:20px 0 0; text-align:center; }
+  .kicker { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .lead { padding:30px 0; border-bottom:1px solid var(--ink); }
+  .lead h2 { font:700 clamp(30px,5vw,46px)/1.12 Georgia, serif; margin:0 0 14px; letter-spacing:-.5px; }
+  .lead .dek { font-size:21px; line-height:1.5; color:#2c2924; margin:0 0 14px; max-width:720px; }
+  .why { border-left:3px solid var(--accent); padding:2px 0 2px 14px; color:#2c2924; font-size:17px; max-width:720px; }
+  .why b { font:700 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); display:block; }
+  .src { font:13px system-ui, sans-serif; margin-top:10px; }
+  .src a { color:var(--muted); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; }
+  .story { padding:24px 0; border-bottom:1px solid var(--line); }
+  .story:nth-child(odd) { padding-right:28px; border-right:1px solid var(--line); }
+  .story:nth-child(even) { padding-left:28px; }
+  .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
+  .story p { margin:0 0 8px; font-size:17px; }
+  .story .why { font-size:15px; }
+  .extras { display:grid; grid-template-columns:1fr 1fr; gap:0; border-top:4px double var(--ink); margin-top:30px; }
+  .extra { padding:22px 0; }
+  .extra:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .extra:last-child { padding-left:28px; }
+  .extra h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .extra .big { font:700 44px/1 Georgia, serif; margin:0 0 6px; }
+  .extra p { margin:0; font-size:16px; }
+  .tool { border:1px solid var(--ink); background:#fff; padding:22px 24px; margin:28px 0 0; }
+  .tool h4, .fact h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .tool h3 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
+  .tool p { margin:0 0 8px; font-size:17px; max-width:720px; }
+  .tool .meta { font:600 14px system-ui, sans-serif; color:var(--muted); }
+  .tool .go { font:600 15px system-ui, sans-serif; }
+  .fact { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0; margin:24px 0 0; }
+  .fact p { margin:0; font:italic 19px/1.5 Georgia, serif; max-width:760px; }
+  .coming { text-align:center; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:14px 0; margin:10px 0 0; font:italic 17px Georgia, serif; color:var(--muted); }
+  nav.archive { text-align:center; font:600 13px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; margin:18px 0 0; }
+  a { color:var(--accent); }
+  footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
+  @media (max-width:700px) {
+    .grid, .extras { grid-template-columns:1fr; }
+    .story:nth-child(odd), .story:nth-child(even), .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .topbar span:last-child { display:none; }
+  }
+  @media (min-width:1000px) {
+    .wrap { max-width:1180px; }
+    main { display:grid; grid-template-columns:1fr 1fr 1fr; grid-template-areas:"lead lead s1" "s2 s3 s4" "tool click number" "fact fact fact"; }
+    .grid, .extras { display:contents; }
+    .lead { grid-area:lead; padding:28px 32px 28px 0; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); }
+    .lead h2 { font-size:clamp(38px,4vw,52px); }
+    .lead .dek, .lead .why { max-width:none; }
+    .story { padding:22px 26px; border-right:1px solid var(--line); border-bottom:1px solid var(--ink); }
+    .story h3 { font-size:21px; }
+    .story:nth-child(1) { grid-area:s1; padding:22px 0 22px 26px; border-right:0; }
+    .story:nth-child(2) { grid-area:s2; padding-left:0; }
+    .story:nth-child(3) { grid-area:s3; }
+    .story:nth-child(4) { grid-area:s4; padding-right:0; border-right:0; }
+    .tool { grid-area:tool; margin:0; border:0; border-right:1px solid var(--line); background:#f1eadb; padding:22px 24px; }
+    .tool h3 { font-size:24px; }
+    .extra { padding:22px 26px; }
+    .extra:first-child { grid-area:click; border-right:1px solid var(--line); }
+    .extra:last-child { grid-area:number; padding-right:0; border-right:0; }
+    .fact { grid-area:fact; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
+    .fact p { margin:0 auto; max-width:820px; }
+    .coming, nav.archive { grid-column:1 / -1; }
+  }
+  figure.pic { margin:0 0 14px; }
+  figure.pic img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; background:#e8e0d0; }
+  figure.pic figcaption { font:12px/1.4 system-ui, sans-serif; color:var(--muted); margin-top:5px; }
+  figure.pic figcaption a { color:var(--muted); }
+</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>Sunday, 13 December 2026</span><span>Five stories. Two minutes.</span></div>
+  <header class="masthead">
+    <h1><a href=".././" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Everything in AI worth knowing before your coffee gets cold.</p>
+  </header>
+  <main>
+<article class="lead">
+<div class="kicker">Top story</div>
+<h2>OpenAI releases GPT-6.3 Astra, a month after a model people didn&#x27;t love</h2>
+<p class="dek">OpenAI began rolling out GPT-6.3 Astra in ChatGPT and Codex on 11 December, for Plus, Pro, Business, Edu and Enterprise users. It can take in audio and video directly, and OpenAI says Plus, Pro and Business users get three times as much Astra use as they had with GPT-6.2 on the same plan. Sam Altman told Fortune that &#x27;clearly, there was stuff people didn&#x27;t like about 6.2,&#x27; which arrived only a month earlier.</p>
+<div class="why"><b>Why it matters</b>If you pay for ChatGPT, you can now upload a voice memo or a video clip and ask about it, rather than pasting a transcript. More included use means fewer &#x27;limit reached&#x27; messages on the same plan. The speed and efficiency gains are OpenAI&#x27;s own claims, so judge it on your own tasks. Fortune&#x27;s report does not mention the free tier, so free users should not expect it yet.</div>
+<div class="src">Source: <a href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/" rel="noopener">Fortune</a> &middot; <a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode" rel="noopener">VentureBeat</a></div>
+</article>
+<section class="grid">
+<article class="story">
+<div class="kicker">Everyday apps and gadgets</div>
+<h3>A Logitech cloud outage left Harmony TV remotes stuck for days</h3>
+<p>Logitech&#x27;s Harmony cloud services went down on 9 December, BleepingComputer reported on 11 December. Remotes stopped responding or lagged by up to ten minutes, and the app, the MyHarmony site and Alexa and Google Assistant controls stopped working. Logitech said it took the services offline for security maintenance and expected to restore them within 24 hours, then posted no updates for nearly two days.</p>
+<div class="why"><b>Why it matters</b>A remote that needs a distant server to change the channel is a remote someone else can switch off. Owners report that unplugging the Hub from the internet and rebooting it brings back local control. When you buy a smart gadget, check whether its basic job works without the company&#x27;s cloud.</div>
+<div class="src">Source: <a href="https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/" rel="noopener">BleepingComputer</a></div>
+</article>
+<article class="story">
+<div class="kicker">Scams and security</div>
+<h3>A cyberattack switches off Czechia&#x27;s digital ID app</h3>
+<p>Czechia&#x27;s Interior Ministry shut down its whole IT network on 11 December after what Interior Minister Lubomír Metnár called a &#x27;very serious and powerful&#x27; cyberattack, BleepingComputer reported. The Citizen Portal and the eDoklady app, which lets people prove their identity with a phone instead of an ID card, went offline. ID card, passport and driving licence procedures were suspended. The minister believes cutting the network quickly prevented data theft, though forensic work continues.</p>
+<div class="why"><b>Why it matters</b>It is the second time in two weeks: the same services were taken down after an attempted attack on 28 November, The Record reported. A digital ID in your phone is handy until the server behind it goes dark, so keep the physical card with you when you travel or need to prove who you are.</div>
+<div class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/" rel="noopener">BleepingComputer</a> &middot; <a href="https://therecord.media/czechia-cyberattack-europe-hackers" rel="noopener">The Record</a></div>
+</article>
+<article class="story">
+<div class="kicker">Chips, energy and data centres</div>
+<h3>Two-thirds of planned Texas data centres have no customer yet</h3>
+<p>Texas&#x27;s grid operator ERCOT published an audit on 10 December of the data centres and crypto mines asking to plug into its grid. Utility Dive reports that 429 sites are requesting about 177 gigawatts, nearly double the grid&#x27;s record peak of 91 gigawatts set this summer. Two-thirds have no customer signed up to use them. The audit was ordered by Governor Greg Abbott.</p>
+<div class="why"><b>Why it matters</b>Headlines about AI&#x27;s power hunger often add up projects that may never be built. This audit suggests a lot of that demand is speculative, which matters when utilities plan, and charge, for new power lines. ERCOT is due to brief Texas regulators on 17 December.</div>
+<div class="src">Source: <a href="https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/" rel="noopener">Utility Dive</a> &middot; <a href="https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm" rel="noopener">Bloomberg, via Insurance Journal</a></div>
+</article>
+<article class="story">
+<div class="kicker">Rules and courts</div>
+<h3>Former OpenAI and Anthropic safety staff ask lawmakers to slow AI down</h3>
+<p>Some former safety staff from OpenAI and Anthropic have joined Encode, a nonprofit pushing for AI rules, TechCrunch reported on 12 December. They back bills such as California&#x27;s SB 27, which would let the state cap computing power for the most advanced AI research. Gavin Weinberg, who left Anthropic, said Claude led about 1% of Anthropic&#x27;s research work in February and about 26% by August.</p>
+<div class="why"><b>Why it matters</b>The worry is AI being used to build the next AI faster than people can check it. These bills are proposals, not law, but Encode also co-sponsored SB 53, the 2025 California law that requires major AI developers to be more open about safety, so this group&#x27;s ideas can travel. OpenAI pointed to times it paused or delayed training on safety grounds, and both companies say they support mandatory safety rules.</div>
+<div class="src">Source: <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" rel="noopener">TechCrunch</a></div>
+</article>
+</section>
+<section class="extras">
+<div class="extra">
+<h4>Worth a click</h4>
+<p><a href="https://www.ercot.com/about/legal/data-center-impact-rfi" rel="noopener">Read ERCOT&#x27;s data centre impact report</a>. The Texas grid operator&#x27;s own page for its December 2026 audit of data centres seeking power, with the full report to download.</p>
+</div>
+<div class="extra">
+<h4>Number of the day</h4>
+<div class="big">20,000</div>
+<p>Intrusion attempts from 1,300 computers in 15 minutes recorded by Greece&#x27;s Ministry of Digital Governance on 9 December, according to the ministry as reported by BleepingComputer. The minister said the pattern resembles AI tool activity; no data leak has been found so far.</p><div class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/" rel="noopener">BleepingComputer</a></div>
+</div>
+</section>
+<section class="tool">
+<h4>Tool of the day</h4>
+<h3>Firefox Relay</h3>
+<p>Relay gives you email masks: made-up addresses that forward mail to your real inbox, so a shop or game never learns your actual email. If a mask starts getting spam or turns up in a breach, you switch it off and the rest of your inbox carries on. The browser extension fills a fresh mask into sign-up forms, and you can also make them from the Relay dashboard on any browser or phone.</p>
+<p class="meta">Good for: Anyone tired of handing their real email to every shop, newsletter and app &middot; Price: Free for 5 email masks; unlimited masks and phone masking are paid Premium tiers, which currently show a waitlist and are limited to certain countries</p>
+<p class="go"><a href="https://relay.firefox.com/" rel="noopener">Open Firefox Relay</a></p>
+<div class="src">Source: <a href="https://relay.firefox.com/" rel="noopener">Mozilla</a> &middot; <a href="https://relay.firefox.com/premium" rel="noopener">Mozilla, Premium page</a></div>
+</section>
+<section class="fact">
+<h4>Small but true</h4>
+<p>The first computer bug was an actual bug. On 9 September 1947, engineers working on Harvard&#x27;s Mark II found a moth stuck in a relay, taped it into the logbook and wrote &#x27;first actual case of bug being found.&#x27; The joke worked because &#x27;bug&#x27; was already old slang: Thomas Edison was talking about bugs in electrical circuits in the 1870s.</p>
+<div class="src">Source: <a href="https://www.si.edu/object/log-book-computer-bug:nmah_334663" rel="noopener">Smithsonian National Museum of American History</a> &middot; <a href="https://www.computerhistory.org/tdih/September/9/" rel="noopener">Computer History Museum</a></div>
+</section>
+    <div class="coming">A new issue every morning. Bookmark this page.</div>
+    <nav class="archive"><a href="../archive/">Past issues</a></nav>
+  </main>
+  <footer>The Morning AI is an independent daily AI brief. Summaries are written with AI assistance and link to their sources. Always check the source before you rely on it.</footer>
+</div>
+</body>
+</html>
