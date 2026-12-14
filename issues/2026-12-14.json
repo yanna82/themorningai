@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-14",
+  "lead": {
+    "headline": "Google's holiday scam warning: fake helpline numbers are hiding in plain sight",
+    "dek": "Google's latest fraud and scams advisory, published on 10 December, says fraudsters are planting fake customer support numbers on hijacked city directories, unprotected university pages, public forums and hidden PDF brochures, including bogus airline rebooking and bank fraud lines. It also describes a newer trick: scammers phish your card details and one-time code through fake postal or toll sites, add your card to a wallet on their own phone, then tap to pay in shops. Live video calls are no longer proof of identity either, Google says, because scammers now swap faces and clone voices in real time.",
+    "why": "The search result that looks like a helpline may not be one. When you need a company, go to its official website or app and use the number there, not one from a forum, a PDF or a directory. No real support agent will ask you to install remote-access software, buy gift cards or read out a verification code, and no bank will ask you to scan a QR code from an unexpected text. If a code arrives that you did not ask for, do not type it into any link.",
+    "sources": [
+      {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Everyday apps",
+      "headline": "More than 50 education groups tell Google to let schools switch off its AI",
+      "text": "Teachers unions, the National PTA, the National Parents Union and dozens of other groups sent Google a letter on 10 December saying it has 'eroded the trust of the education community,' Chalkbeat and Education Week reported. Since November, schools that turn off Google's AI tools for students also lose Google Search, so the groups want a way to keep plain Search without AI Overviews. Some large districts have built workarounds, and Fairfax County in Virginia is testing a Chrome extension that hides the AI summaries.",
+      "why": "If your child uses a school Chromebook, AI answers may now sit on top of every search they do for homework. Ask the school what it has switched on. Google says it is building its tools 'in partnership with educators'; it did not answer Education Week before deadline.",
+      "sources": [
+        {
+          "label": "Chalkbeat",
+          "url": "https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/"
+        },
+        {
+          "label": "Education Week",
+          "url": "https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12"
+        }
+      ]
+    },
+    {
+      "tag": "Creators and culture",
+      "headline": "Time names Anthropic's Dario Amodei its 2026 Person of the Year",
+      "text": "Time revealed its pick on 10 December: Dario Amodei, the 43-year-old co-founder and chief executive of Anthropic, which makes the Claude chatbot. Editor-in-chief Sam Jacobs wrote that Amodei was chosen 'for pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age.' It is the second year running that AI has taken the title: last year's went to the 'Architects of AI'. A special issue goes on sale on 18 December.",
+      "why": "Time stresses the title is not an award but a measure of who shaped the year, for good or ill. Two AI picks in a row tell you where the magazine thinks the year's biggest story lives. The rest of Time's list was more fun: Bad Bunny is Icon of the Year and Nathan Fielder is Entertainer of the Year.",
+      "sources": [
+        {
+          "label": "AFP, via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/10/time-magazine-names-its-person-of-the-year-for-2026/"
+        },
+        {
+          "label": "TODAY, via NBC New York",
+          "url": "https://www.nbcnewyork.com/news/national-international/time-person-of-the-year-2026-dario-amodei-anthropic-ceo/6583348/"
+        }
+      ]
+    },
+    {
+      "tag": "Science and health",
+      "headline": "Oura closes its deal for the AI doctor service inside its ring app",
+      "text": "Smart ring maker Oura completed its 625 million dollar purchase of Counsel Health on 11 December, The Next Web reported. Counsel's medical AI already sits in the Oura app for US members: it answers health questions using your sleep and heart data, and you can pull a board-certified doctor into the same chat to diagnose, prescribe or refer. After a 30-day free trial it costs 159 dollars a year, more than Oura's own 69.99 dollar yearly membership, and it is not offered in seven states plus Washington DC, including Kansas and Rhode Island.",
+      "why": "This is where wearables are heading: from charts about your sleep to a doctor who can see them. Oura says your data is shared only with your consent and never sold. The plan renews automatically, and prescriptions, labs and treatment can cost extra, so read the terms before the trial ends.",
+      "sources": [
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition"
+        },
+        {
+          "label": "Oura",
+          "url": "https://ouraring.com/blog/sv/counsel-integration-oura-app/"
+        }
+      ]
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "Trump orders federal agencies to turn AI on their own weak spots",
+      "text": "President Trump signed a national security memorandum, NSPM-19, on 11 December telling civilian agencies to use advanced AI to find and fix security holes in their own systems. Agencies get 30 days to list every system that faces the internet, 90 days to assess the risks and a year to plan the removal of outdated technology. Axios reports that at least nine government agencies were reportedly hacked in the past month, with officials suspecting China-backed hackers using AI tools.",
+      "why": "The same AI that helps attackers is now being ordered into defence. The memo also asks regulators to offer conditional relief from civil penalties to companies that quickly disclose and fix flaws, which could mean you hear about breaches sooner. The deadlines are the White House's; the replacement work depends on funding.",
+      "sources": [
+        {
+          "label": "The White House",
+          "url": "https://whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "Bitwarden",
+    "text": "Bitwarden is a password manager: it keeps a different password for every site in one vault and fills them in for you, so you only have to remember one. The free plan covers unlimited passwords on unlimited devices, which is unusually generous. Premium adds extras such as sharing vault items with one other person, and the Families plan gives up to six people their own Premium account.",
+    "good_for": "Anyone still reusing one password, or keeping them in a notes app",
+    "price": "Free; Premium is 19.80 dollars a year, Families is 47.88 dollars a year for up to six people",
+    "url": "https://bitwarden.com/pricing/",
+    "label": "See Bitwarden's plans",
+    "sources": [
+      {
+        "label": "Bitwarden",
+        "url": "https://bitwarden.com/pricing.md"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The QR code was inspired by a board game and a skyscraper. Denso engineer Masahiro Hara built it in the early 1990s to track car parts, borrowing from the game of Go, where a stone still reads clearly even when placed slightly off its spot. The three corner squares came to him when he saw a tall building standing out from its surroundings through a train window.",
+    "sources": [
+      {
+        "label": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read the White House's NSPM-19",
+    "url": "https://whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
+    "text": "The full text of the 11 December memorandum, 'Strengthening American Cybersecurity in the Era of Super Intelligence', with every agency deadline."
+  },
+  "number": {
+    "value": "About 5 times",
+    "context": "Roughly how much faster a QR code can be read than a typical barcode, according to its inventor Masahiro Hara, speaking to IEEE Spectrum. He calls that speed its most important feature, which made sense on busy car-parts lines long before menus and parking meters.",
+    "sources": [
+      {
+        "label": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code"
+      }
+    ]
+  }
+}
