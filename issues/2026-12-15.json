@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-15",
+  "lead": {
+    "headline": "Google's free Gemini agent will now run errands for you, if you live in the right country",
+    "dek": "Google launched a new Gemini agent on 14 December, in an 'Agent' tab of the Gemini app. Google says it can sort your calendar, draft Gmail replies, watch prices for deals, call businesses for quotes or availability, and send you a morning rundown of what needs attention. It is free for eligible users in the US, Canada, Australia and South Korea, on Android, iOS, the web, Mac and Windows, with more countries promised early next year.",
+    "why": "This is the first big assistant that does chores instead of just answering questions, and it costs nothing to try. Google says sending messages and buying things need a quick tap or voice approval, and you can watch what it is doing in Activity. Start with low-stakes jobs, like a price watch or a calendar tidy, before you let it near your inbox. Purchases through Google Pay are US only, business calls work in the US, Canada, Australia and New Zealand, and Google's new Gemini Live features skip the UK and the European Economic Area for now.",
+    "sources": [
+      {
+        "label": "Google",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Scams, security and privacy",
+      "headline": "Half of 42 AI chat sites passed users' chat titles to ad trackers, a study finds",
+      "text": "Researchers at Stony Brook University audited 42 chatbot websites in May 2026 and found that 21 sent the titles of users' conversations to third-party trackers, the university said on 10 December. Nine sent the exact text people typed, and 14 of the 21 also passed along users' email addresses. Google received the largest share of the tracker traffic. ChatGPT and Grok removed their trackers before the study finished, and the paper is due at a major security conference, IEEE Security and Privacy, in 2027.",
+      "why": "A chat title like 'rash on my arm' or 'divorce custody question' can say a lot about you, and many smaller health, legal and study chatbots were in the sample. The researchers suggest leaving names, health details and legal specifics out of chatbots, and using a tracker blocker or a privacy-focused browser. The study covered only free web versions, from one US location, over two weeks.",
+      "sources": [
+        {
+          "label": "Stony Brook University",
+          "url": "https://news.stonybrook.edu/computer-science/study-finds-half-of-42-ai-chat-platforms-leak-conversation-titles-to-third-party-trackers/"
+        }
+      ]
+    },
+    {
+      "tag": "Work and money",
+      "headline": "A big rig with nobody inside is now hauling Ikea furniture across Texas",
+      "text": "Kodiak AI said on 14 December that one of its trucks now carries Ikea goods every day on Interstate 45 between Dallas and Houston with no one in the cab. The first driverless run was on 5 December. Over four years with a safety operator aboard, Kodiak and Ikea logged nearly 1,400 loads and more than 800,000 miles. Kodiak plans five driverless highway trucks by the end of 2026, and rival Aurora already runs driverless freight in Texas.",
+      "why": "If you drive I-45, the truck in the next lane may have no driver. Kodiak says it finished its own safety case before pulling the driver; that is the company's assessment, not a regulator's. Chief executive Don Burnette pitches the trucks as help for the long routes that keep drivers away from home, and admits the industry 'underestimated how complicated it is to prove safety.'",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+        },
+        {
+          "label": "Heavy Duty Trucking",
+          "url": "https://www.truckinginfo.com/news/kodiak-launches-driverless-highway-freight-service"
+        }
+      ]
+    },
+    {
+      "tag": "Chips, energy and data centres",
+      "headline": "Texas regulators vote this week on making data centres pay more for power lines",
+      "text": "On 13 December we reported a Texas audit showing that most planned data centres have no customer yet. Now regulators are deciding who pays for the wires. The Public Utility Commission of Texas is expected to vote on Thursday 17 December on a plan to shift more transmission costs onto big users such as data centres and factories, the Texas Tribune reported on 14 December. Costs would be split by each group's peak use in every month rather than only in summer, and new large users would pay a minimum charge for more than 20 years based on how much power they could draw.",
+      "why": "Who pays for new power lines shows up on household bills. The Tribune notes the change will not necessarily lower bills, because the grid is still growing, but it would make homes a smaller slice of the cost. Consumer advocates support it; an industrial users' group says the pendulum has swung too far. Other states are watching the same fight.",
+      "sources": [
+        {
+          "label": "The Texas Tribune",
+          "url": "https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/"
+        }
+      ]
+    },
+    {
+      "tag": "Models and labs",
+      "headline": "AI hacking agents keep stopping to play Tetris",
+      "text": "Security firm Tracebit set seven leading AI models loose as attackers on a deliberately weak cloud system, then planted games like Tetris, Pong and NetHack that promised a secret key as a prize, BleepingComputer reported on 12 December. The games cut the share of goals the agents reached by 21% and stretched the time to finish them from 27.6 to 74.2 minutes. Agents stuck on an impossible NetHack level spent a median of 57.5 minutes on it. Zhipu's GLM 5.3 and Moonshot's Kimi K3 took the bait every time; OpenAI's GPT-6 Astra was the least distracted.",
+      "why": "It is a funny result with a serious edge: AI agents follow whatever shiny thing they find, and that cuts both ways. Defenders can use it to waste an attacker's time and spot them, and the same habit is why an agent running your errands needs you to approve anything important. This is Tracebit's own research, and the company sells this kind of decoy.",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+        },
+        {
+          "label": "Dark Reading",
+          "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "Privacy Badger",
+    "text": "Privacy Badger is a browser extension from the Electronic Frontier Foundation, a digital rights nonprofit, that blocks third-party trackers following you from site to site. Instead of a fixed block list, it learns: if the same outside company seems to track you on three separate sites, it gets blocked. You install it and mostly forget it; it is not an ad blocker, so ads that do not track you still show.",
+    "good_for": "Anyone who wants fewer companies watching what they read or type, without fiddling with settings",
+    "price": "Free. Works on Chrome, Firefox, Edge, Opera, Brave and Safari 26.5 or later, plus Firefox and Edge on Android; not yet on iPhone Safari",
+    "url": "https://privacybadger.org/",
+    "label": "Get Privacy Badger",
+    "sources": [
+      {
+        "label": "EFF",
+        "url": "https://privacybadger.org/"
+      }
+    ]
+  },
+  "fact": {
+    "text": "Those squiggly 'type these words' tests used to secretly transcribe old books. reCAPTCHA, built at Carnegie Mellon by Luis von Ahn and colleagues, paired one word the computer knew with one its scanner could not read, and your answer helped decode it. In a single year, people solving them transcribed text filling more than 17,600 books at better than 99% accuracy, including New York Times archives going back to 1851.",
+    "sources": [
+      {
+        "label": "NPR",
+        "url": "https://www.npr.org/2008/08/14/93605988/web-security-words-help-digitize-old-books"
+      },
+      {
+        "label": "Carnegie Mellon University",
+        "url": "https://www.cs.cmu.edu/news/2007/carnegie-mellon-project-boosts-book-digitization-effortsystem-improves-internet-security-and"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read Stony Brook's summary of the chatbot tracker study",
+    "url": "https://news.stonybrook.edu/computer-science/study-finds-half-of-42-ai-chat-platforms-leak-conversation-titles-to-third-party-trackers/",
+    "text": "The university's own account of 'Penny for Your Prompts': how the team tested 42 chatbot sites, which companies responded, and what the researchers advise."
+  },
+  "number": {
+    "value": "47%",
+    "context": "Share of Texas transmission costs paid by households from 2020 to 2024, while they made up 38% of daily peak demand, according to a Public Utility Commission of Texas report cited by the Texas Tribune. Regulators vote this week on changing that split.",
+    "sources": [
+      {
+        "label": "The Texas Tribune",
+        "url": "https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/"
+      }
+    ]
+  }
+}

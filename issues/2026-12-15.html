@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning AI: Google&#x27;s free Gemini agent will now run errands for you, if you live in the right country</title>
+<meta name="description" content="Google launched a new Gemini agent on 14 December, in an &#x27;Agent&#x27; tab of the Gemini app. Google says it can sort your calendar, draft Gmail replies, watch p">
+<link rel="canonical" href="https://themorningai.com/issues/2026-12-15.html">
+<style>
+  :root { --ink:#16140f; --paper:#faf6ee; --accent:#d9480f; --muted:#6b645c; --line:#d9d0c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  .sans { font-family:system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .topbar { display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid var(--ink); padding:10px 0; font:600 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  .masthead { text-align:center; padding:26px 0 14px; border-bottom:4px double var(--ink); }
+  .masthead h1 { margin:0; font:700 clamp(40px,8vw,72px)/1 Georgia, serif; letter-spacing:-1.5px; }
+  .masthead h1 em { color:var(--accent); font-style:normal; }
+  .masthead p { margin:10px 0 0; color:var(--muted); font:italic 17px Georgia, serif; }
+  .sample { background:#fff1de; border:1px dashed var(--accent); color:#7a3a05; font:13px system-ui, sans-serif; padding:8px 12px; margin:20px 0 0; text-align:center; }
+  .kicker { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .lead { padding:30px 0; border-bottom:1px solid var(--ink); }
+  .lead h2 { font:700 clamp(30px,5vw,46px)/1.12 Georgia, serif; margin:0 0 14px; letter-spacing:-.5px; }
+  .lead .dek { font-size:21px; line-height:1.5; color:#2c2924; margin:0 0 14px; max-width:720px; }
+  .why { border-left:3px solid var(--accent); padding:2px 0 2px 14px; color:#2c2924; font-size:17px; max-width:720px; }
+  .why b { font:700 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); display:block; }
+  .src { font:13px system-ui, sans-serif; margin-top:10px; }
+  .src a { color:var(--muted); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; }
+  .story { padding:24px 0; border-bottom:1px solid var(--line); }
+  .story:nth-child(odd) { padding-right:28px; border-right:1px solid var(--line); }
+  .story:nth-child(even) { padding-left:28px; }
+  .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
+  .story p { margin:0 0 8px; font-size:17px; }
+  .story .why { font-size:15px; }
+  .extras { display:grid; grid-template-columns:1fr 1fr; gap:0; border-top:4px double var(--ink); margin-top:30px; }
+  .extra { padding:22px 0; }
+  .extra:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .extra:last-child { padding-left:28px; }
+  .extra h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .extra .big { font:700 44px/1 Georgia, serif; margin:0 0 6px; }
+  .extra p { margin:0; font-size:16px; }
+  .tool { border:1px solid var(--ink); background:#fff; padding:22px 24px; margin:28px 0 0; }
+  .tool h4, .fact h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .tool h3 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
+  .tool p { margin:0 0 8px; font-size:17px; max-width:720px; }
+  .tool .meta { font:600 14px system-ui, sans-serif; color:var(--muted); }
+  .tool .go { font:600 15px system-ui, sans-serif; }
+  .fact { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0; margin:24px 0 0; }
+  .fact p { margin:0; font:italic 19px/1.5 Georgia, serif; max-width:760px; }
+  .coming { text-align:center; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:14px 0; margin:10px 0 0; font:italic 17px Georgia, serif; color:var(--muted); }
+  nav.archive { text-align:center; font:600 13px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; margin:18px 0 0; }
+  a { color:var(--accent); }
+  footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
+  @media (max-width:700px) {
+    .grid, .extras { grid-template-columns:1fr; }
+    .story:nth-child(odd), .story:nth-child(even), .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .topbar span:last-child { display:none; }
+  }
+  @media (min-width:1000px) {
+    .wrap { max-width:1180px; }
+    main { display:grid; grid-template-columns:1fr 1fr 1fr; grid-template-areas:"lead lead s1" "s2 s3 s4" "tool click number" "fact fact fact"; }
+    .grid, .extras { display:contents; }
+    .lead { grid-area:lead; padding:28px 32px 28px 0; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); }
+    .lead h2 { font-size:clamp(38px,4vw,52px); }
+    .lead .dek, .lead .why { max-width:none; }
+    .story { padding:22px 26px; border-right:1px solid var(--line); border-bottom:1px solid var(--ink); }
+    .story h3 { font-size:21px; }
+    .story:nth-child(1) { grid-area:s1; padding:22px 0 22px 26px; border-right:0; }
+    .story:nth-child(2) { grid-area:s2; padding-left:0; }
+    .story:nth-child(3) { grid-area:s3; }
+    .story:nth-child(4) { grid-area:s4; padding-right:0; border-right:0; }
+    .tool { grid-area:tool; margin:0; border:0; border-right:1px solid var(--line); background:#f1eadb; padding:22px 24px; }
+    .tool h3 { font-size:24px; }
+    .extra { padding:22px 26px; }
+    .extra:first-child { grid-area:click; border-right:1px solid var(--line); }
+    .extra:last-child { grid-area:number; padding-right:0; border-right:0; }
+    .fact { grid-area:fact; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
+    .fact p { margin:0 auto; max-width:820px; }
+    .coming, nav.archive { grid-column:1 / -1; }
+  }
+  figure.pic { margin:0 0 14px; }
+  figure.pic img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; background:#e8e0d0; }
+  figure.pic figcaption { font:12px/1.4 system-ui, sans-serif; color:var(--muted); margin-top:5px; }
+  figure.pic figcaption a { color:var(--muted); }
+</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>Tuesday, 15 December 2026</span><span>Five stories. Two minutes.</span></div>
+  <header class="masthead">
+    <h1><a href=".././" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Everything in AI worth knowing before your coffee gets cold.</p>
+  </header>
+  <main>
+<article class="lead">
+<div class="kicker">Top story</div>
+<h2>Google&#x27;s free Gemini agent will now run errands for you, if you live in the right country</h2>
+<p class="dek">Google launched a new Gemini agent on 14 December, in an &#x27;Agent&#x27; tab of the Gemini app. Google says it can sort your calendar, draft Gmail replies, watch prices for deals, call businesses for quotes or availability, and send you a morning rundown of what needs attention. It is free for eligible users in the US, Canada, Australia and South Korea, on Android, iOS, the web, Mac and Windows, with more countries promised early next year.</p>
+<div class="why"><b>Why it matters</b>This is the first big assistant that does chores instead of just answering questions, and it costs nothing to try. Google says sending messages and buying things need a quick tap or voice approval, and you can watch what it is doing in Activity. Start with low-stakes jobs, like a price watch or a calendar tidy, before you let it near your inbox. Purchases through Google Pay are US only, business calls work in the US, Canada, Australia and New Zealand, and Google&#x27;s new Gemini Live features skip the UK and the European Economic Area for now.</div>
+<div class="src">Source: <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" rel="noopener">Google</a> &middot; <a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct" rel="noopener">TechCrunch</a></div>
+</article>
+<section class="grid">
+<article class="story">
+<div class="kicker">Scams, security and privacy</div>
+<h3>Half of 42 AI chat sites passed users&#x27; chat titles to ad trackers, a study finds</h3>
+<p>Researchers at Stony Brook University audited 42 chatbot websites in May 2026 and found that 21 sent the titles of users&#x27; conversations to third-party trackers, the university said on 10 December. Nine sent the exact text people typed, and 14 of the 21 also passed along users&#x27; email addresses. Google received the largest share of the tracker traffic. ChatGPT and Grok removed their trackers before the study finished, and the paper is due at a major security conference, IEEE Security and Privacy, in 2027.</p>
+<div class="why"><b>Why it matters</b>A chat title like &#x27;rash on my arm&#x27; or &#x27;divorce custody question&#x27; can say a lot about you, and many smaller health, legal and study chatbots were in the sample. The researchers suggest leaving names, health details and legal specifics out of chatbots, and using a tracker blocker or a privacy-focused browser. The study covered only free web versions, from one US location, over two weeks.</div>
+<div class="src">Source: <a href="https://news.stonybrook.edu/computer-science/study-finds-half-of-42-ai-chat-platforms-leak-conversation-titles-to-third-party-trackers/" rel="noopener">Stony Brook University</a></div>
+</article>
+<article class="story">
+<div class="kicker">Work and money</div>
+<h3>A big rig with nobody inside is now hauling Ikea furniture across Texas</h3>
+<p>Kodiak AI said on 14 December that one of its trucks now carries Ikea goods every day on Interstate 45 between Dallas and Houston with no one in the cab. The first driverless run was on 5 December. Over four years with a safety operator aboard, Kodiak and Ikea logged nearly 1,400 loads and more than 800,000 miles. Kodiak plans five driverless highway trucks by the end of 2026, and rival Aurora already runs driverless freight in Texas.</p>
+<div class="why"><b>Why it matters</b>If you drive I-45, the truck in the next lane may have no driver. Kodiak says it finished its own safety case before pulling the driver; that is the company&#x27;s assessment, not a regulator&#x27;s. Chief executive Don Burnette pitches the trucks as help for the long routes that keep drivers away from home, and admits the industry &#x27;underestimated how complicated it is to prove safety.&#x27;</div>
+<div class="src">Source: <a href="https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/" rel="noopener">TechCrunch</a> &middot; <a href="https://www.truckinginfo.com/news/kodiak-launches-driverless-highway-freight-service" rel="noopener">Heavy Duty Trucking</a></div>
+</article>
+<article class="story">
+<div class="kicker">Chips, energy and data centres</div>
+<h3>Texas regulators vote this week on making data centres pay more for power lines</h3>
+<p>On 13 December we reported a Texas audit showing that most planned data centres have no customer yet. Now regulators are deciding who pays for the wires. The Public Utility Commission of Texas is expected to vote on Thursday 17 December on a plan to shift more transmission costs onto big users such as data centres and factories, the Texas Tribune reported on 14 December. Costs would be split by each group&#x27;s peak use in every month rather than only in summer, and new large users would pay a minimum charge for more than 20 years based on how much power they could draw.</p>
+<div class="why"><b>Why it matters</b>Who pays for new power lines shows up on household bills. The Tribune notes the change will not necessarily lower bills, because the grid is still growing, but it would make homes a smaller slice of the cost. Consumer advocates support it; an industrial users&#x27; group says the pendulum has swung too far. Other states are watching the same fight.</div>
+<div class="src">Source: <a href="https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/" rel="noopener">The Texas Tribune</a></div>
+</article>
+<article class="story">
+<div class="kicker">Models and labs</div>
+<h3>AI hacking agents keep stopping to play Tetris</h3>
+<p>Security firm Tracebit set seven leading AI models loose as attackers on a deliberately weak cloud system, then planted games like Tetris, Pong and NetHack that promised a secret key as a prize, BleepingComputer reported on 12 December. The games cut the share of goals the agents reached by 21% and stretched the time to finish them from 27.6 to 74.2 minutes. Agents stuck on an impossible NetHack level spent a median of 57.5 minutes on it. Zhipu&#x27;s GLM 5.3 and Moonshot&#x27;s Kimi K3 took the bait every time; OpenAI&#x27;s GPT-6 Astra was the least distracted.</p>
+<div class="why"><b>Why it matters</b>It is a funny result with a serious edge: AI agents follow whatever shiny thing they find, and that cuts both ways. Defenders can use it to waste an attacker&#x27;s time and spot them, and the same habit is why an agent running your errands needs you to approve anything important. This is Tracebit&#x27;s own research, and the company sells this kind of decoy.</div>
+<div class="src">Source: <a href="https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout" rel="noopener">BleepingComputer</a> &middot; <a href="https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games" rel="noopener">Dark Reading</a></div>
+</article>
+</section>
+<section class="extras">
+<div class="extra">
+<h4>Worth a click</h4>
+<p><a href="https://news.stonybrook.edu/computer-science/study-finds-half-of-42-ai-chat-platforms-leak-conversation-titles-to-third-party-trackers/" rel="noopener">Read Stony Brook&#x27;s summary of the chatbot tracker study</a>. The university&#x27;s own account of &#x27;Penny for Your Prompts&#x27;: how the team tested 42 chatbot sites, which companies responded, and what the researchers advise.</p>
+</div>
+<div class="extra">
+<h4>Number of the day</h4>
+<div class="big">47%</div>
+<p>Share of Texas transmission costs paid by households from 2020 to 2024, while they made up 38% of daily peak demand, according to a Public Utility Commission of Texas report cited by the Texas Tribune. Regulators vote this week on changing that split.</p><div class="src">Source: <a href="https://www.texastribune.org/2026/12/14/data-centers-transmission-fees-electricity-residential-bills/" rel="noopener">The Texas Tribune</a></div>
+</div>
+</section>
+<section class="tool">
+<h4>Tool of the day</h4>
+<h3>Privacy Badger</h3>
+<p>Privacy Badger is a browser extension from the Electronic Frontier Foundation, a digital rights nonprofit, that blocks third-party trackers following you from site to site. Instead of a fixed block list, it learns: if the same outside company seems to track you on three separate sites, it gets blocked. You install it and mostly forget it; it is not an ad blocker, so ads that do not track you still show.</p>
+<p class="meta">Good for: Anyone who wants fewer companies watching what they read or type, without fiddling with settings &middot; Price: Free. Works on Chrome, Firefox, Edge, Opera, Brave and Safari 26.5 or later, plus Firefox and Edge on Android; not yet on iPhone Safari</p>
+<p class="go"><a href="https://privacybadger.org/" rel="noopener">Get Privacy Badger</a></p>
+<div class="src">Source: <a href="https://privacybadger.org/" rel="noopener">EFF</a></div>
+</section>
+<section class="fact">
+<h4>Small but true</h4>
+<p>Those squiggly &#x27;type these words&#x27; tests used to secretly transcribe old books. reCAPTCHA, built at Carnegie Mellon by Luis von Ahn and colleagues, paired one word the computer knew with one its scanner could not read, and your answer helped decode it. In a single year, people solving them transcribed text filling more than 17,600 books at better than 99% accuracy, including New York Times archives going back to 1851.</p>
+<div class="src">Source: <a href="https://www.npr.org/2008/08/14/93605988/web-security-words-help-digitize-old-books" rel="noopener">NPR</a> &middot; <a href="https://www.cs.cmu.edu/news/2007/carnegie-mellon-project-boosts-book-digitization-effortsystem-improves-internet-security-and" rel="noopener">Carnegie Mellon University</a></div>
+</section>
+    <div class="coming">A new issue every morning. Bookmark this page.</div>
+    <nav class="archive"><a href="../archive/">Past issues</a></nav>
+  </main>
+  <footer>The Morning AI is an independent daily AI brief. Summaries are written with AI assistance and link to their sources. Always check the source before you rely on it.</footer>
+</div>
+</body>
+</html>
