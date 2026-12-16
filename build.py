@@ -116,7 +116,7 @@ def page(issue, base):
     <div class="coming">A new issue every morning. Bookmark this page.</div>
     <nav class="archive"><a href="%(base)sarchive/">Past issues</a></nav>
   </main>
-  <footer>%(disc)s</footer>
+  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
 </div>
 </body>
 </html>
@@ -154,7 +154,7 @@ def archive(issues):
   <main><ul class="list">
 %(items)s
   </ul></main>
-  <footer>%(disc)s</footer>
+  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
 </div>
 </body>
 </html>
