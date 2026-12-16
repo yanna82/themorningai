@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-16",
+  "lead": {
+    "headline": "Apple holds back the Apple Watch features that listen to your conversations",
+    "dek": "Apple has pulled two AI features, Siri Recap and Live Rewind, from the watchOS 27.3 update, it told Axios on 14 December. Siri Recap writes summaries of real-world conversations, and Live Rewind shows a transcript of roughly the last 15 seconds of what was said. Apple says it is delaying the public release to keep refining them; both stay in the developer and public betas, and there is no new date.",
+    "why": "A watch that quietly transcribes the people around you raises an obvious question: did they agree? Axios, citing 404 Media, reports that New Hampshire's Department of Justice is looking at whether the features could clash with state consent and recording laws. Apple says they make no audio recording and will be opt-in. If you run the beta, it is polite, and in some places the law, to tell people before you capture what they say. Engadget notes early testers saw Siri Recap try to summarise a nearby TV, so do not treat the summaries as a reliable record either.",
+    "sources": [
+      {
+        "label": "Axios",
+        "url": "https://www.axios.com/2026/12/14/apple-watch-siri-ai-features"
+      },
+      {
+        "label": "Engadget",
+        "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Scams and security",
+      "headline": "Barnes and Noble shoppers warned after a breach at a review company",
+      "text": "Yotpo, an Israeli company that runs customer reviews and marketing for online shops, confirmed that an outsider got into one of its internal systems and took customer data from retailers that use it, CTech by Calcalist reported on 15 December. Barnes and Noble says first and last names, email addresses, some phone numbers and order details were exposed, but not payment information. Paper Source in the US, Filter by Molly-Mae in the UK and several Finnish brands, including Lumene, are also affected. No total number of affected people has been given.",
+      "why": "Scammers who know what you ordered can write a very convincing fake delivery or refund message, and it is peak shopping season. Barnes and Noble says it will never ask for passwords or payment details by email or text. If a message mentions your order, go to the shop's site yourself instead of clicking the link.",
+      "sources": [
+        {
+          "label": "CTech by Calcalist",
+          "url": "https://www.calcalistech.com/ctechnews/article/esivr5cyu"
+        },
+        {
+          "label": "SC Media",
+          "url": "https://www.scworld.com/brief/barnes-noble-warns-customers-of-data-breach-via-third-party-provider"
+        }
+      ]
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "UK regulator tells Meta to keep rival AI assistants on WhatsApp",
+      "text": "Britain's Competition and Markets Authority imposed an interim order on 14 December requiring Meta to let rival AI agents keep working on WhatsApp while it investigates whether Meta favours its own assistant, Muse, Reuters reported. The watchdog opened the probe on 9 December. The push came after Instinct, a personal AI assistant, said it was cut off from messaging WhatsApp users from 14 December, according to TechCrunch. Meta says its rule bars all general-purpose chatbots from its business messaging system and that people can get AI tools elsewhere.",
+      "why": "If you use a third-party AI helper inside WhatsApp in the UK, it should not vanish while the case runs. The order does not decide who is right, and Meta can be fined up to 5% of its worldwide turnover if it fails to comply.",
+      "sources": [
+        {
+          "label": "Reuters, via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/british-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        }
+      ]
+    },
+    {
+      "tag": "Models and labs",
+      "headline": "ChatGPT can now drive your Mac while you talk to it",
+      "text": "OpenAI launched Skydive on 14 December, a mode in the ChatGPT Mac app that watches a live feed of your screen and clicks, types and opens apps as you speak or type instructions. It can also draw on screen, for example circling where to click while teaching you a photo edit. OpenAI says it is 17 times faster than its earlier computer-control tool at default speed; that is the company's own figure. It is rolling out to Pro subscribers outside the UK, the EEA and Switzerland, and to Business Premium users everywhere, with Windows promised later.",
+      "why": "Most people cannot use it yet: it is not on the Free, Go or Plus plans, only the pricier Pro and Business Premium ones, and it counts against your usage limits. Moving the mouse takes control back, pressing Escape twice stops it, and it pauses before sending messages or permanently deleting files. OpenAI says it does not keep screen images, video or audio, though it may keep a transcript and action log if its safety checks flag something.",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "label": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+        }
+      ]
+    },
+    {
+      "tag": "Science and health",
+      "headline": "Chatbots are kind in a mental health crisis, but often skip the key questions",
+      "text": "A review led by UC Davis Health, published in the Journal of Medical Internet Research and announced on 14 December, pooled 29 studies of how chatbots such as ChatGPT, Claude and Gemini respond to people talking about suicide or self-harm. The bots were consistently warm and validating. But they often failed to ask about intent, plans or immediate danger, did worst when risk was moderate or unclear, and pointed people to crisis help inconsistently. Almost all the studies used simulated conversations, and none measured real-world outcomes.",
+      "why": "A chatbot can be a comforting place to talk, but it is not a crisis counsellor, and lead author Deirdra Kelly says it should not be treated as one. If you or someone you know is in danger, contact a person: in the US, call or text 988, or chat at 988lifeline.org; elsewhere, use your local emergency or crisis line.",
+      "sources": [
+        {
+          "label": "UC Davis Health",
+          "url": "https://health.ucdavis.edu/research/news/headlines/the-promise-and-limitations-of-ai-chatbots-for-mental-health/2026/12"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "Seeing AI",
+    "text": "Seeing AI is Microsoft's free camera app for people who are blind or have low vision. Point your phone at something and it reads text aloud, describes a scene or photo, scans barcodes, recognises bank notes and colours, and lets you ask follow-up questions about a document, like the prices on a receipt. It is built for accessibility, but it is also handy for reading a menu in a dark restaurant.",
+    "good_for": "People with low vision, and anyone who wants their phone to read things aloud",
+    "price": "Free, on iPhone and iPad (iOS 15 or later) and Android, in 19 languages",
+    "url": "https://apps.apple.com/app/id999062298",
+    "label": "Get it on the App Store",
+    "sources": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id999062298"
+      },
+      {
+        "label": "Microsoft",
+        "url": "https://blogs.microsoft.com/accessibility/seeing-ai-app-launches-on-android-including-new-and-updated-features-and-new-languages/"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The first spam email was an invitation to see a new computer. On 3 May 1978, Gary Thuerk, a marketer at Digital Equipment Corporation, emailed about 400 West Coast users of ARPANET, the internet's ancestor, to announce product presentations for the DECSYSTEM-20. Recipients were furious, administrators told him not to do it again, and Thuerk has said the stunt paid off for the company anyway.",
+    "sources": [
+      {
+        "label": "Computer History Museum",
+        "url": "https://www.computerhistory.org/tdih/may/3/"
+      },
+      {
+        "label": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smithsonianmag/people-have-been-email-spamming-dawn-internet-time-180963070/"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read OpenAI's Skydive announcement",
+    "url": "https://openai.com/index/meet-skydive/",
+    "text": "OpenAI's own page on how Skydive works, who gets it, how many hours a week each plan allows, and what it keeps when its safety checks are triggered."
+  },
+  "number": {
+    "value": "15 seconds",
+    "context": "Roughly how much of a conversation Apple Watch's delayed Live Rewind feature would show as a transcript, according to Engadget.",
+    "sources": [
+      {
+        "label": "Engadget",
+        "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/"
+      }
+    ]
+  }
+}
