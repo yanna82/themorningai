@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-17",
+  "lead": {
+    "headline": "Google will pay 1 billion dollars and let schools and parents switch off its AI",
+    "dek": "Google agreed on 16 December to pay 1 billion dollars to settle US Federal Trade Commission claims over Gemini and children, Reuters reported. The FTC alleged Google switched Gemini on by default for children under 13 without the parental notice and consent that US children's privacy law requires, CBS News reports, and CBS describes the penalty as a record under that law. As part of the deal, Google is backing away from its November line that schools which turned off its AI tools would lose Search.",
+    "why": "Earlier this week we reported education groups asking Google for exactly this; now it is happening. In the coming months, school administrators will be able to pick a version of Search without AI Overviews, AI Mode or Lens that still has the Web, Images, Videos, News and Books tabs, according to CBS News. Parents will be able to limit Gemini on a child's account at home. If your child has a Google account you supervise, now is a good time to open Family Link and see what is switched on.",
+    "sources": [
+      {
+        "label": "Reuters, via Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-google-pay-1-billion-154453529.html"
+      },
+      {
+        "label": "CBS News",
+        "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Scams and security",
+      "headline": "AI companies expose a fake job scheme that sent recruits toward Russia's army",
+      "text": "Anthropic, OpenAI and Meta said on 15 December they had shut down accounts used by a Moscow-registered firm, Skala Technologies, to lure men from countries including Zimbabwe, Eswatini, the Democratic Republic of the Congo, Botswana and Ecuador with ads for noncombat jobs such as driver or plumber in Russia. Anthropic says the offers were deceptive: recruits were meant to be enlisted as frontline soldiers, and the promised sign-on bonus of about 15,000 dollars was never meant to be paid in full. Of about 190 people who entered the pipeline in September, Anthropic counted at least 61 processed for visas, 15 who reached Russia and one recorded as enlisted. Anthropic says the operation used its Claude AI as a back office, for scripts, a customer database and a phone app.",
+      "why": "The playbook is the same as many job scams anywhere: slick social media ads, a friendly recruiter on WhatsApp or Telegram, and a request to install an app from outside the official store. Anthropic says the visa app it analysed could track location, read texts and call logs, record audio and wipe the phone. A real employer will not ask you to sideload an app; if a dream overseas job arrives that way, walk away and warn anyone you know who is job hunting.",
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        },
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine"
+        }
+      ]
+    },
+    {
+      "tag": "Creators and culture",
+      "headline": "Photoshop and Lightroom get an off switch for generative AI",
+      "text": "Adobe has added a setting that turns off all generative AI features in Photoshop on desktop and web, Lightroom and Lightroom Classic, TechCrunch reported on 16 December. Untick 'Enable generative AI features' in the Generative AI section of Settings and tools such as Generative Fill, Remove and Expand are greyed out, while non-generative helpers like Subject Select and masking keep working. It needs Photoshop 28.1, Lightroom Classic 16.1 or Lightroom 10.1. Illustrator and InDesign get it in January, and Premiere and After Effects in the spring.",
+      "why": "Photographers asked for this after the New York Times told freelancers not to update to the latest Photoshop because of its AI features. If you edit photos for clients, a contest or a newsroom that bans AI changes, update the app and flip the switch so nothing generative slips in by accident. Adobe says it is also working on letting people turn off individual features rather than all of them at once.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        }
+      ]
+    },
+    {
+      "tag": "Everyday apps and gadgets",
+      "headline": "Tesla's hands-free driving system gets the nod across the EU",
+      "text": "EU member states voted on 15 December to approve Tesla Assisted Driving, the system formerly called Full Self-Driving, for use on all roads, Reuters reported. No country voted against, according to a European Commission spokesperson. Tesla says rollout starts once the Commission publishes its approval, which is expected by the end of January. It will cost 99 euros a month, and the driver must still pay attention.",
+      "why": "If you drive a Tesla in the EU, you may be offered a subscription early next year; it is a driver aid, not a chauffeur, and you remain responsible. Regulators tightened driver monitoring and cut how far it may exceed the speed limit to 10%, down from 50%. Not everyone is convinced: Norway's roads authority objected to systems that can go over the limit, and the European Transport Safety Council criticised the approval process as opaque.",
+      "sources": [
+        {
+          "label": "Reuters, via Investing.com",
+          "url": "https://ca.investing.com/news/stock-market-news/eu-countries-approve-teslaassisted-driving-across-europe-5013808"
+        }
+      ]
+    },
+    {
+      "tag": "Models and labs",
+      "headline": "Google's new music AI lets you rewrite one verse and keep the rest",
+      "text": "Google DeepMind began rolling out Lyria 4 on 15 December, Music Business Worldwide reported. Google says it sketches a timestamped plan of sections, tempo, instruments and lyrics before making any audio, so you can change one part, such as a verse or the drums, without starting over. It can also turn a hummed tune into instruments, build a song around a beat you upload, switch genres and translate lyrics, with songs up to five minutes long. Every track carries Google's hidden SynthID watermark.",
+      "why": "You can try it now in Google's Flow Music and AI Studio; in the Gemini app it is an early preview for the top-tier AI Ultra plan only, with wider access promised in the coming months. If you share what you make, know that it can be detected as AI music. The training question is still live: independent musicians have a proposed class action in Illinois claiming an earlier Lyria was trained on their YouTube uploads, which Google is fighting.",
+      "sources": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google/models/lyria/"
+        },
+        {
+          "label": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "Google Family Link",
+    "text": "Family Link is Google's parental controls app. You use it to supervise a child's Google account: set daily screen time and bedtimes, approve or block apps and purchases, filter content on Search, YouTube and Chrome, and see where their Android phone is. It is the place to check what a supervised child can use today, and a sensible first stop as Google adds more controls over its AI for children.",
+    "good_for": "Parents of children with a Google account or Android phone",
+    "price": "Free, on Android and on iPhone or iPad (iOS 17 or later); some features depend on the child's device",
+    "url": "https://apps.apple.com/us/app/-/id1150085200",
+    "label": "Get it on the App Store",
+    "sources": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/us/app/-/id1150085200"
+      },
+      {
+        "label": "Google",
+        "url": "https://support.google.com/families/answer/7101025?hl=en-AU"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The first video on YouTube is 19 seconds of a man talking about elephants. Co-founder Jawed Karim uploaded 'Me at the zoo' on 23 April 2005, filmed in front of the elephants at San Diego Zoo, where he observes that the cool thing about them is their really, really, really long trunks. That is the whole video.",
+    "sources": [
+      {
+        "label": "Time",
+        "url": "https://time.com/72892/the-first-youtube-video-was-uploaded-9-years-ago-today"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read Anthropic's Economic Index report",
+    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "text": "Anthropic's own research, published 15 December, on whether AI is showing up in US productivity, jobs and pay. Its cautious estimate is that AI added 0.3 to 1 percentage point a year to productivity growth since 2025, with no clear effect yet on unemployment or wages; the authors say other causes may play a part."
+  },
+  "number": {
+    "value": "1 in 3",
+    "context": "Share of Lightroom users who use its generative AI features, according to Adobe, as reported by TechCrunch on the day Adobe added a switch to turn them off.",
+    "sources": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+      }
+    ]
+  }
+}
