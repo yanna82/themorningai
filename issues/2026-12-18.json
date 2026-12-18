@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-18",
+  "lead": {
+    "headline": "Four US states ask a judge to make AI labs prove their models are safe",
+    "dek": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued OpenAI, Anthropic, Google, Meta and SpaceX, plus China's Alibaba, DeepSeek, Moonshot AI and Z.ai, in federal court in Rhode Island on 16 December. They want work on new 'high-risk' AI models halted until independent checks show they are reasonably safe, with company-funded monitors approved by the court, public reporting of safety incidents and near misses, and at least 10% of computing power spent on safety research. The states say they are not seeking fines and not trying to restrain everyday commercial AI.",
+    "why": "Nothing changes in the chatbots you use today: the states say the case is aimed at the next generation of the most powerful models, not the apps already on your phone. One part is closer to home: the complaint also accuses the companies of breaking the US children's privacy law. The companies push back. OpenAI pointed to its own testing and outside reviews, and Anthropic said it supports strong government oversight and independent evaluation but disagrees with the lawsuit's claims, CBS News reported. The states have asked for a fast preliminary ruling, so the first sign of whether a judge is persuaded could come well before any trial.",
+    "sources": [
+      {
+        "label": "Rhode Island Attorney General",
+        "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+      },
+      {
+        "label": "CBS News",
+        "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "tag": "Scams and security",
+      "headline": "Booking.com says a partner that checks guests' ID documents was breached",
+      "text": "Booking.com is warning that a third-party company it uses for identity checks suffered a breach exposing personal details from ID documents, the images people uploaded for verification and the results of those checks, BleepingComputer reported on 17 December. Booking.com says its own systems were not compromised and has not named the provider. It has also not said how many people are affected, when it happened, or whether guests, property owners or both are involved.",
+      "why": "If you have ever uploaded a passport or driving licence to Booking.com, assume a scammer could know what is on it. Treat any message about your stay that asks for card details, a bank transfer or a 'verification' payment as suspect, even if it quotes your real booking, and check it in the Booking.com app instead. Keep an eye on your bank and card statements over the holidays.",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data"
+        }
+      ]
+    },
+    {
+      "tag": "Everyday gadgets",
+      "headline": "Meta's AI agent Muse arrives on its smart glasses, with trade-offs",
+      "text": "Meta began rolling out its Muse agent to its smart glasses in the US as a beta on 16 December, TechCrunch reported. You wake it with a name you choose, talk to it naturally, and it can use the glasses' camera and microphone and work on tasks in the background, then report back. Digital Trends lists the supported models as second- and third-generation Ray-Ban Meta, Ray-Ban Meta Audio, Oakley Meta HSTN and Vanguard, and Meta's own glasses line.",
+      "why": "If you own a pair, switching is optional and has costs. Some music, calling, messaging and navigation features do not work with Muse yet, Live AI and automatic capture are off while it runs, and you cannot run Muse and the regular Meta AI at the same time, according to Digital Trends. Glasses chats also count against the same weekly usage allowance as the app. You can switch back in the Meta AI app's device settings.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        },
+        {
+          "label": "Digital Trends",
+          "url": "https://www.digitaltrends.com/wearables/metas-muse-ai-agent-has-arrived-on-its-smart-glasses-though-with-a-few-trade-offs-for-now/"
+        }
+      ]
+    },
+    {
+      "tag": "Models and labs",
+      "headline": "Google builds an AI bug hunter and keeps it behind a velvet rope",
+      "text": "Google DeepMind introduced Gemini Titanium on 16 December, a model trained to find and fix software security holes, take apart malware and test systems the way an attacker would. Access is limited to vetted partners such as security firms, critical infrastructure operators and allied governments. Google says its Chrome team used it to find 140 previously unknown flaws and that five testers reported more than 100 new ones in 48 hours. These are Google's own figures, and CyberScoop notes the benchmarks were largely of Google's choosing.",
+      "why": "You cannot use it, but you may benefit from it: Google says Titanium should speed up the pipeline that fixes security bugs in Chrome. The catch is that a fix only protects you once it is installed. Leave automatic updates on for your browser and phone, and when Chrome asks to relaunch, let it.",
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        },
+        {
+          "label": "CyberScoop",
+          "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/"
+        }
+      ]
+    },
+    {
+      "tag": "Chips and data centres",
+      "headline": "TSMC plans a 22.6 billion dollar chip plant in Texas",
+      "text": "TSMC, the company that makes chips for many of the world's phones and AI systems, said on 17 December that it plans to build a factory in Brazos County, Texas, its third US manufacturing site after Washington state and Arizona. In a filing with the US Securities and Exchange Commission, it put the cost at about 22.6 billion dollars and said the plant would use its 2-nanometre process, its most advanced. TSMC has started buying land and ordering equipment, but gave no date for when production starts.",
+      "why": "TSMC says the plant will create more than 2,000 skilled jobs directly, plus tens of thousands of construction and indirect jobs, so if you live in central Texas this is a big local employer arriving. For everyone else, more cutting-edge chips made in the US could make phones and AI services less exposed to supply shocks, though that is years away.",
+      "sources": [
+        {
+          "label": "TSMC filing, SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm"
+        }
+      ]
+    }
+  ],
+  "tool": {
+    "name": "Libby",
+    "text": "Libby is the free library app from OverDrive: sign in with your library card and borrow ebooks, audiobooks and magazines without leaving the sofa. It feels like a tidy reading app, with offline downloads, holds that notify you when your turn comes up, adjustable text, and audiobooks at up to three times speed with a sleep timer and car playback. What you can borrow depends on what your local library carries, and sending books to a Kindle works only with US libraries.",
+    "good_for": "Anyone with a library card and a long holiday train ride",
+    "price": "Free with a library card; on iPhone, Android, Fire tablets and the web",
+    "url": "https://www.overdrive.com/apps/libby",
+    "label": "Get Libby",
+    "sources": [
+      {
+        "label": "OverDrive",
+        "url": "https://www.overdrive.com/apps/libby"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The very first .com address was registered on 15 March 1985, and it was symbolics.com, belonging to a Massachusetts computer maker called Symbolics. The company is long gone but the website is still online. The gold rush started slowly: there were still fewer than 100 .com names in 1987.",
+    "sources": [
+      {
+        "label": "CBS News",
+        "url": "https://www.cbsnews.com/news/com-domain-30-year-anniversary"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read the attorneys general's announcement",
+    "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+    "text": "The Rhode Island Attorney General's own summary of the 16 December lawsuit, including the full list of what the four states are asking a judge to order, from independent monitors to protection for whistleblowers."
+  },
+  "number": {
+    "value": "10%",
+    "context": "The minimum share of their computing power the four suing states want AI companies to spend on safety research, according to the Rhode Island Attorney General's announcement of the lawsuit.",
+    "sources": [
+      {
+        "label": "Rhode Island Attorney General",
+        "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+      }
+    ]
+  }
+}
