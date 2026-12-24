@@ -28,8 +28,8 @@
   .src a { color:var(--muted); }
   .grid { display:grid; grid-template-columns:1fr 1fr; }
   .story { padding:24px 0; border-bottom:1px solid var(--line); }
-  .story:nth-child(odd) { padding-right:28px; border-right:1px solid var(--line); }
-  .story:nth-child(even) { padding-left:28px; }
+  .col:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .col:last-child { padding-left:28px; }
   .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
   .story p { margin:0 0 8px; font-size:17px; }
   .story .why { font-size:15px; }
@@ -54,28 +54,29 @@
   footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
   @media (max-width:700px) {
     .grid, .extras { grid-template-columns:1fr; }
-    .story:nth-child(odd), .story:nth-child(even), .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .col:first-child, .col:last-child, .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
     .topbar span:last-child { display:none; }
   }
   @media (min-width:1000px) {
     .wrap { max-width:1180px; }
-    main { display:grid; grid-template-columns:1fr 1fr 1fr; grid-template-areas:"lead lead s1" "s2 s3 s4" "tool click number" "fact fact fact"; }
+    main { display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); grid-template-areas:"l l l m m m m m m r r r" "t t t t c c c c n n n n" "f f f f f f f f f f f f"; }
     .grid, .extras { display:contents; }
-    .lead { grid-area:lead; padding:28px 32px 28px 0; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); }
+    .lead { grid-area:m; padding:28px 30px; border-bottom:0; }
     .lead h2 { font-size:clamp(38px,4vw,52px); }
     .lead .dek, .lead .why { max-width:none; }
-    .story { padding:22px 26px; border-right:1px solid var(--line); border-bottom:1px solid var(--ink); }
-    .story h3 { font-size:21px; }
-    .story:nth-child(1) { grid-area:s1; padding:22px 0 22px 26px; border-right:0; }
-    .story:nth-child(2) { grid-area:s2; padding-left:0; }
-    .story:nth-child(3) { grid-area:s3; }
-    .story:nth-child(4) { grid-area:s4; padding-right:0; border-right:0; }
-    .tool { grid-area:tool; margin:0; border:0; border-right:1px solid var(--line); background:#f1eadb; padding:22px 24px; }
+    .col:first-child { grid-area:l; padding:4px 24px 0 0; }
+    .col:last-child { grid-area:r; padding:4px 0 0 24px; border-left:1px solid var(--line); }
+    .story:last-child { border-bottom:0; }
+    .story h3 { font-size:20px; }
+    .story p { font-size:15px; line-height:1.5; }
+    .story .why { font-size:14px; line-height:1.5; }
+    .tool, .extra { border-top:4px double var(--ink); }
+    .tool { grid-area:t; margin:0; border-width:4px 1px 0 0; border-style:double solid solid; border-color:var(--ink) var(--line); background:#f1eadb; padding:22px 24px; }
     .tool h3 { font-size:24px; }
     .extra { padding:22px 26px; }
-    .extra:first-child { grid-area:click; border-right:1px solid var(--line); }
-    .extra:last-child { grid-area:number; padding-right:0; border-right:0; }
-    .fact { grid-area:fact; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
+    .extra:first-child { grid-area:c; border-right:1px solid var(--line); }
+    .extra:last-child { grid-area:n; padding-right:0; border-right:0; }
+    .fact { grid-area:f; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
     .fact p { margin:0 auto; max-width:820px; }
     .coming, nav.archive { grid-column:1 / -1; }
   }
@@ -97,40 +98,44 @@
   <main>
 <article class="lead">
 <div class="kicker">Top story</div>
-<h2>ChatGPT can now look through your phone camera while you talk to it</h2>
+<figure class="pic"><img src="images/2026-12-19-lead.jpg" alt="Two hands holding up a phone with its camera open, framing a tree-lined park path" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Holding_iPhone_Taking_Picture_in_Paris%27_Park_(Unsplash).jpg" rel="noopener">Lubo Minar / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a> &middot; cropped</figcaption></figure><h2>ChatGPT can now look through your phone camera while you talk to it</h2>
 <p class="dek">OpenAI on 18 December released GPT-Live-1.2, a new version of the model behind ChatGPT&#x27;s voice mode, and it can now understand live video, TechCrunch reported. Point your camera at something and ask about it, or share your phone screen. OpenAI&#x27;s examples include translating a menu, working out what a spare part in an appliance does and walking you through assembling furniture. Paying users on Plus, Pro, Business and Enterprise get it as the default voice mode with video and screen sharing; Free and Go users get a lighter variant called GPT-Live-1.2-Quip. OpenAI also added 15 new voices, including UK, Indian, Australian and Irish English, Mandarin and Turkish.</p>
 <div class="why"><b>Why it matters</b>This is the most useful kind of AI upgrade: no typing, just show it the problem. The flat-pack wardrobe and the foreign menu are exactly where it should shine. Two things to keep in mind. First, OpenAI&#x27;s improvement claims are its own, and TechCrunch&#x27;s report does not say how video or shared screens are stored or used, so check your ChatGPT data settings before pointing it at anything private, and stop screen sharing before you open your banking app. Second, a confident answer about which wire goes where is still a guess: for anything electrical or gas, use it to understand the manual, not to replace it.</div>
 <div class="src">Source: <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" rel="noopener">TechCrunch</a></div>
 </article>
 <section class="grid">
+<div class="col">
 <article class="story">
 <div class="kicker">Science and health</div>
-<h3>Anthropic publishes hundreds of AI biology hunches and offers 100 million dollars to test them</h3>
+<figure class="pic"><img src="images/2026-12-19-1.jpg" alt="A hummingbird hovering beside a flower" loading="lazy"><figcaption>A rufous-tailed hummingbird in Ecuador &middot; <a href="https://commons.wikimedia.org/wiki/File:Rufous-tailed_Hummingbird_(54567044907).jpg" rel="noopener">Andy Morffew / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> &middot; cropped</figcaption></figure><h3>Anthropic publishes hundreds of AI biology hunches and offers 100 million dollars to test them</h3>
 <p>Anthropic released Claude Conjectures on 17 December, an open catalog of several hundred biology ideas that teams of its Claude AI agents found by combing public genetic and protein data over about two months. The company says the agents produced tens of thousands of candidates and human scientists refined the ones it published. Examples include genetic codes that may read eight letters at a time instead of three, a family of shark genes that might explain their sense of smell, and a possible loss of a type of immune cell in hummingbirds. Academic and nonprofit labs can apply for 120,000 dollars in cash plus 100,000 dollars in Claude credits per idea, from a pot of up to 100 million dollars.</p>
 <div class="why"><b>Why it matters</b>Anthropic is careful to call these conjectures, not discoveries: it says some will turn out to be wrong and some may already be known, and it has early lab evidence for only four. That honesty is the useful part. Next time you read that an AI &#x27;discovered&#x27; something, ask the same question: has anyone tested it in a lab yet? If you work in a university or nonprofit lab, applications have no fixed deadline and review starts in the first week of January, according to Anthropic.</div>
 <div class="src">Source: <a href="https://www.anthropic.com/conjectures" rel="noopener">Anthropic</a> &middot; <a href="https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/" rel="noopener">Fortune</a></div>
 </article>
 <article class="story">
 <div class="kicker">Chips, energy and data centres</div>
-<h3>Louisiana approves seven more gas power plants for Meta&#x27;s AI data centres</h3>
+<figure class="pic"><img src="images/2026-12-19-2.jpg" alt="Steam rising from a long row of cooling towers at a gas power plant beyond a field" loading="lazy"><figcaption>A gas power plant in Wisconsin, not one of the Louisiana plants &middot; <a href="https://commons.wikimedia.org/wiki/File:Fox_Energy_Center,_Kaukauna,_WI.jpg" rel="noopener">Chad Davis / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> &middot; cropped</figcaption></figure><h3>Louisiana approves seven more gas power plants for Meta&#x27;s AI data centres</h3>
 <p>Louisiana&#x27;s Public Service Commission voted 4 to 1 on 16 December to approve seven new natural gas power plants to help run two Meta AI data centres in rural Richland Parish, WWNO, New Orleans public radio, reported. That brings the total to ten plants, after three were approved in August 2025. The project is expected to draw about 4,500 megawatts, roughly four times the peak summer demand of New Orleans. The one commissioner who voted no, Davante Lewis, said he could not support asking ratepayers to shoulder the risks.</p>
 <div class="why"><b>Why it matters</b>This is what &#x27;AI needs a lot of power&#x27; looks like on the ground: not a cloud, but power plants. Critics in Louisiana worry that ordinary customers will end up paying for the build-out later, and WWNO&#x27;s report does not say how costs will be shared or what it means for bills. Wherever you live, data centre power deals are now decided by your state or local utility regulator, and those hearings usually take public comments.</div>
 <div class="src">Source: <a href="https://www.wwno.org/economy/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote" rel="noopener">WWNO</a></div>
 </article>
+</div>
+<div class="col">
 <article class="story">
 <div class="kicker">Rules and courts</div>
-<h3>Pennsylvania starts requiring labels on misleading AI-made ads on 21 December</h3>
+<figure class="pic"><img src="images/2026-12-19-3.jpg" alt="The Pennsylvania State Capitol with its green dome under a blue sky" loading="lazy"><figcaption>The Pennsylvania State Capitol in Harrisburg &middot; <a href="https://commons.wikimedia.org/wiki/File:2022_Pennsylvania_State_Capitol_01.jpg" rel="noopener">Farragutful / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> &middot; cropped</figcaption></figure><h3>Pennsylvania starts requiring labels on misleading AI-made ads on 21 December</h3>
 <p>Pennsylvania&#x27;s Artificial Intelligence Deceptive Advertising Act, signed by Governor Josh Shapiro on 22 October, takes effect on 21 December, The Next Web reported. Advertisers who knowingly or recklessly run ads with AI-generated or heavily AI-edited images, video, audio or text must say so clearly when the content would give a false impression about what is being sold. The label has to appear the first time you see the ad, in the same format, and audio warnings must be slow and loud enough to understand. Parody, satire, obviously fictional content and text-only ads are exempt, and courts can impose fines of up to 3,000 dollars.</p>
 <div class="why"><b>Why it matters</b>It is a narrow rule: an ad that uses AI but does not mislead you needs no label, so do not read a missing label as a guarantee that a photo is real. But if you live in Pennsylvania and see a product ad that clearly fakes what you are buying with no AI disclosure, the state attorney general and district attorneys can now take action on it.</div>
 <div class="src">Source: <a href="https://thenextweb.com/news/pennsylvania-ai-ads-label-law-act-99" rel="noopener">The Next Web</a></div>
 </article>
 <article class="story">
 <div class="kicker">Everyday apps</div>
-<h3>Digital rights group EFF asks Google to let everyone switch off AI in Search</h3>
+<figure class="pic"><img src="images/2026-12-19-4.jpg" alt="Hands typing on a laptop with a dark screen" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg" rel="noopener">Simon Hattinga Verschure / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a> &middot; cropped</figcaption></figure><h3>Digital rights group EFF asks Google to let everyone switch off AI in Search</h3>
 <p>The Electronic Frontier Foundation on 18 December called on Google to let all users, not just schools, turn off AI features in Search, TechCrunch reported. The nonprofit points to Google&#x27;s recent 1 billion dollar settlement with the US Federal Trade Commission, in which Google agreed to let schools disable AI in Search, and argues this undercuts Google&#x27;s earlier position that AI and Search are too deeply integrated to separate. Until Google acts, the EFF is pointing people to Just the Links, its free browser extension that hides AI Overviews on Google and Bing.</p>
 <div class="why"><b>Why it matters</b>This is new since our 17 December lead on the school settlement: now there is pressure for the same switch for everyone, and a workaround you can use today. Just the Links works in Firefox, Chrome, Safari, Edge, Brave and Vivaldi, and on Firefox for Android and Safari on iPhone. The EFF says it does not collect data about you or your searches. Two caveats from the EFF itself: the Google trick it uses is a workaround people discovered, not an official setting, and AI-written pages can still show up in your results.</div>
 <div class="src">Source: <a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" rel="noopener">TechCrunch</a> &middot; <a href="https://eff.org/jtl" rel="noopener">EFF</a></div>
 </article>
+</div>
 </section>
 <section class="extras">
 <div class="extra">

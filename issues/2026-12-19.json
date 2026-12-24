@@ -9,7 +9,16 @@
         "label": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
       }
-    ]
+    ],
+    "image": {
+      "src": "images/2026-12-19-lead.jpg",
+      "alt": "Two hands holding up a phone with its camera open, framing a tree-lined park path",
+      "credit": "Lubo Minar / Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Holding_iPhone_Taking_Picture_in_Paris%27_Park_(Unsplash).jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "cropped"
+    }
   },
   "stories": [
     {
@@ -26,7 +35,17 @@
           "label": "Fortune",
           "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
         }
-      ]
+      ],
+      "image": {
+        "src": "images/2026-12-19-1.jpg",
+        "alt": "A hummingbird hovering beside a flower",
+        "caption": "A rufous-tailed hummingbird in Ecuador",
+        "credit": "Andy Morffew / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Rufous-tailed_Hummingbird_(54567044907).jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "cropped"
+      }
     },
     {
       "tag": "Chips, energy and data centres",
@@ -38,7 +57,17 @@
           "label": "WWNO",
           "url": "https://www.wwno.org/economy/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote"
         }
-      ]
+      ],
+      "image": {
+        "src": "images/2026-12-19-2.jpg",
+        "alt": "Steam rising from a long row of cooling towers at a gas power plant beyond a field",
+        "caption": "A gas power plant in Wisconsin, not one of the Louisiana plants",
+        "credit": "Chad Davis / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Fox_Energy_Center,_Kaukauna,_WI.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "cropped"
+      }
     },
     {
       "tag": "Rules and courts",
@@ -50,7 +79,17 @@
           "label": "The Next Web",
           "url": "https://thenextweb.com/news/pennsylvania-ai-ads-label-law-act-99"
         }
-      ]
+      ],
+      "image": {
+        "src": "images/2026-12-19-3.jpg",
+        "alt": "The Pennsylvania State Capitol with its green dome under a blue sky",
+        "caption": "The Pennsylvania State Capitol in Harrisburg",
+        "credit": "Farragutful / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:2022_Pennsylvania_State_Capitol_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "cropped"
+      }
     },
     {
       "tag": "Everyday apps",
@@ -66,7 +105,16 @@
           "label": "EFF",
           "url": "https://eff.org/jtl"
         }
-      ]
+      ],
+      "image": {
+        "src": "images/2026-12-19-4.jpg",
+        "alt": "Hands typing on a laptop with a dark screen",
+        "credit": "Simon Hattinga Verschure / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "cropped"
+      }
     }
   ],
   "tool": {

@@ -30,15 +30,22 @@ def sources_html(sources):
 
 
 def fig_html(img, base):
-    """Optional image: {"src": "images/x.jpg", "alt": "...", "credit": "Name / Unsplash", "credit_url": "...", "license": "Unsplash License", "ai": false}"""
+    """Optional image: {"src": "images/x.jpg", "alt": "...", "caption": "optional", "credit": "Name / Unsplash", "credit_url": "...", "license": "CC BY 2.0", "license_url": "...", "changes": "cropped", "ai": false}"""
     if not img:
         return ""
     credit = e(img.get("credit", ""))
     if img.get("credit_url"):
         credit = '<a href="%s" rel="noopener">%s</a>' % (e(img["credit_url"]), credit)
-    bits = [credit] if credit else []
+    bits = [e(img["caption"])] if img.get("caption") else []
+    if credit:
+        bits.append(credit)
     if img.get("license"):
-        bits.append(e(img["license"]))
+        lic = e(img["license"])
+        if img.get("license_url"):
+            lic = '<a href="%s" rel="license noopener">%s</a>' % (e(img["license_url"]), lic)
+        bits.append(lic)
+    if img.get("changes"):
+        bits.append(e(img["changes"]))
     if img.get("ai"):
         bits.append("AI-generated illustration")
     return ('<figure class="pic"><img src="%s%s" alt="%s" loading="lazy"><figcaption>%s</figcaption></figure>'
@@ -78,7 +85,10 @@ def page(issue, base):
         kick = e(s["tag"]) if s.get("tag") else "%02d" % i
         cards.append('<article class="story">\n<div class="kicker">%s</div>\n%s<h3>%s</h3>\n<p>%s</p>\n%s\n%s\n</article>'
                      % (kick, fig_html(s.get("image"), base), e(s["headline"]), e(s["text"]), why_html(s["why"]), sources_html(s["sources"])))
-    out.append('<section class="grid">\n%s\n</section>' % "\n".join(cards))
+    # Two columns of stories; on wide screens they sit left and right of the lead.
+    half = (len(cards) + 1) // 2
+    cols = "\n".join('<div class="col">\n%s\n</div>' % "\n".join(c) for c in (cards[:half], cards[half:]))
+    out.append('<section class="grid">\n%s\n</section>' % cols)
     c, n = issue["click"], issue["number"]
     out.append('<section class="extras">\n<div class="extra">\n<h4>Worth a click</h4>\n<p><a href="%s" rel="noopener">%s</a>. %s</p>\n</div>\n'
                '<div class="extra">\n<h4>Number of the day</h4>\n<div class="big">%s</div>\n<p>%s</p>%s\n</div>\n</section>'
