@@ -30,13 +30,15 @@ def sources_html(sources):
 
 
 def fig_html(img, base):
-    """Optional image: {"src": "images/x.jpg", "alt": "...", "credit": "Name / Unsplash", "credit_url": "...", "license": "CC BY 2.0", "license_url": "...", "changes": "cropped", "ai": false}"""
+    """Optional image: {"src": "images/x.jpg", "alt": "...", "caption": "optional", "credit": "Name / Unsplash", "credit_url": "...", "license": "CC BY 2.0", "license_url": "...", "changes": "cropped", "ai": false}"""
     if not img:
         return ""
     credit = e(img.get("credit", ""))
     if img.get("credit_url"):
         credit = '<a href="%s" rel="noopener">%s</a>' % (e(img["credit_url"]), credit)
-    bits = [credit] if credit else []
+    bits = [e(img["caption"])] if img.get("caption") else []
+    if credit:
+        bits.append(credit)
     if img.get("license"):
         lic = e(img["license"])
         if img.get("license_url"):
