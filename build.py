@@ -78,7 +78,10 @@ def page(issue, base):
         kick = e(s["tag"]) if s.get("tag") else "%02d" % i
         cards.append('<article class="story">\n<div class="kicker">%s</div>\n%s<h3>%s</h3>\n<p>%s</p>\n%s\n%s\n</article>'
                      % (kick, fig_html(s.get("image"), base), e(s["headline"]), e(s["text"]), why_html(s["why"]), sources_html(s["sources"])))
-    out.append('<section class="grid">\n%s\n</section>' % "\n".join(cards))
+    # Two columns of stories; on wide screens they sit left and right of the lead.
+    half = (len(cards) + 1) // 2
+    cols = "\n".join('<div class="col">\n%s\n</div>' % "\n".join(c) for c in (cards[:half], cards[half:]))
+    out.append('<section class="grid">\n%s\n</section>' % cols)
     c, n = issue["click"], issue["number"]
     out.append('<section class="extras">\n<div class="extra">\n<h4>Worth a click</h4>\n<p><a href="%s" rel="noopener">%s</a>. %s</p>\n</div>\n'
                '<div class="extra">\n<h4>Number of the day</h4>\n<div class="big">%s</div>\n<p>%s</p>%s\n</div>\n</section>'

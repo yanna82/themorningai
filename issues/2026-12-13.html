@@ -28,8 +28,8 @@
   .src a { color:var(--muted); }
   .grid { display:grid; grid-template-columns:1fr 1fr; }
   .story { padding:24px 0; border-bottom:1px solid var(--line); }
-  .story:nth-child(odd) { padding-right:28px; border-right:1px solid var(--line); }
-  .story:nth-child(even) { padding-left:28px; }
+  .col:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .col:last-child { padding-left:28px; }
   .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
   .story p { margin:0 0 8px; font-size:17px; }
   .story .why { font-size:15px; }
@@ -54,28 +54,29 @@
   footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
   @media (max-width:700px) {
     .grid, .extras { grid-template-columns:1fr; }
-    .story:nth-child(odd), .story:nth-child(even), .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .col:first-child, .col:last-child, .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
     .topbar span:last-child { display:none; }
   }
   @media (min-width:1000px) {
     .wrap { max-width:1180px; }
-    main { display:grid; grid-template-columns:1fr 1fr 1fr; grid-template-areas:"lead lead s1" "s2 s3 s4" "tool click number" "fact fact fact"; }
+    main { display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); grid-template-areas:"l l l m m m m m m r r r" "t t t t c c c c n n n n" "f f f f f f f f f f f f"; }
     .grid, .extras { display:contents; }
-    .lead { grid-area:lead; padding:28px 32px 28px 0; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); }
+    .lead { grid-area:m; padding:28px 30px; border-bottom:0; }
     .lead h2 { font-size:clamp(38px,4vw,52px); }
     .lead .dek, .lead .why { max-width:none; }
-    .story { padding:22px 26px; border-right:1px solid var(--line); border-bottom:1px solid var(--ink); }
-    .story h3 { font-size:21px; }
-    .story:nth-child(1) { grid-area:s1; padding:22px 0 22px 26px; border-right:0; }
-    .story:nth-child(2) { grid-area:s2; padding-left:0; }
-    .story:nth-child(3) { grid-area:s3; }
-    .story:nth-child(4) { grid-area:s4; padding-right:0; border-right:0; }
-    .tool { grid-area:tool; margin:0; border:0; border-right:1px solid var(--line); background:#f1eadb; padding:22px 24px; }
+    .col:first-child { grid-area:l; padding:4px 24px 0 0; }
+    .col:last-child { grid-area:r; padding:4px 0 0 24px; border-left:1px solid var(--line); }
+    .story:last-child { border-bottom:0; }
+    .story h3 { font-size:20px; }
+    .story p { font-size:15px; line-height:1.5; }
+    .story .why { font-size:14px; line-height:1.5; }
+    .tool, .extra { border-top:4px double var(--ink); }
+    .tool { grid-area:t; margin:0; border-width:4px 1px 0 0; border-style:double solid solid; border-color:var(--ink) var(--line); background:#f1eadb; padding:22px 24px; }
     .tool h3 { font-size:24px; }
     .extra { padding:22px 26px; }
-    .extra:first-child { grid-area:click; border-right:1px solid var(--line); }
-    .extra:last-child { grid-area:number; padding-right:0; border-right:0; }
-    .fact { grid-area:fact; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
+    .extra:first-child { grid-area:c; border-right:1px solid var(--line); }
+    .extra:last-child { grid-area:n; padding-right:0; border-right:0; }
+    .fact { grid-area:f; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
     .fact p { margin:0 auto; max-width:820px; }
     .coming, nav.archive { grid-column:1 / -1; }
   }
@@ -103,6 +104,7 @@
 <div class="src">Source: <a href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/" rel="noopener">Fortune</a> &middot; <a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode" rel="noopener">VentureBeat</a></div>
 </article>
 <section class="grid">
+<div class="col">
 <article class="story">
 <div class="kicker">Everyday apps and gadgets</div>
 <h3>A Logitech cloud outage left Harmony TV remotes stuck for days</h3>
@@ -117,6 +119,8 @@
 <div class="why"><b>Why it matters</b>It is the second time in two weeks: the same services were taken down after an attempted attack on 28 November, The Record reported. A digital ID in your phone is handy until the server behind it goes dark, so keep the physical card with you when you travel or need to prove who you are.</div>
 <div class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/" rel="noopener">BleepingComputer</a> &middot; <a href="https://therecord.media/czechia-cyberattack-europe-hackers" rel="noopener">The Record</a></div>
 </article>
+</div>
+<div class="col">
 <article class="story">
 <div class="kicker">Chips, energy and data centres</div>
 <h3>Two-thirds of planned Texas data centres have no customer yet</h3>
@@ -131,6 +135,7 @@
 <div class="why"><b>Why it matters</b>The worry is AI being used to build the next AI faster than people can check it. These bills are proposals, not law, but Encode also co-sponsored SB 53, the 2025 California law that requires major AI developers to be more open about safety, so this group&#x27;s ideas can travel. OpenAI pointed to times it paused or delayed training on safety grounds, and both companies say they support mandatory safety rules.</div>
 <div class="src">Source: <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" rel="noopener">TechCrunch</a></div>
 </article>
+</div>
 </section>
 <section class="extras">
 <div class="extra">

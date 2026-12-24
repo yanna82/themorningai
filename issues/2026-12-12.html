@@ -28,8 +28,8 @@
   .src a { color:var(--muted); }
   .grid { display:grid; grid-template-columns:1fr 1fr; }
   .story { padding:24px 0; border-bottom:1px solid var(--line); }
-  .story:nth-child(odd) { padding-right:28px; border-right:1px solid var(--line); }
-  .story:nth-child(even) { padding-left:28px; }
+  .col:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .col:last-child { padding-left:28px; }
   .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
   .story p { margin:0 0 8px; font-size:17px; }
   .story .why { font-size:15px; }
@@ -54,28 +54,29 @@
   footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
   @media (max-width:700px) {
     .grid, .extras { grid-template-columns:1fr; }
-    .story:nth-child(odd), .story:nth-child(even), .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .col:first-child, .col:last-child, .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
     .topbar span:last-child { display:none; }
   }
   @media (min-width:1000px) {
     .wrap { max-width:1180px; }
-    main { display:grid; grid-template-columns:1fr 1fr 1fr; grid-template-areas:"lead lead s1" "s2 s3 s4" "tool click number" "fact fact fact"; }
+    main { display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); grid-template-areas:"l l l m m m m m m r r r" "t t t t c c c c n n n n" "f f f f f f f f f f f f"; }
     .grid, .extras { display:contents; }
-    .lead { grid-area:lead; padding:28px 32px 28px 0; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); }
+    .lead { grid-area:m; padding:28px 30px; border-bottom:0; }
     .lead h2 { font-size:clamp(38px,4vw,52px); }
     .lead .dek, .lead .why { max-width:none; }
-    .story { padding:22px 26px; border-right:1px solid var(--line); border-bottom:1px solid var(--ink); }
-    .story h3 { font-size:21px; }
-    .story:nth-child(1) { grid-area:s1; padding:22px 0 22px 26px; border-right:0; }
-    .story:nth-child(2) { grid-area:s2; padding-left:0; }
-    .story:nth-child(3) { grid-area:s3; }
-    .story:nth-child(4) { grid-area:s4; padding-right:0; border-right:0; }
-    .tool { grid-area:tool; margin:0; border:0; border-right:1px solid var(--line); background:#f1eadb; padding:22px 24px; }
+    .col:first-child { grid-area:l; padding:4px 24px 0 0; }
+    .col:last-child { grid-area:r; padding:4px 0 0 24px; border-left:1px solid var(--line); }
+    .story:last-child { border-bottom:0; }
+    .story h3 { font-size:20px; }
+    .story p { font-size:15px; line-height:1.5; }
+    .story .why { font-size:14px; line-height:1.5; }
+    .tool, .extra { border-top:4px double var(--ink); }
+    .tool { grid-area:t; margin:0; border-width:4px 1px 0 0; border-style:double solid solid; border-color:var(--ink) var(--line); background:#f1eadb; padding:22px 24px; }
     .tool h3 { font-size:24px; }
     .extra { padding:22px 26px; }
-    .extra:first-child { grid-area:click; border-right:1px solid var(--line); }
-    .extra:last-child { grid-area:number; padding-right:0; border-right:0; }
-    .fact { grid-area:fact; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
+    .extra:first-child { grid-area:c; border-right:1px solid var(--line); }
+    .extra:last-child { grid-area:n; padding-right:0; border-right:0; }
+    .fact { grid-area:f; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
     .fact p { margin:0 auto; max-width:820px; }
     .coming, nav.archive { grid-column:1 / -1; }
   }
@@ -103,6 +104,7 @@
 <div class="src">Source: <a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/" rel="noopener">BleepingComputer</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers" rel="noopener">Al Jazeera, with Reuters</a></div>
 </article>
 <section class="grid">
+<div class="col">
 <article class="story">
 <div class="kicker">Work and money</div>
 <h3>An Anthropic co-founder is giving a share to nearly 20 million American kids</h3>
@@ -117,6 +119,8 @@
 <div class="why"><b>Why it matters</b>An app that promises to cancel your subscriptions was, the FTC alleges, hard to cancel itself. The order would require Rocket Money to make cancelling easy and to get clear consent before charging. If you use it, check which paid tiers or auto-renewing services you are signed up for. The FTC has not said whether any of the money will go back to users.</div>
 <div class="src">Source: <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions" rel="noopener">FTC</a></div>
 </article>
+</div>
+<div class="col">
 <article class="story">
 <div class="kicker">Science and health</div>
 <h3>Radiologists and AI read brain tumour scans better as a team</h3>
@@ -131,6 +135,7 @@
 <div class="why"><b>Why it matters</b>AI&#x27;s power needs now show up as noise next door, not just on a bill. TechCrunch notes the wall will do nothing about air pollution: an MIT study it cites found nitrogen oxide emissions near one site 19 times what turbines with standard controls would release. A wall stops sound, not air. If a data centre is proposed near you, local hearings are where noise and emissions limits get set.</div>
 <div class="src">Source: <a href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/" rel="noopener">TechCrunch</a></div>
 </article>
+</div>
 </section>
 <section class="extras">
 <div class="extra">
