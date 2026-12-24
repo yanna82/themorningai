@@ -14,6 +14,25 @@ DISCLAIMER = ("The Morning AI is an independent daily AI brief. Summaries are wr
               "and link to their sources. Always check the source before you rely on it.")
 
 
+# Most words each part may have, so the front page stays short and its columns balance.
+LIMITS = {"lead.dek": 80, "lead.why": 50, "stories.text": 40, "stories.why": 25,
+          "tool.text": 50, "fact.text": 45, "click.text": 30, "number.context": 30}
+
+
+def too_long(issue):
+    """List the parts of an issue that go over LIMITS."""
+    found = []
+    for key, limit in LIMITS.items():
+        part, field = key.split(".")
+        items = issue.get(part) or []
+        for n, item in enumerate(items if isinstance(items, list) else [items], start=1):
+            words = len(str(item.get(field, "")).split())
+            if words > limit:
+                where = "story %d" % n if part == "stories" else part
+                found.append("too long: %s %s has %d words, limit %d" % (where, field, words, limit))
+    return found
+
+
 def e(s):
     return html.escape(str(s), quote=True)
 
@@ -121,7 +140,7 @@ def page(issue, base):
     <h1><a href="%(base)s./" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
     <p>%(tag)s</p>
   </header>
-  <main>
+  <main%(cls)s>
 %(body)s
     <div class="coming">A new issue every morning. Bookmark this page.</div>
     <nav class="archive"><a href="%(base)sarchive/">Past issues</a></nav>
@@ -131,7 +150,8 @@ def page(issue, base):
 </body>
 </html>
 """ % dict(title=e(title), desc=e(desc), canon=("" if base == "" else "issues/%s.html" % issue["date"]),
-           css=CSS, date=e(long_date(issue["date"])), base=base, tag=e(TAGLINE), body=body, disc=e(DISCLAIMER))
+           css=CSS, date=e(long_date(issue["date"])), base=base,
+           cls="" if lead.get("image") else ' class="nophoto"', tag=e(TAGLINE), body=body, disc=e(DISCLAIMER))
 
 
 def archive(issues):
@@ -146,6 +166,7 @@ def archive(issues):
 <title>Past issues | The Morning AI</title>
 <style>
 %(css)s
+  main { display:block; }
   ul.list { list-style:none; padding:0; margin:24px 0; }
   ul.list li { padding:14px 0; border-bottom:1px solid var(--line); }
   ul.list a { color:var(--ink); text-decoration:none; font:700 20px/1.3 Georgia, serif; }
@@ -182,6 +203,8 @@ def main():
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(page(issues[0], ""))
     os.makedirs(os.path.join(ROOT, "archive"), exist_ok=True)
     open(os.path.join(ROOT, "archive", "index.html"), "w", encoding="utf-8").write(archive(issues))
+    for line in too_long(issues[0]):
+        print(line)
     print("built %d issue(s); latest %s" % (len(issues), issues[0]["date"]))
 
 

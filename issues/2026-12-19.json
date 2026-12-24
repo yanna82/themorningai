@@ -2,8 +2,8 @@
   "date": "2026-12-19",
   "lead": {
     "headline": "ChatGPT can now look through your phone camera while you talk to it",
-    "dek": "OpenAI on 18 December released GPT-Live-1.2, a new version of the model behind ChatGPT's voice mode, and it can now understand live video, TechCrunch reported. Point your camera at something and ask about it, or share your phone screen. OpenAI's examples include translating a menu, working out what a spare part in an appliance does and walking you through assembling furniture. Paying users on Plus, Pro, Business and Enterprise get it as the default voice mode with video and screen sharing; Free and Go users get a lighter variant called GPT-Live-1.2-Quip. OpenAI also added 15 new voices, including UK, Indian, Australian and Irish English, Mandarin and Turkish.",
-    "why": "This is the most useful kind of AI upgrade: no typing, just show it the problem. The flat-pack wardrobe and the foreign menu are exactly where it should shine. Two things to keep in mind. First, OpenAI's improvement claims are its own, and TechCrunch's report does not say how video or shared screens are stored or used, so check your ChatGPT data settings before pointing it at anything private, and stop screen sharing before you open your banking app. Second, a confident answer about which wire goes where is still a guess: for anything electrical or gas, use it to understand the manual, not to replace it.",
+    "dek": "OpenAI on 18 December released GPT-Live-1.2, a new model behind ChatGPT's voice mode that understands live video, TechCrunch reported. Point your camera at something and ask about it, or share your phone screen. OpenAI's examples include translating a menu, identifying a spare part and assembling furniture. Plus, Pro, Business and Enterprise users get it by default; Free and Go users get a lighter version. There are 15 new voices too.",
+    "why": "No typing, just show it the problem. TechCrunch's report does not say how video is stored, so check your ChatGPT data settings and close your banking app before sharing a screen. For anything electrical or gas, use it to understand the manual, not to replace it.",
     "sources": [
       {
         "label": "TechCrunch",
@@ -24,8 +24,8 @@
     {
       "tag": "Science and health",
       "headline": "Anthropic publishes hundreds of AI biology hunches and offers 100 million dollars to test them",
-      "text": "Anthropic released Claude Conjectures on 17 December, an open catalog of several hundred biology ideas that teams of its Claude AI agents found by combing public genetic and protein data over about two months. The company says the agents produced tens of thousands of candidates and human scientists refined the ones it published. Examples include genetic codes that may read eight letters at a time instead of three, a family of shark genes that might explain their sense of smell, and a possible loss of a type of immune cell in hummingbirds. Academic and nonprofit labs can apply for 120,000 dollars in cash plus 100,000 dollars in Claude credits per idea, from a pot of up to 100 million dollars.",
-      "why": "Anthropic is careful to call these conjectures, not discoveries: it says some will turn out to be wrong and some may already be known, and it has early lab evidence for only four. That honesty is the useful part. Next time you read that an AI 'discovered' something, ask the same question: has anyone tested it in a lab yet? If you work in a university or nonprofit lab, applications have no fixed deadline and review starts in the first week of January, according to Anthropic.",
+      "text": "Anthropic on 17 December released Claude Conjectures, several hundred biology ideas its AI agents found in public genetic and protein data. Academic and nonprofit labs can apply for cash and credits to test them.",
+      "why": "These are hunches, not discoveries. Anthropic says some will prove wrong, and it has early lab evidence for only four.",
       "sources": [
         {
           "label": "Anthropic",
@@ -50,8 +50,8 @@
     {
       "tag": "Chips, energy and data centres",
       "headline": "Louisiana approves seven more gas power plants for Meta's AI data centres",
-      "text": "Louisiana's Public Service Commission voted 4 to 1 on 16 December to approve seven new natural gas power plants to help run two Meta AI data centres in rural Richland Parish, WWNO, New Orleans public radio, reported. That brings the total to ten plants, after three were approved in August 2025. The project is expected to draw about 4,500 megawatts, roughly four times the peak summer demand of New Orleans. The one commissioner who voted no, Davante Lewis, said he could not support asking ratepayers to shoulder the risks.",
-      "why": "This is what 'AI needs a lot of power' looks like on the ground: not a cloud, but power plants. Critics in Louisiana worry that ordinary customers will end up paying for the build-out later, and WWNO's report does not say how costs will be shared or what it means for bills. Wherever you live, data centre power deals are now decided by your state or local utility regulator, and those hearings usually take public comments.",
+      "text": "Louisiana regulators voted 4 to 1 on 16 December for seven more gas plants to help run two Meta data centres, WWNO reported. The project should draw about four times New Orleans' peak summer demand.",
+      "why": "Critics worry that ordinary customers will end up paying. Your own state or local regulator decides deals like this, often after public comments.",
       "sources": [
         {
           "label": "WWNO",
@@ -72,8 +72,8 @@
     {
       "tag": "Rules and courts",
       "headline": "Pennsylvania starts requiring labels on misleading AI-made ads on 21 December",
-      "text": "Pennsylvania's Artificial Intelligence Deceptive Advertising Act, signed by Governor Josh Shapiro on 22 October, takes effect on 21 December, The Next Web reported. Advertisers who knowingly or recklessly run ads with AI-generated or heavily AI-edited images, video, audio or text must say so clearly when the content would give a false impression about what is being sold. The label has to appear the first time you see the ad, in the same format, and audio warnings must be slow and loud enough to understand. Parody, satire, obviously fictional content and text-only ads are exempt, and courts can impose fines of up to 3,000 dollars.",
-      "why": "It is a narrow rule: an ad that uses AI but does not mislead you needs no label, so do not read a missing label as a guarantee that a photo is real. But if you live in Pennsylvania and see a product ad that clearly fakes what you are buying with no AI disclosure, the state attorney general and district attorneys can now take action on it.",
+      "text": "From 21 December, advertisers in Pennsylvania must clearly label AI-made images, video or audio that would mislead buyers, The Next Web reported. Fines run up to 3,000 dollars. Parody and text-only ads are exempt.",
+      "why": "A missing label does not prove a photo is real. Ads that use AI without misleading you need no label.",
       "sources": [
         {
           "label": "The Next Web",
@@ -94,8 +94,8 @@
     {
       "tag": "Everyday apps",
       "headline": "Digital rights group EFF asks Google to let everyone switch off AI in Search",
-      "text": "The Electronic Frontier Foundation on 18 December called on Google to let all users, not just schools, turn off AI features in Search, TechCrunch reported. The nonprofit points to Google's recent 1 billion dollar settlement with the US Federal Trade Commission, in which Google agreed to let schools disable AI in Search, and argues this undercuts Google's earlier position that AI and Search are too deeply integrated to separate. Until Google acts, the EFF is pointing people to Just the Links, its free browser extension that hides AI Overviews on Google and Bing.",
-      "why": "This is new since our 17 December lead on the school settlement: now there is pressure for the same switch for everyone, and a workaround you can use today. Just the Links works in Firefox, Chrome, Safari, Edge, Brave and Vivaldi, and on Firefox for Android and Safari on iPhone. The EFF says it does not collect data about you or your searches. Two caveats from the EFF itself: the Google trick it uses is a workaround people discovered, not an official setting, and AI-written pages can still show up in your results.",
+      "text": "The Electronic Frontier Foundation on 18 December asked Google to let everyone, not just schools, turn off AI in Search, TechCrunch reported. Its free Just the Links extension already hides AI Overviews.",
+      "why": "You can try it today in Chrome, Firefox, Safari or Edge. The EFF says it collects no data about your searches.",
       "sources": [
         {
           "label": "TechCrunch",
@@ -119,7 +119,7 @@
   ],
   "tool": {
     "name": "Claude Quick Write",
-    "text": "Quick Write, released in beta on 17 December, lets you dictate into almost any app or website on your computer through the Claude desktop app: click where you want to type, hold a keyboard shortcut, speak, and the text appears in place. A second shortcut asks Claude to help with wording or tone, and it tidies up spoken second thoughts, so 'let's meet at 3, actually, make it 4' becomes 'let's meet at 4'. It only listens while you hold the shortcut, does not work in password fields or terminals, and Anthropic says audio is not stored.",
+    "text": "Dictate into almost any app on your computer: click where you want to type, hold a shortcut and speak. It tidies spoken second thoughts, so 'at 3, actually, make it 4' becomes 'at 4'. Anthropic says it listens only while you hold the shortcut and does not store audio.",
     "good_for": "Anyone who thinks faster than they type, in 60 languages",
     "price": "Free plan included; also on paid Pro, Max and Ultra plans. Beta, Mac, Windows and Linux",
     "url": "https://claude.com/download",
@@ -132,7 +132,7 @@
     ]
   },
   "fact": {
-    "text": "The first photo ever posted on the World Wide Web was not of a scientist or a computer. It was a 1992 picture of Les Horribles Cernettes, a parody pop group made up of staff and partners at CERN near Geneva, taken backstage by CERN developer Silvano de Gennaro, who touched it up in the first version of Photoshop. Tim Berners-Lee had asked him for scanned photos of the band.",
+    "text": "The first photo posted on the World Wide Web was not of a scientist or a computer. It was a 1992 picture of Les Horribles Cernettes, a parody pop group of staff and partners at CERN, touched up in the first version of Photoshop.",
     "sources": [
       {
         "label": "CBS News",

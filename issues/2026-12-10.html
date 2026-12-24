@@ -84,6 +84,21 @@
   figure.pic img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; background:#e8e0d0; }
   figure.pic figcaption { font:12px/1.4 system-ui, sans-serif; color:var(--muted); margin-top:5px; }
   figure.pic figcaption a { color:var(--muted); }
+  /* Columns always end level: photos grow to take up any spare height. */
+  @media (min-width:701px) {
+    .col, .story { display:flex; flex-direction:column; }
+    .story { flex:1 0 auto; }
+    .story > .src { margin-top:auto; padding-top:10px; }
+    .story figure.pic { flex:1 0 auto; display:flex; flex-direction:column; }
+    figure.pic img { flex:1 0 auto; }
+  }
+  @media (min-width:1000px) {
+    .lead { display:flex; flex-direction:column; }
+    .lead figure.pic { flex:1 0 auto; display:flex; flex-direction:column; }
+    /* No lead photo: the tool box moves under the lead and fills the middle column. */
+    main.nophoto { grid-template-rows:auto 1fr; grid-template-areas:"l l l m m m m m m r r r" "l l l t t t t t t r r r" "c c c c c c n n n n n n" "f f f f f f f f f f f f"; }
+    main.nophoto .tool { border-width:1px 0 0; border-style:solid; border-color:var(--ink); }
+  }
 </style>
 <script data-goatcounter="https://tmai.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -95,7 +110,7 @@
     <h1><a href=".././" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
     <p>Everything in AI worth knowing before your coffee gets cold.</p>
   </header>
-  <main>
+  <main class="nophoto">
 <article class="lead">
 <div class="kicker">Top story</div>
 <h2>ChatGPT will now warn, end chats and pause accounts over violent talk</h2>
