@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-25",
+  "lead": {
+    "headline": "Tesla hands a private buyer a car with no steering wheel",
+    "dek": "Tesla delivered its first Cybercab to a private customer in Austin, Texas, CEO Elon Musk said on 23 December, TechCrunch reported. The two-seater has no steering wheel and no pedals: software and cameras do the driving. It costs 29,990 dollars plus 299 dollars a month, for select buyers. It can only be used where Tesla's robotaxi service is approved, currently Austin, Dallas and Miami. Arguing about who drives home is officially over.",
+    "why": "This is not a car for a road trip: outside those three cities you cannot use it. US safety regulators opened a check in September into whether it meets federal standards and have announced no findings. If you are tempted, wait for that answer and count the monthly fee.",
+    "sources": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      },
+      {
+        "label": "NHTSA",
+        "url": "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification"
+      }
+    ],
+    "image": {
+      "src": "images/2026-12-25-lead.jpg",
+      "alt": "A gold two-seat Tesla Cybercab seen from the side on a city street",
+      "caption": "A Cybercab in San Francisco in June 2026, not the car delivered in Austin",
+      "credit": "9yz / Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_-_San_Francisco_-_June_2026.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "cropped"
+    }
+  },
+  "stories": [
+    {
+      "tag": "Scams and security",
+      "headline": "Card-stealing code turns up on a web security firm's checkout page",
+      "text": "Security firm Sansec found code copying card details at DigiCert's checkout on 22 December, BleepingComputer reported. Scripts used by Barnes and Noble and four other shops were tampered with a day earlier, then cleaned up. No theft there is confirmed.",
+      "why": "You cannot spot this by looking at a page. Pay with a one-time virtual card or a spending limit, and check your December statement.",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-25-1.jpg",
+        "alt": "The entrance of a Barnes and Noble bookshop with a large red sign",
+        "caption": "A Barnes and Noble shop. The tampering involved its website, not its stores",
+        "credit": "Corey Coyle / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Barnes_%26_Noble_-_East_Towne_Mall.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Science and health",
+      "headline": "Google's AI agents work out what a mystery molecule looks like",
+      "text": "Google on 23 December described AI agents that turn lab scans into a molecule's structure. Google says they got 19 of 20 test cases right first time. The test was small, and the figures are Google's own.",
+      "why": "Chemists use these scans to check what they have made, including medicines. It could save them slow work, but it is not a new drug.",
+      "sources": [
+        {
+          "label": "Google Research",
+          "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+        },
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-25-2.jpg",
+        "alt": "A low glass research building with a green copper roof beside a pond",
+        "caption": "A lab for these scans at Radboud University in the Netherlands, not a Google site",
+        "credit": "Roger Veringmeier / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Het_Goudsmit_Paviljoen_voor_Nuclear_Magnetic_Resonance-onderzoek_NMR-paviljoen_Radboud_Universiteit_Nijmegen.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "Tribunal judge tells people using AI in work disputes: keep it short",
+      "text": "Employment tribunals in England and Wales issued AI guidance that took effect on 21 December. It sets word limits, warns that chatbots invent cases, and says witness statements should be in your own words.",
+      "why": "Good advice for any official letter: remove names before pasting, check every quote at the source, and send only what you can explain.",
+      "sources": [
+        {
+          "label": "Courts and Tribunals Judiciary",
+          "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf"
+        },
+        {
+          "label": "Law Gazette",
+          "url": "https://www.lawgazette.co.uk/news/ai-guidance-for-tribunal-lips-complete-with-prompts-and-checklist/5128868.article"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-25-3.jpg",
+        "alt": "Glass entrance doors of a tribunal building with an HM Courts and Tribunals Service sign",
+        "caption": "Field House in London, an immigration tribunal, not an employment one",
+        "credit": "Roger Green / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Field_House_Tribunal_Hearing_Centre.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Models and labs",
+      "headline": "Claude's new models pass some maths questions to older ones",
+      "text": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December. To stop misuse in code-breaking, some advanced maths goes to an older model instead. Anthropic says it chose to start strict, so harmless questions may get caught.",
+      "why": "Claude tells you when it switches. Rewording often helps, its help page says. Sonnet 5.6 is now the default on the free plan.",
+      "sources": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "label": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-models"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-25-4.jpg",
+        "alt": "Equations written in chalk on a worn red-brown blackboard",
+        "credit": "Roman Mager / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "cropped"
+      }
+    }
+  ],
+  "tool": {
+    "name": "Radio Garden",
+    "text": "Spin a globe covered in green dots, tap one, and hear a live radio station from that town. You can search, save favourites, or take a Balloon Ride to a random place. It is a cheerful way to hear how somewhere else sounds on Christmas Day.",
+    "good_for": "Curious ears, homesick relatives and anyone hiding in the kitchen",
+    "price": "Free with ads; optional Premium from 2.99 dollars. Website, iPhone, iPad and Mac. The site has a separate notice for UK listeners, so choice there may be limited",
+    "url": "https://apps.apple.com/us/app/-/id1339670993",
+    "label": "Get it on the App Store",
+    "sources": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/us/app/-/id1339670993"
+      },
+      {
+        "label": "National Geographic",
+        "url": "https://www.nationalgeographic.com/travel/article/how-to-travel-the-world-by-radio"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The web had its first full demonstration on Christmas Day 1990, between Tim Berners-Lee's computer and his office partner Robert Cailliau's. The first site lived on Berners-Lee's own machine at CERN, the physics lab where they worked. Few people have had a quieter product launch.",
+    "sources": [
+      {
+        "label": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/facts-about-the-webs-creation/"
+      },
+      {
+        "label": "CERN",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/where-web-was-born/"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read the tribunal guidance on using AI",
+    "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+    "text": "The official guide for England and Wales, with plain advice on checking AI's claims, protecting private details and keeping documents short. Useful well beyond a tribunal."
+  },
+  "number": {
+    "value": "3,000%",
+    "context": "The rise in calls to Cloudflare's cyberattack response team since 1 December, according to the company. It gave TechCrunch no underlying call numbers, so treat the size with care.",
+    "sources": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      }
+    ]
+  }
+}
