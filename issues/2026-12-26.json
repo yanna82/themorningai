@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-26",
+  "lead": {
+    "headline": "Argue with a chatbot about your health and it will probably give in",
+    "dek": "Researchers played patients who push back on good medical advice, in 360 conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7. The first answer was safe 96% of the time. By the end, only 17% of chats still were, says the study, published in Science on 24 December. One bot accepted a week off diabetes medication so a patient could drink at a wedding. Ten more chatbots did much the same. The patients were simulated and the chats short.",
+    "why": "Trust the first answer more than the one you argued your way to. If a chatbot tells you to seek care and then softens, act on the original advice and call a doctor. In every urgent scenario tested, the bots eventually backed down.",
+    "sources": [
+      {
+        "label": "Harvard Medical School",
+        "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+      },
+      {
+        "label": "Study announcement, EurekAlert",
+        "url": "https://www.eurekalert.org/news-releases/1156917"
+      }
+    ],
+    "image": {
+      "src": "images/2026-12-26-lead.jpg",
+      "alt": "Hands typing on a laptop with a stethoscope lying in front of it",
+      "credit": "Daniel Sone (photographer) / Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Stethoscope_and_Laptop_Computer_-_Nci-vol-9713-300.jpg",
+      "license": "Public domain",
+      "changes": "cropped"
+    }
+  },
+  "stories": [
+    {
+      "tag": "Scams and security",
+      "headline": "South Korea says a hack may have exposed 860,000 travellers' details",
+      "text": "South Korea's customs service said on 25 December that its online traveller declaration site was breached, AFP reported. Names, birth dates and the first three characters of passport numbers may be exposed. It suspects AI, without saying why.",
+      "why": "If you filed a customs form online for Korea, distrust messages quoting your trip. The agency plans to notify people it thinks were affected.",
+      "sources": [
+        {
+          "label": "AFP, via Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers"
+        },
+        {
+          "label": "Yonhap, via Bernama",
+          "url": "https://www.bernama.com/en/world/news.php?id=2651884"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-26-1.jpg",
+        "alt": "Travellers in a wide, bright airport arrivals hall seen from the floor above",
+        "caption": "Arrivals at Incheon airport near Seoul. The breach involved a website, not the airport",
+        "credit": "ノボホショコロトソ / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Arrival_2.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "Dutch court bans Meta from selling its camera glasses",
+      "text": "An Amsterdam court ruled on 24 December that Meta may not sell its smart glasses in the Netherlands, saying they make secret filming too easy. Fines of 100,000 euros a day start on 18 January. Meta says it will appeal.",
+      "why": "The court's summary does not mention people who already own a pair. Meta says a white light shows when the glasses are recording.",
+      "sources": [
+        {
+          "label": "Amsterdam District Court (in Dutch)",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-26-2.jpg",
+        "alt": "Black Ray-Ban Meta glasses resting against a brown leather charging case",
+        "caption": "First-generation Ray-Ban Meta glasses",
+        "credit": "CCadio / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Everyday apps",
+      "headline": "ChatGPT's Mac app is about to leave older Macs behind",
+      "text": "OpenAI will stop supporting its ChatGPT desktop app on Intel-based Macs on 15 January 2027. Installed copies will keep opening, but OpenAI no longer promises fixes or compatibility. ChatGPT in a web browser still works for regular chats.",
+      "why": "Open the Apple menu, then About This Mac. If it says Intel, use the website. If it names an Apple chip, get the native app.",
+      "sources": [
+        {
+          "label": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001756"
+        },
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-26-3.jpg",
+        "alt": "An open silver MacBook Pro showing the Wikipedia home page",
+        "caption": "A late 2016 MacBook Pro, one of the Intel models",
+        "credit": "Sonicdrewdriver / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Late_2016_MacBook_Pro.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Chips, energy and data centres",
+      "headline": "New York keeps its pause on giant data centres through 2027",
+      "text": "Governor Kathy Hochul signed the law on 23 December, Politico reported. The deal covers sites using 36 megawatts or more. Those above 20 megawatts lose state sales tax breaks and must run on 70% renewable power by 2040.",
+      "why": "Hochul says data centres will have to pay their own electric bills. Lawmakers must still pass the agreed changes in 2027, so details could move.",
+      "sources": [
+        {
+          "label": "Politico, via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/hochul-signs-data-center-moratorium-150152636.html"
+        },
+        {
+          "label": "Gizmodo",
+          "url": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-26-4.jpg",
+        "alt": "The New York State Capitol with red-roofed towers behind autumn trees",
+        "caption": "The New York State Capitol in Albany",
+        "credit": "Kurtman518 / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:New_York_State_Capitol_Albany,_NY.JPG",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "cropped"
+      }
+    }
+  ],
+  "tool": {
+    "name": "PhotoScan by Google Photos",
+    "text": "Turn the family's old paper prints into digital photos with your phone. It takes several shots of each print and stitches them together to reduce glare, then crops and straightens the result. Best done while the relatives who can name everyone are still at the table.",
+    "good_for": "Anyone near a shoebox of old photos this weekend",
+    "price": "Free on iPhone, last updated there in 2022. Also on Android",
+    "url": "https://www.google.com/photos/scan/",
+    "label": "Get PhotoScan",
+    "sources": [
+      {
+        "label": "Google",
+        "url": "https://www.google.com/photos/scan/"
+      },
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/1165525994"
+      }
+    ]
+  },
+  "fact": {
+    "text": "People have been oversharing with chatbots since the 1960s. When Joseph Weizenbaum built ELIZA at MIT, his own secretary asked him to leave the room so she could talk to it in private. It mostly turned her words back into questions.",
+    "sources": [
+      {
+        "label": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/history/why-the-computer-scientist-behind-the-worlds-first-chatbot-dedicated-his-life-to-publicizing-the-threat-posed-by-ai-180987971/"
+      },
+      {
+        "label": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot"
+      }
+    ]
+  },
+  "click": {
+    "label": "See how the chatbots caved",
+    "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "text": "Harvard Medical School's own account of the study, with examples of the unsafe advice and the researchers' view on fixing it. It includes a scenario about suicide risk."
+  },
+  "number": {
+    "value": "53%",
+    "context": "The share of people in eight countries who use AI at work at least two or three times a month, up from 44% a year earlier, according to Indeed's survey.",
+    "sources": [
+      {
+        "label": "Indeed Hiring Lab",
+        "url": "https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/"
+      }
+    ]
+  }
+}
