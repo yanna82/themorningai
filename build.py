@@ -2,7 +2,7 @@
 """Render The Morning AI from issues/*.json.
 
 Usage: python3 build.py
-Writes: index.html (latest issue), issues/YYYY-MM-DD.html (one per issue), archive/index.html.
+Writes: index.html (latest issue), issues/YYYY-MM-DD.html (one per issue), archive/index.html, privacy/index.html.
 No dependencies beyond the Python standard library.
 """
 import json, glob, os, html, datetime
@@ -145,7 +145,7 @@ def page(issue, base):
     <div class="coming">A new issue every morning. Bookmark this page.</div>
     <nav class="archive"><a href="%(base)sarchive/">Past issues</a></nav>
   </main>
-  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
+  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a> &middot; <a href="%(base)sprivacy/" style="color:inherit">Privacy</a></footer>
 </div>
 </body>
 </html>
@@ -185,11 +185,45 @@ def archive(issues):
   <main><ul class="list">
 %(items)s
   </ul></main>
-  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
+  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a> &middot; <a href="../privacy/" style="color:inherit">Privacy</a></footer>
 </div>
 </body>
 </html>
 """ % dict(css=CSS, items=items, disc=e(DISCLAIMER))
+
+
+def privacy():
+    return """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy | The Morning AI</title>
+<link rel="canonical" href="https://themorningai.com/privacy/">
+<style>
+%(css)s
+  main { display:block; max-width:720px; margin:0 auto; padding:30px 0; }
+  main h2 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
+  main p { margin:0; }
+</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <h1><a href="../" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Privacy</p>
+  </header>
+  <main>
+    <h2>Visitor statistics</h2>
+    <p>We use <a href="https://www.goatcounter.com/help/privacy" rel="noopener">GoatCounter</a> to count visits. It records which pages are viewed, the site you came from, and your browser, operating system, screen size, language and approximate location. It uses no cookies and doesn't store your IP address.</p>
+  </main>
+  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
+</div>
+</body>
+</html>
+""" % dict(css=CSS, disc=e(DISCLAIMER))
 
 
 def main():
@@ -203,6 +237,8 @@ def main():
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(page(issues[0], ""))
     os.makedirs(os.path.join(ROOT, "archive"), exist_ok=True)
     open(os.path.join(ROOT, "archive", "index.html"), "w", encoding="utf-8").write(archive(issues))
+    os.makedirs(os.path.join(ROOT, "privacy"), exist_ok=True)
+    open(os.path.join(ROOT, "privacy", "index.html"), "w", encoding="utf-8").write(privacy())
     for line in too_long(issues[0]):
         print(line)
     print("built %d issue(s); latest %s" % (len(issues), issues[0]["date"]))
