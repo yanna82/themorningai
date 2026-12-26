@@ -2,7 +2,7 @@
 """Render The Morning AI from issues/*.json.
 
 Usage: python3 build.py
-Writes: index.html (latest issue), issues/YYYY-MM-DD.html (one per issue), archive/index.html.
+Writes: index.html (latest issue), issues/YYYY-MM-DD.html (one per issue), archive/index.html, privacy/index.html.
 No dependencies beyond the Python standard library.
 """
 import json, glob, os, html, datetime
@@ -13,6 +13,8 @@ TAGLINE = "Everything in AI worth knowing before your coffee gets cold."
 DISCLAIMER = ("The Morning AI is an independent daily AI brief. Summaries are written with AI assistance "
               "and link to their sources. Always check the source before you rely on it.")
 
+# Address of waitlist/waitlist.php on Hostinger. Leave empty to hide the waitlist.
+WAITLIST_URL = "https://waitlist.themorningai.com/waitlist.php"
 
 # Most words each part may have, so the front page stays short and its columns balance.
 LIMITS = {"lead.dek": 80, "lead.why": 50, "stories.text": 40, "stories.why": 25,
@@ -93,6 +95,59 @@ def fact_html(f):
             % (e(f["text"]), sources_html(f["sources"])))
 
 
+WAITLIST_CSS = """  .waitlist { grid-column:1 / -1; border:1px solid var(--ink); background:#fff; padding:24px; margin:24px 0; text-align:center; }
+  .waitlist h3 { font:700 28px/1.2 Georgia, serif; margin:0 0 8px; }
+  .waitlist p { margin:0 auto; font-size:17px; max-width:620px; }
+  .waitlist form { display:flex; gap:10px; max-width:520px; margin:16px auto 10px; }
+  .waitlist input[type=email] { flex:1; min-width:0; padding:11px 12px; border:1px solid var(--ink); border-radius:0; background:var(--paper); color:var(--ink); font:16px system-ui, sans-serif; }
+  .waitlist button { padding:11px 18px; border:0; background:var(--ink); color:var(--paper); font:600 15px system-ui, sans-serif; cursor:pointer; }
+  .waitlist button:disabled { opacity:.6; cursor:default; }
+  .waitlist .trap { position:absolute; left:-9999px; }
+  .waitlist .status { font:600 15px/1.5 system-ui, sans-serif; }
+  .waitlist .small { font:13px/1.5 system-ui, sans-serif; color:var(--muted); }
+  @media (max-width:480px) { .waitlist form { flex-direction:column; } }
+"""
+
+
+def waitlist_html():
+    """Signup box for the front page; empty until WAITLIST_URL is set."""
+    if not WAITLIST_URL:
+        return ""
+    return """<section class="waitlist" id="waitlist">
+<h3>Something new is coming</h3>
+<p>We are working on a new product. Leave your email and we will tell you when it is ready.</p>
+<form action="%s" method="post">
+<input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" aria-label="Email address">
+<span class="trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></span>
+<button type="submit">Join the waitlist</button>
+</form>
+<p class="status" role="status"></p>
+<p class="small">We use your email only for news about this product. <a href="privacy/">Privacy</a></p>
+<script>
+(function () {
+  var box = document.getElementById("waitlist"), form = box.querySelector("form");
+  var button = form.querySelector("button"), status = box.querySelector(".status");
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    button.disabled = true;
+    status.textContent = "Adding you...";
+    fetch(form.action, { method: "POST", body: new URLSearchParams(new FormData(form)) })
+      .then(function (reply) { return reply.json(); })
+      .then(function (result) {
+        if (!result.ok) throw new Error("not saved");
+        form.style.display = "none";
+        status.textContent = "You are on the list. Thank you!";
+      })
+      .catch(function () {
+        button.disabled = false;
+        status.textContent = "That did not work. Please check the address and try again.";
+      });
+  });
+})();
+</script>
+</section>""" % e(WAITLIST_URL)
+
+
 def page(issue, base):
     """base is the relative path back to the site root ('' for index, '../' for issues/)."""
     lead = issue["lead"]
@@ -117,6 +172,9 @@ def page(issue, base):
         out.append(tool_html(issue["tool"]))
     if issue.get("fact"):
         out.append(fact_html(issue["fact"]))
+    waitlist = waitlist_html() if base == "" else ""
+    if waitlist:
+        out.append(waitlist)
     body = "\n".join(out)
     title = "The Morning AI: " + lead["headline"]
     desc = lead["dek"][:155]
@@ -145,12 +203,12 @@ def page(issue, base):
     <div class="coming">A new issue every morning. Bookmark this page.</div>
     <nav class="archive"><a href="%(base)sarchive/">Past issues</a></nav>
   </main>
-  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
+  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a> &middot; <a href="%(base)sprivacy/" style="color:inherit">Privacy</a></footer>
 </div>
 </body>
 </html>
 """ % dict(title=e(title), desc=e(desc), canon=("" if base == "" else "issues/%s.html" % issue["date"]),
-           css=CSS, date=e(long_date(issue["date"])), base=base,
+           css=CSS + (WAITLIST_CSS if waitlist else ""), date=e(long_date(issue["date"])), base=base,
            cls="" if lead.get("image") else ' class="nophoto"', tag=e(TAGLINE), body=body, disc=e(DISCLAIMER))
 
 
@@ -185,11 +243,50 @@ def archive(issues):
   <main><ul class="list">
 %(items)s
   </ul></main>
-  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
+  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a> &middot; <a href="../privacy/" style="color:inherit">Privacy</a></footer>
 </div>
 </body>
 </html>
 """ % dict(css=CSS, items=items, disc=e(DISCLAIMER))
+
+
+WAITLIST_PRIVACY = """    <h2>Waitlist</h2>
+    <p>If you join the waitlist, we store your email address and the time you signed up, on our web host, Hostinger. We use them only to send you news about the product. To be removed from the list, write to the contact address below and we will delete your entry.</p>
+"""
+
+
+def privacy():
+    return """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy | The Morning AI</title>
+<link rel="canonical" href="https://themorningai.com/privacy/">
+<style>
+%(css)s
+  main { display:block; max-width:720px; margin:0 auto; padding:30px 0; }
+  main h2 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
+  main p { margin:0 0 26px; }
+</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <h1><a href="../" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Privacy</p>
+  </header>
+  <main>
+    <h2>Visitor statistics</h2>
+    <p>We use <a href="https://www.goatcounter.com/help/privacy" rel="noopener">GoatCounter</a> to count visits. It records which pages are viewed, the site you came from, and your browser, operating system, screen size, language and approximate location. It uses no cookies and doesn't store your IP address.</p>
+%(waitlist)s  </main>
+  <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
+</div>
+</body>
+</html>
+""" % dict(css=CSS, disc=e(DISCLAIMER), waitlist=WAITLIST_PRIVACY if WAITLIST_URL else "")
 
 
 def main():
@@ -203,6 +300,8 @@ def main():
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(page(issues[0], ""))
     os.makedirs(os.path.join(ROOT, "archive"), exist_ok=True)
     open(os.path.join(ROOT, "archive", "index.html"), "w", encoding="utf-8").write(archive(issues))
+    os.makedirs(os.path.join(ROOT, "privacy"), exist_ok=True)
+    open(os.path.join(ROOT, "privacy", "index.html"), "w", encoding="utf-8").write(privacy())
     for line in too_long(issues[0]):
         print(line)
     print("built %d issue(s); latest %s" % (len(issues), issues[0]["date"]))
