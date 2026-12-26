@@ -1,11 +1,11 @@
 <?php
-// The Morning AI waitlist. Runs on Hostinger next to list.php.
+// The Morning AI waitlist. Runs on Hostinger.
 // Saves each signup to waitlist-data/waitlist.csv, in the folder next to public_html, and emails
-// an alert with the running total and a link to the full list.
+// an alert with the running total and where to find the full list behind the Hostinger login.
 
 const ALERT_TO = 'hello@themorningai.com';
 const SITES = ['https://themorningai.com', 'https://www.themorningai.com']; // pages allowed to use the form
-const HOSTS = ['waitlist.themorningai.com', 'themorningai.com', 'www.themorningai.com']; // where this script may run
+const LOGIN = 'https://hpanel.hostinger.com/websites';
 
 // The folder for signups. Never inside public_html, so nobody can download it.
 function data_dir(): string
@@ -25,27 +25,6 @@ function data_dir(): string
         throw new RuntimeException('Could not create ' . $dir);
     }
     return $dir;
-}
-
-// Secret part of the list link. Created by the first signup.
-function list_key(bool $create = false): string
-{
-    $file = data_dir() . '/list-key.txt';
-    if (!is_file($file)) {
-        if (!$create) {
-            return '';
-        }
-        save_private($file, bin2hex(random_bytes(24)));
-    }
-    return trim((string) file_get_contents($file));
-}
-
-function save_private(string $file, string $text): void
-{
-    if (file_put_contents($file, $text, LOCK_EX) === false) {
-        throw new RuntimeException('Could not write ' . $file);
-    }
-    chmod($file, 0600);
 }
 
 // All signups as [time, email], oldest first.
@@ -77,7 +56,6 @@ function add_signup(string $email): int
         if (in_array($email, array_column($rows, 1), true)) {
             return 0;
         }
-        list_key(true);
         $file = $dir . '/waitlist.csv';
         $line = (is_file($file) ? '' : "\"Signed up (UTC)\",Email\n") . gmdate('Y-m-d H:i:s') . ',' . $email . "\n";
         if (file_put_contents($file, $line, FILE_APPEND) !== strlen($line)) {
@@ -92,12 +70,9 @@ function add_signup(string $email): int
 
 function send_alert(string $email, int $total): void
 {
-    // The link carries the secret key, so the host must be one of ours, never whatever the visitor sent.
-    $host = strtolower($_SERVER['HTTP_HOST'] ?? '');
-    $host = in_array($host, HOSTS, true) ? $host : HOSTS[0];
-    $folder = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/');
-    $body = "New signup: $email\n\nTotal on the waitlist: $total\n\n"
-        . "See the full list: https://$host$folder/list.php?key=" . list_key() . "\n";
+    $body = "New signup: $email\n\nTotal on the waitlist: $total\n\nFull list: " . LOGIN . "\n"
+        . "Log in to Hostinger, open the File Manager of this website and go to:\n" . data_dir() . "/waitlist.csv\n"
+        . "The waitlist-data folder is next to public_html, not inside it.\n";
     $headers = ['From' => 'The Morning AI waitlist <' . ALERT_TO . '>', 'Content-Type' => 'text/plain; charset=utf-8'];
     if (!mail(ALERT_TO, 'Waitlist: ' . $total . ($total === 1 ? ' signup' : ' signups'), $body, $headers)) {
         error_log('Waitlist alert could not be sent.');
@@ -147,7 +122,4 @@ function handle_signup(): void
     answer(true); // the same for a repeat, so nobody can test who is on the list
 }
 
-// list.php loads this file for its functions only.
-if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === __FILE__) {
-    handle_signup();
-}
+handle_signup();
