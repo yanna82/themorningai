@@ -13,6 +13,8 @@ TAGLINE = "Everything in AI worth knowing before your coffee gets cold."
 DISCLAIMER = ("The Morning AI is an independent daily AI brief. Summaries are written with AI assistance "
               "and link to their sources. Always check the source before you rely on it.")
 
+# Address of the script that saves waitlist signups. Leave empty to hide the waitlist.
+WAITLIST_URL = ""
 
 # Most words each part may have, so the front page stays short and its columns balance.
 LIMITS = {"lead.dek": 80, "lead.why": 50, "stories.text": 40, "stories.why": 25,
@@ -93,6 +95,59 @@ def fact_html(f):
             % (e(f["text"]), sources_html(f["sources"])))
 
 
+WAITLIST_CSS = """  .waitlist { grid-column:1 / -1; border:1px solid var(--ink); background:#fff; padding:24px; margin:24px 0; text-align:center; }
+  .waitlist h3 { font:700 28px/1.2 Georgia, serif; margin:0 0 8px; }
+  .waitlist p { margin:0 auto; font-size:17px; max-width:620px; }
+  .waitlist form { display:flex; gap:10px; max-width:520px; margin:16px auto 10px; }
+  .waitlist input[type=email] { flex:1; min-width:0; padding:11px 12px; border:1px solid var(--ink); border-radius:0; background:var(--paper); color:var(--ink); font:16px system-ui, sans-serif; }
+  .waitlist button { padding:11px 18px; border:0; background:var(--ink); color:var(--paper); font:600 15px system-ui, sans-serif; cursor:pointer; }
+  .waitlist button:disabled { opacity:.6; cursor:default; }
+  .waitlist .trap { position:absolute; left:-9999px; }
+  .waitlist .status { font:600 15px/1.5 system-ui, sans-serif; }
+  .waitlist .small { font:13px/1.5 system-ui, sans-serif; color:var(--muted); }
+  @media (max-width:480px) { .waitlist form { flex-direction:column; } }
+"""
+
+
+def waitlist_html():
+    """Signup box for the front page; empty until WAITLIST_URL is set."""
+    if not WAITLIST_URL:
+        return ""
+    return """<section class="waitlist" id="waitlist">
+<h3>Something new is coming</h3>
+<p>We are working on a new product. Leave your email and we will tell you when it is ready.</p>
+<form action="%s" method="post">
+<input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" aria-label="Email address">
+<span class="trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></span>
+<button type="submit">Join the waitlist</button>
+</form>
+<p class="status" role="status"></p>
+<p class="small">We use your email only for news about this product. To be removed, write to the contact address below.</p>
+<script>
+(function () {
+  var box = document.getElementById("waitlist"), form = box.querySelector("form");
+  var button = form.querySelector("button"), status = box.querySelector(".status");
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    button.disabled = true;
+    status.textContent = "Adding you...";
+    fetch(form.action, { method: "POST", body: new URLSearchParams(new FormData(form)) })
+      .then(function (reply) { return reply.json(); })
+      .then(function (result) {
+        if (!result.ok) throw new Error("not saved");
+        form.style.display = "none";
+        status.textContent = "You are on the list. Thank you!";
+      })
+      .catch(function () {
+        button.disabled = false;
+        status.textContent = "That did not work. Please check the address and try again.";
+      });
+  });
+})();
+</script>
+</section>""" % e(WAITLIST_URL)
+
+
 def page(issue, base):
     """base is the relative path back to the site root ('' for index, '../' for issues/)."""
     lead = issue["lead"]
@@ -117,6 +172,9 @@ def page(issue, base):
         out.append(tool_html(issue["tool"]))
     if issue.get("fact"):
         out.append(fact_html(issue["fact"]))
+    waitlist = waitlist_html() if base == "" else ""
+    if waitlist:
+        out.append(waitlist)
     body = "\n".join(out)
     title = "The Morning AI: " + lead["headline"]
     desc = lead["dek"][:155]
@@ -150,7 +208,7 @@ def page(issue, base):
 </body>
 </html>
 """ % dict(title=e(title), desc=e(desc), canon=("" if base == "" else "issues/%s.html" % issue["date"]),
-           css=CSS, date=e(long_date(issue["date"])), base=base,
+           css=CSS + (WAITLIST_CSS if waitlist else ""), date=e(long_date(issue["date"])), base=base,
            cls="" if lead.get("image") else ' class="nophoto"', tag=e(TAGLINE), body=body, disc=e(DISCLAIMER))
 
 
