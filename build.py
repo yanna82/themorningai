@@ -13,8 +13,8 @@ TAGLINE = "Everything in AI worth knowing before your coffee gets cold."
 DISCLAIMER = ("The Morning AI is an independent daily AI brief. Summaries are written with AI assistance "
               "and link to their sources. Always check the source before you rely on it.")
 
-# Address of the script that saves waitlist signups. Leave empty to hide the waitlist.
-WAITLIST_URL = ""
+# Address of waitlist/waitlist.php on Hostinger. Leave empty to hide the waitlist.
+WAITLIST_URL = "https://waitlist.themorningai.com/waitlist.php"
 
 # Most words each part may have, so the front page stays short and its columns balance.
 LIMITS = {"lead.dek": 80, "lead.why": 50, "stories.text": 40, "stories.why": 25,
@@ -122,7 +122,7 @@ def waitlist_html():
 <button type="submit">Join the waitlist</button>
 </form>
 <p class="status" role="status"></p>
-<p class="small">We use your email only for news about this product. To be removed, write to the contact address below.</p>
+<p class="small">We use your email only for news about this product. <a href="privacy/">Privacy</a></p>
 <script>
 (function () {
   var box = document.getElementById("waitlist"), form = box.querySelector("form");
@@ -250,6 +250,11 @@ def archive(issues):
 """ % dict(css=CSS, items=items, disc=e(DISCLAIMER))
 
 
+WAITLIST_PRIVACY = """    <h2>Waitlist</h2>
+    <p>If you join the waitlist, we store your email address and the time you signed up, on our web host, Hostinger. We use them only to send you news about the product. To be removed from the list, write to the contact address below and we will delete your entry.</p>
+"""
+
+
 def privacy():
     return """<!DOCTYPE html>
 <html lang="en">
@@ -262,7 +267,7 @@ def privacy():
 %(css)s
   main { display:block; max-width:720px; margin:0 auto; padding:30px 0; }
   main h2 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
-  main p { margin:0; }
+  main p { margin:0 0 26px; }
 </style>
 <script data-goatcounter="https://tmai.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -276,12 +281,12 @@ def privacy():
   <main>
     <h2>Visitor statistics</h2>
     <p>We use <a href="https://www.goatcounter.com/help/privacy" rel="noopener">GoatCounter</a> to count visits. It records which pages are viewed, the site you came from, and your browser, operating system, screen size, language and approximate location. It uses no cookies and doesn't store your IP address.</p>
-  </main>
+%(waitlist)s  </main>
   <footer>%(disc)s<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
 </div>
 </body>
 </html>
-""" % dict(css=CSS, disc=e(DISCLAIMER))
+""" % dict(css=CSS, disc=e(DISCLAIMER), waitlist=WAITLIST_PRIVACY if WAITLIST_URL else "")
 
 
 def main():
