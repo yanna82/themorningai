@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-27",
+  "lead": {
+    "headline": "King Charles uses his Christmas message to put people above machines",
+    "dek": "King Charles gave most of his 25 December broadcast to the dangers of AI, ITV News reported, though he never used the term in the published text. He said new technologies could do tremendous good and great harm, and that human kindness \"cannot be written in computer code\". Rapid change, he added, can leave people feeling unsettled, even fearful. It was his first Christmas message recorded at Highgrove, his private home. No chatbot was thanked.",
+    "why": "If AI makes you uneasy, you are in good company. The speech changes no law and offers no settings to switch off. Its suggestion is older: give time to someone facing hardship or isolation. One thing to try today: phone the person you were about to send an AI-written greeting.",
+    "sources": [
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-25/king-charles-devotes-christmas-message-to-dangers-of-ai"
+      },
+      {
+        "label": "Full text, The Independent via Yahoo",
+        "url": "https://nz.news.yahoo.com/king-speech-read-charles-2026-151036588.html"
+      }
+    ],
+    "image": {
+      "src": "images/2026-12-27-lead.jpg",
+      "alt": "King Charles in a blue pinstripe suit standing at a wooden lectern with a microphone",
+      "caption": "The King addressing the US Congress in April 2026, not the Christmas broadcast",
+      "credit": "U.S. House Creative Services / Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:King_Charles_III_addresses_joint_session_of_the_US_Congress,_April_28,_2026.jpg",
+      "license": "Public domain",
+      "changes": "cropped"
+    }
+  },
+  "stories": [
+    {
+      "tag": "Rules and courts",
+      "headline": "Roblox to pay 75 million dollars and add child safety limits",
+      "text": "Texas announced the settlement on 23 December. Roblox must strengthen age checks, restrict chats between adults and children, and set default screen time limits for under-13s. The state's announcement gives no start dates and does not mention other states.",
+      "why": "Do not wait for it. In Roblox, open Settings, then Parental Controls, and add yourself as parent to limit chat, spending and screen time.",
+      "sources": [
+        {
+          "label": "Texas Attorney General",
+          "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+        },
+        {
+          "label": "Roblox parents' page",
+          "url": "https://about.roblox.com/parents/"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-27-1.jpg",
+        "alt": "A child's hands holding a phone with a colourful game on screen",
+        "caption": "A child playing a phone game, not necessarily Roblox",
+        "credit": "Shixart1985 / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Child_uses_smartphone_to_play_games_at_home_closeup.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Everyday apps",
+      "headline": "ChatGPT can now make sound effects, but it will not sing",
+      "text": "Paid ChatGPT plans can now turn a written description into sound effects, background noise, instrumental music or speech. OpenAI's help page rules out songs, singing, voice cloning and editing your own recordings. It works on web and desktop.",
+      "why": "Handy for a holiday video that needs rain or a door creak. Describe the sound and its timing. Free users do not get it.",
+      "sources": [
+        {
+          "label": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+        },
+        {
+          "label": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-27-2.jpg",
+        "alt": "A sound mixing desk with rows of faders and lit buttons in blue light",
+        "credit": "Lchader / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Audio_mixer_wide_shot.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Scams and security",
+      "headline": "Coinbase robbed on Christmas Day, but says customers' money is safe",
+      "text": "Hackers used a bug in how Coinbase handles deposits to take company cash on 25 December, Bloomberg reported. Coinbase calls it a small amount. Outside analysts count about 86 million dollars. The company says the bug is fixed.",
+      "why": "Coinbase says customer funds were not touched, so ignore any message urging you to move your crypto to safety. Open the app yourself instead.",
+      "sources": [
+        {
+          "label": "Bloomberg, via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-hackers-small-amount-214225156.html"
+        },
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-27-3.jpg",
+        "alt": "A gold-coloured coin with a bitcoin symbol lying on a laptop keyboard",
+        "caption": "A novelty bitcoin. The stolen funds were digital",
+        "credit": "Satheesh Sankaran / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Chips, energy and data centres",
+      "headline": "How one Irish resident helped stop a data centre",
+      "text": "Colin Doyle appealed against a planned data centre in Killala, Ireland, and the national planning authority sided with him in September, Euronews reported. Near Eisenach, Germany, 432 petition signatures helped save farmland from another.",
+      "why": "Planning objections can work, even from one person. If a project is proposed near you, check the deadline first: it can be short.",
+      "sources": [
+        {
+          "label": "Euronews",
+          "url": "https://euronews.com/2026/12/26/meet-the-europeans-who-brought-data-centre-plans-to-a-halt-in-2026"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-27-4.jpg",
+        "alt": "A long hilltop castle with a stone tower, white walls and a red roof under a blue sky",
+        "caption": "Wartburg Castle in Eisenach, the town near the German site",
+        "credit": "J.-H. Janßen / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Eisenach_Wartburg_32.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "cropped"
+      }
+    }
+  ],
+  "tool": {
+    "name": "Goblin Tools",
+    "text": "Type a job you are dreading, such as 'take down the tree', and Magic ToDo splits it into small steps. Add chilli peppers for more detail. Other tools soften a blunt email or suggest a recipe from what is in the fridge. Check its suggestions before relying on them.",
+    "good_for": "Anyone facing a messy house, a full fridge or a stalled to-do list",
+    "price": "Website free; optional Pro is about 3 dollars a month. Phone apps are a small one-time purchase",
+    "url": "https://goblin.tools/",
+    "label": "Open Goblin Tools",
+    "sources": [
+      {
+        "label": "Goblin Tools",
+        "url": "https://goblin.tools/ToDo"
+      },
+      {
+        "label": "Goblin Tools Pro",
+        "url": "https://goblin.tools/pro/about"
+      }
+    ]
+  },
+  "fact": {
+    "text": "AI just helped give a Babylonian god his lines back. It matched broken clay tablets, helping scholars recover about 120 unknown lines of the Erra Epic. The twist: Marduk, long thought to have been distracted, orders his own land's destruction.",
+    "sources": [
+      {
+        "label": "LMU Munich",
+        "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/babylonian-erra-epic-120-previously-unknown-lines-discovered-25402000.html"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read how scholars rebuilt a lost Babylonian poem",
+    "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/babylonian-erra-epic-120-previously-unknown-lines-discovered-25402000.html",
+    "text": "LMU Munich's own account of the Erra Epic find: five years of work, four large tablets, and an AI that hunts for matching fragments while people do the reading."
+  },
+  "number": {
+    "value": "29%",
+    "context": "The fall in hiring for technical roles at companies that adopted AI coding tools, mostly entry-level jobs, in a study by MIT and Microsoft researchers, the New York Times reported.",
+    "sources": [
+      {
+        "label": "New York Times, via The Star",
+        "url": "https://thestar.com.my/tech/tech-news/2026/12/26/is-ai-affecting-the-job-market-more-evidence-points-to-yes"
+      }
+    ]
+  }
+}
