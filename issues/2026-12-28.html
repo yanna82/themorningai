@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning AI: A hack of Japan&#x27;s government portal may have exposed 300,000 people</title>
+<meta name="description" content="Japan&#x27;s Digital Agency said on 25 December that someone broke into the application system behind Mynaportal, where residents handle everything from passpor">
+<link rel="canonical" href="https://themorningai.com/issues/2026-12-28.html">
+<style>
+  :root { --ink:#16140f; --paper:#faf6ee; --accent:#d9480f; --muted:#6b645c; --line:#d9d0c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  .sans { font-family:system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .topbar { display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid var(--ink); padding:10px 0; font:600 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  .masthead { text-align:center; padding:26px 0 14px; border-bottom:4px double var(--ink); }
+  .masthead h1 { margin:0; font:700 clamp(40px,8vw,72px)/1 Georgia, serif; letter-spacing:-1.5px; }
+  .masthead h1 em { color:var(--accent); font-style:normal; }
+  .masthead p { margin:10px 0 0; color:var(--muted); font:italic 17px Georgia, serif; }
+  .sample { background:#fff1de; border:1px dashed var(--accent); color:#7a3a05; font:13px system-ui, sans-serif; padding:8px 12px; margin:20px 0 0; text-align:center; }
+  .kicker { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .lead { padding:30px 0; border-bottom:1px solid var(--ink); }
+  .lead h2 { font:700 clamp(30px,5vw,46px)/1.12 Georgia, serif; margin:0 0 14px; letter-spacing:-.5px; }
+  .lead .dek { font-size:21px; line-height:1.5; color:#2c2924; margin:0 0 14px; max-width:720px; }
+  .why { border-left:3px solid var(--accent); padding:2px 0 2px 14px; color:#2c2924; font-size:17px; max-width:720px; }
+  .why b { font:700 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); display:block; }
+  .src { font:13px system-ui, sans-serif; margin-top:10px; }
+  .src a { color:var(--muted); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; }
+  .story { padding:24px 0; border-bottom:1px solid var(--line); }
+  .col:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .col:last-child { padding-left:28px; }
+  .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
+  .story p { margin:0 0 8px; font-size:17px; }
+  .story .why { font-size:15px; }
+  .extras { display:grid; grid-template-columns:1fr 1fr; gap:0; border-top:4px double var(--ink); margin-top:30px; }
+  .extra { padding:22px 0; }
+  .extra:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .extra:last-child { padding-left:28px; }
+  .extra h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .extra .big { font:700 44px/1 Georgia, serif; margin:0 0 6px; }
+  .extra p { margin:0; font-size:16px; }
+  .tool { border:1px solid var(--ink); background:#fff; padding:22px 24px; margin:28px 0 0; }
+  .tool h4, .fact h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .tool h3 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
+  .tool p { margin:0 0 8px; font-size:17px; max-width:720px; }
+  .tool .meta { font:600 14px system-ui, sans-serif; color:var(--muted); }
+  .tool .go { font:600 15px system-ui, sans-serif; }
+  .fact { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0; margin:24px 0 0; }
+  .fact p { margin:0; font:italic 19px/1.5 Georgia, serif; max-width:760px; }
+  .coming { text-align:center; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:14px 0; margin:10px 0 0; font:italic 17px Georgia, serif; color:var(--muted); }
+  nav.archive { text-align:center; font:600 13px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; margin:18px 0 0; }
+  a { color:var(--accent); }
+  footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
+  @media (max-width:700px) {
+    .grid, .extras { grid-template-columns:1fr; }
+    .col:first-child, .col:last-child, .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .topbar span:last-child { display:none; }
+  }
+  @media (min-width:1000px) {
+    .wrap { max-width:1180px; }
+    main { display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); grid-template-areas:"l l l m m m m m m r r r" "t t t t c c c c n n n n" "f f f f f f f f f f f f"; }
+    .grid, .extras { display:contents; }
+    .lead { grid-area:m; padding:28px 30px; border-bottom:0; }
+    .lead h2 { font-size:clamp(38px,4vw,52px); }
+    .lead .dek, .lead .why { max-width:none; }
+    .col:first-child { grid-area:l; padding:4px 24px 0 0; }
+    .col:last-child { grid-area:r; padding:4px 0 0 24px; border-left:1px solid var(--line); }
+    .story:last-child { border-bottom:0; }
+    .story h3 { font-size:20px; }
+    .story p { font-size:15px; line-height:1.5; }
+    .story .why { font-size:14px; line-height:1.5; }
+    .tool, .extra { border-top:4px double var(--ink); }
+    .tool { grid-area:t; margin:0; border-width:4px 1px 0 0; border-style:double solid solid; border-color:var(--ink) var(--line); background:#f1eadb; padding:22px 24px; }
+    .tool h3 { font-size:24px; }
+    .extra { padding:22px 26px; }
+    .extra:first-child { grid-area:c; border-right:1px solid var(--line); }
+    .extra:last-child { grid-area:n; padding-right:0; border-right:0; }
+    .fact { grid-area:f; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
+    .fact p { margin:0 auto; max-width:820px; }
+    .coming, nav.archive { grid-column:1 / -1; }
+  }
+  figure.pic { margin:0 0 14px; }
+  figure.pic img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; background:#e8e0d0; }
+  figure.pic figcaption { font:12px/1.4 system-ui, sans-serif; color:var(--muted); margin-top:5px; }
+  figure.pic figcaption a { color:var(--muted); }
+  /* Columns always end level: photos grow to take up any spare height. */
+  @media (min-width:701px) {
+    .col, .story { display:flex; flex-direction:column; }
+    .story { flex:1 0 auto; }
+    .story > .src { margin-top:auto; padding-top:10px; }
+    .story figure.pic { flex:1 0 auto; display:flex; flex-direction:column; }
+    figure.pic img { flex:1 0 auto; }
+  }
+  @media (min-width:1000px) {
+    .lead { display:flex; flex-direction:column; }
+    .lead figure.pic { flex:1 0 auto; display:flex; flex-direction:column; }
+    /* No lead photo: the tool box moves under the lead and fills the middle column. */
+    main.nophoto { grid-template-rows:auto 1fr; grid-template-areas:"l l l m m m m m m r r r" "l l l t t t t t t r r r" "c c c c c c n n n n n n" "f f f f f f f f f f f f"; }
+    main.nophoto .tool { border-width:1px 0 0; border-style:solid; border-color:var(--ink); }
+  }
+</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>Monday, 28 December 2026</span><span>Five stories. Two minutes.</span></div>
+  <header class="masthead">
+    <h1><a href=".././" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Everything in AI worth knowing before your coffee gets cold.</p>
+  </header>
+  <main>
+<article class="lead">
+<div class="kicker">Top story</div>
+<figure class="pic"><img src="../images/2026-12-28-lead.jpg" alt="A wide Tokyo street lined with autumn trees and large government office blocks" loading="lazy"><figcaption>Kasumigaseki, Tokyo&#x27;s government district, not the Digital Agency&#x27;s own office &middot; <a href="https://commons.wikimedia.org/wiki/File:Kasumigaseki_1_and_2_chome,_Chiyoda.jpg" rel="noopener">Miyuki Meinaka / Wikimedia Commons</a> &middot; Public domain &middot; cropped</figcaption></figure><h2>A hack of Japan&#x27;s government portal may have exposed 300,000 people</h2>
+<p class="dek">Japan&#x27;s Digital Agency said on 25 December that someone broke into the application system behind Mynaportal, where residents handle everything from passports to moving house. Names, addresses and birth dates of about 300,000 people may be out, plus around 11,000 bank account numbers. Some forms were never even submitted, only half finished. TechCrunch also listed recent breaches in China, South Korea, Singapore and Australia. Hackers, it seems, do not take Christmas off.</p>
+<div class="why"><b>Why it matters</b>A form you abandon may still be saved. Wherever you live, delete old drafts on official sites if you can. If you use Mynaportal, distrust calls and messages about the breach: the agency says it never asks for passwords or card details by phone or email.</div>
+<div class="src">Source: <a href="https://k-tai.watch.impress.co.jp/docs/news/2168134.html" rel="noopener">Keitai Watch (in Japanese)</a> &middot; <a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" rel="noopener">TechCrunch</a></div>
+</article>
+<section class="grid">
+<div class="col">
+<article class="story">
+<div class="kicker">Rules and courts</div>
+<figure class="pic"><img src="../images/2026-12-28-1.jpg" alt="The lit dome of the United States Capitol at dusk" loading="lazy"><figcaption>The US Capitol in Washington. Congress passed the bill &middot; <a href="https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg" rel="noopener">peakfocus.agency / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> &middot; cropped</figcaption></figure><h3>Trump will let a chip export law pass without his signature</h3>
+<p>President Trump said on 27 December he will let the bill become law unsigned, AP reported. It bans sales of Nvidia&#x27;s Blackwell chips to China and requires anti-smuggling measures, such as location checks, on exported advanced ones.</p>
+<div class="why"><b>Why it matters</b>This targets advanced AI chips. AP&#x27;s report mentions no effect on shop prices, though Beijing has warned it will retaliate.</div>
+<div class="src">Source: <a href="https://www.wowt.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/" rel="noopener">AP, via WOWT</a></div>
+</article>
+<article class="story">
+<div class="kicker">Work and money</div>
+<figure class="pic"><img src="../images/2026-12-28-2.jpg" alt="An old Japanese-English dictionary lying open" loading="lazy"><figcaption>An old Japanese-English dictionary, far too early to include the new word &middot; <a href="https://commons.wikimedia.org/wiki/File:Old_japanese_dictionary_(3998147057).jpg" rel="noopener">P K / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/2.0" rel="license noopener">CC BY 2.0</a> &middot; cropped</figcaption></figure><h3>Japan&#x27;s word of the year means losing your job to AI</h3>
+<p>The word is gyurareru, built from the Japanese for &quot;singularity&quot;, the point where AI outsmarts us. Dictionary publisher Sanseido picked it on 1 December, and it has now travelled abroad. Only 14 of 2,527 public submissions had suggested it.</p>
+<div class="why"><b>Why it matters</b>It is slang, not a statistic. It shows people are worried, not how many jobs have gone. At least the worry has a verb.</div>
+<div class="src">Source: <a href="https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai" rel="noopener">South China Morning Post, via Young Post</a> &middot; <a href="https://dictionary.sanseido-publ.co.jp/shingo/2026/best10/Preferenceall.html" rel="noopener">Sanseido (in Japanese)</a></div>
+</article>
+</div>
+<div class="col">
+<article class="story">
+<div class="kicker">Science and health</div>
+<figure class="pic"><img src="../images/2026-12-28-3.jpg" alt="A long aisle between shelves of bound books in a library" loading="lazy"><figcaption>The University of Illinois library, not connected to the study &middot; <a href="https://commons.wikimedia.org/wiki/File:UIUC_Library_Main_Stacks.jpg" rel="noopener">Chevsapher / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a> &middot; cropped</figcaption></figure><h3>AI put over 100,000 made-up references into research papers last year</h3>
+<p>A study published in Nature on 23 December estimates that 128,193 invented citations entered four research databases in 2025. Of 134 fakes checked by hand, about 46% survived into the published journal version. The authors call their count conservative.</p>
+<div class="why"><b>Why it matters</b>If a chatbot gives you a study, search for its exact title before you trust it. If nothing turns up, treat it as invented.</div>
+<div class="src">Source: <a href="https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/" rel="noopener">UC Berkeley Haas</a> &middot; <a href="https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations" rel="noopener">Cornell University</a></div>
+</article>
+<article class="story">
+<div class="kicker">Creators and culture</div>
+<figure class="pic"><img src="../images/2026-12-28-4.jpg" alt="A turntable needle resting on a teal vinyl record" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Audio-Technica_turntable_playing_coloured_vinyl.jpg" rel="noopener">M. Johnson / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/2.0" rel="license noopener">CC BY 2.0</a> &middot; cropped</figcaption></figure><h3>On YouTube, background music now sells itself as &quot;no AI&quot;</h3>
+<p>Some makers of cosy background videos now put &quot;no AI&quot; in their titles, Fast Company reported on 27 December. Artist Hannah Cowley spent nine hours drawing and animating one. Her six videos labelled that way have over 868,000 views.</p>
+<div class="why"><b>Why it matters</b>The label is the creator&#x27;s own promise. YouTube requires disclosure for some AI content, so check the description before you press play.</div>
+<div class="src">Source: <a href="https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback" rel="noopener">Fast Company</a></div>
+</article>
+</div>
+</section>
+<section class="extras">
+<div class="extra">
+<h4>Worth a click</h4>
+<p><a href="https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/" rel="noopener">See how fake references slip into science</a>. The Berkeley researchers&#x27; own account: which databases were hit, who gets credited for work they never did, and why existing checks miss so much.</p>
+</div>
+<div class="extra">
+<h4>Number of the day</h4>
+<div class="big">Under 20%</div>
+<p>The share of humanoid robots that work in places like factories and warehouses, according to research firm Interact Analysis, cited by The Next Web. It expects about 25% next year.</p><div class="src">Source: <a href="https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed" rel="noopener">The Next Web</a></div>
+</div>
+</section>
+<section class="tool">
+<h4>Tool of the day</h4>
+<h3>Slop Sans</h3>
+<p>A font that underlines tired AI phrases, such as &quot;let that sink in&quot;, as you type. Install it and pick it in your writing app. It misses plenty and sometimes flags human writing, so use it to tidy your own drafts, never to accuse anyone.</p>
+<p class="meta">Good for: Anyone polishing a cover letter, a newsletter or a New Year email &middot; Price: Free. English only. Tested by its makers in Chrome on a Mac, so it may not work in every app</p>
+<p class="go"><a href="https://github.com/context-dot-dev/slopsans" rel="noopener">Get Slop Sans on GitHub</a></p>
+<div class="src">Source: <a href="https://github.com/context-dot-dev/slopsans" rel="noopener">Slop Sans on GitHub</a> &middot; <a href="https://www.digitaltrends.com/computing/spellcheck-for-ai-slop-is-here-and-its-just-a-font/" rel="noopener">Digital Trends</a></div>
+</section>
+<section class="fact">
+<h4>Small but true</h4>
+<p>The first robots were not machines. The word comes from Karel Čapek&#x27;s 1920 Czech play R.U.R., where they were artificial people made with chemistry and biology. He nearly called them labori. His brother Josef suggested roboti, from a word for forced labour.</p>
+<div class="src">Source: <a href="https://www.sciencefriday.com/segments/the-origin-of-the-word-robot/" rel="noopener">Science Friday</a> &middot; <a href="https://thereader.mitpress.mit.edu/origin-word-robot-rur" rel="noopener">MIT Press Reader</a></div>
+</section>
+    <div class="coming">A new issue every morning. Bookmark this page.</div>
+    <nav class="archive"><a href="../archive/">Past issues</a></nav>
+  </main>
+  <footer>The Morning AI is an independent daily AI brief. Summaries are written with AI assistance and link to their sources. Always check the source before you rely on it.<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-28",
+  "lead": {
+    "headline": "A hack of Japan's government portal may have exposed 300,000 people",
+    "dek": "Japan's Digital Agency said on 25 December that someone broke into the application system behind Mynaportal, where residents handle everything from passports to moving house. Names, addresses and birth dates of about 300,000 people may be out, plus around 11,000 bank account numbers. Some forms were never even submitted, only half finished. TechCrunch also listed recent breaches in China, South Korea, Singapore and Australia. Hackers, it seems, do not take Christmas off.",
+    "why": "A form you abandon may still be saved. Wherever you live, delete old drafts on official sites if you can. If you use Mynaportal, distrust calls and messages about the breach: the agency says it never asks for passwords or card details by phone or email.",
+    "sources": [
+      {
+        "label": "Keitai Watch (in Japanese)",
+        "url": "https://k-tai.watch.impress.co.jp/docs/news/2168134.html"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      }
+    ],
+    "image": {
+      "src": "images/2026-12-28-lead.jpg",
+      "alt": "A wide Tokyo street lined with autumn trees and large government office blocks",
+      "caption": "Kasumigaseki, Tokyo's government district, not the Digital Agency's own office",
+      "credit": "Miyuki Meinaka / Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Kasumigaseki_1_and_2_chome,_Chiyoda.jpg",
+      "license": "Public domain",
+      "changes": "cropped"
+    }
+  },
+  "stories": [
+    {
+      "tag": "Rules and courts",
+      "headline": "Trump will let a chip export law pass without his signature",
+      "text": "President Trump said on 27 December he will let the bill become law unsigned, AP reported. It bans sales of Nvidia's Blackwell chips to China and requires anti-smuggling measures, such as location checks, on exported advanced ones.",
+      "why": "This targets advanced AI chips. AP's report mentions no effect on shop prices, though Beijing has warned it will retaliate.",
+      "sources": [
+        {
+          "label": "AP, via WOWT",
+          "url": "https://www.wowt.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-28-1.jpg",
+        "alt": "The lit dome of the United States Capitol at dusk",
+        "caption": "The US Capitol in Washington. Congress passed the bill",
+        "credit": "peakfocus.agency / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Work and money",
+      "headline": "Japan's word of the year means losing your job to AI",
+      "text": "The word is gyurareru, built from the Japanese for \"singularity\", the point where AI outsmarts us. Dictionary publisher Sanseido picked it on 1 December, and it has now travelled abroad. Only 14 of 2,527 public submissions had suggested it.",
+      "why": "It is slang, not a statistic. It shows people are worried, not how many jobs have gone. At least the worry has a verb.",
+      "sources": [
+        {
+          "label": "South China Morning Post, via Young Post",
+          "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai"
+        },
+        {
+          "label": "Sanseido (in Japanese)",
+          "url": "https://dictionary.sanseido-publ.co.jp/shingo/2026/best10/Preferenceall.html"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-28-2.jpg",
+        "alt": "An old Japanese-English dictionary lying open",
+        "caption": "An old Japanese-English dictionary, far too early to include the new word",
+        "credit": "P K / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Old_japanese_dictionary_(3998147057).jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Science and health",
+      "headline": "AI put over 100,000 made-up references into research papers last year",
+      "text": "A study published in Nature on 23 December estimates that 128,193 invented citations entered four research databases in 2025. Of 134 fakes checked by hand, about 46% survived into the published journal version. The authors call their count conservative.",
+      "why": "If a chatbot gives you a study, search for its exact title before you trust it. If nothing turns up, treat it as invented.",
+      "sources": [
+        {
+          "label": "UC Berkeley Haas",
+          "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/"
+        },
+        {
+          "label": "Cornell University",
+          "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-28-3.jpg",
+        "alt": "A long aisle between shelves of bound books in a library",
+        "caption": "The University of Illinois library, not connected to the study",
+        "credit": "Chevsapher / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:UIUC_Library_Main_Stacks.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Creators and culture",
+      "headline": "On YouTube, background music now sells itself as \"no AI\"",
+      "text": "Some makers of cosy background videos now put \"no AI\" in their titles, Fast Company reported on 27 December. Artist Hannah Cowley spent nine hours drawing and animating one. Her six videos labelled that way have over 868,000 views.",
+      "why": "The label is the creator's own promise. YouTube requires disclosure for some AI content, so check the description before you press play.",
+      "sources": [
+        {
+          "label": "Fast Company",
+          "url": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-28-4.jpg",
+        "alt": "A turntable needle resting on a teal vinyl record",
+        "credit": "M. Johnson / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Audio-Technica_turntable_playing_coloured_vinyl.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "changes": "cropped"
+      }
+    }
+  ],
+  "tool": {
+    "name": "Slop Sans",
+    "text": "A font that underlines tired AI phrases, such as \"let that sink in\", as you type. Install it and pick it in your writing app. It misses plenty and sometimes flags human writing, so use it to tidy your own drafts, never to accuse anyone.",
+    "good_for": "Anyone polishing a cover letter, a newsletter or a New Year email",
+    "price": "Free. English only. Tested by its makers in Chrome on a Mac, so it may not work in every app",
+    "url": "https://github.com/context-dot-dev/slopsans",
+    "label": "Get Slop Sans on GitHub",
+    "sources": [
+      {
+        "label": "Slop Sans on GitHub",
+        "url": "https://github.com/context-dot-dev/slopsans"
+      },
+      {
+        "label": "Digital Trends",
+        "url": "https://www.digitaltrends.com/computing/spellcheck-for-ai-slop-is-here-and-its-just-a-font/"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The first robots were not machines. The word comes from Karel Čapek's 1920 Czech play R.U.R., where they were artificial people made with chemistry and biology. He nearly called them labori. His brother Josef suggested roboti, from a word for forced labour.",
+    "sources": [
+      {
+        "label": "Science Friday",
+        "url": "https://www.sciencefriday.com/segments/the-origin-of-the-word-robot/"
+      },
+      {
+        "label": "MIT Press Reader",
+        "url": "https://thereader.mitpress.mit.edu/origin-word-robot-rur"
+      }
+    ]
+  },
+  "click": {
+    "label": "See how fake references slip into science",
+    "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/",
+    "text": "The Berkeley researchers' own account: which databases were hit, who gets credited for work they never did, and why existing checks miss so much."
+  },
+  "number": {
+    "value": "Under 20%",
+    "context": "The share of humanoid robots that work in places like factories and warehouses, according to research firm Interact Analysis, cited by The Next Web. It expects about 25% next year.",
+    "sources": [
+      {
+        "label": "The Next Web",
+        "url": "https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed"
+      }
+    ]
+  }
+}
