@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-29",
+  "lead": {
+    "headline": "Your doctor's AI note-taker may be adding to your bill",
+    "dek": "About a third of US doctors now use AI \"scribes\" that listen to visits and write the notes, the Washington Post reported on 26 December. One patient mentioned trying for a baby at a yearly checkup and was billed over 700 dollars, including for a test she never had. Mass General Brigham is cancelling it but denies overbilling. A University of California study estimated 3,044 dollars in extra billing per doctor yearly. It did not show the extra was unjustified.",
+    "why": "Ask whether an AI is taking notes. You can say no, the Post says. At a free checkup, ask before raising an extra problem whether it will count as a separate visit. Then read the bill, and query any test you do not remember having.",
+    "sources": [
+      {
+        "label": "Washington Post, via Yahoo News",
+        "url": "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html"
+      },
+      {
+        "label": "Study in JAMA Network Open",
+        "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2843524"
+      }
+    ],
+    "image": {
+      "src": "images/2026-12-29-lead.jpg",
+      "alt": "An empty doctor's exam room with a padded table, a chair and wall-mounted instruments",
+      "caption": "A doctor's exam room, not one from the story",
+      "credit": "Harrison Keely / Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Exam_room_in_a_doctor%27s_office.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "cropped"
+    }
+  },
+  "stories": [
+    {
+      "tag": "Scams, security and privacy",
+      "headline": "Anthropic pulls a hidden device check from its Claude desktop app",
+      "text": "Outside developers found the check, which gathered hardware IDs, antivirus status and more. Anthropic says the fraud test reached fewer than 10% of personal accounts using the app, never read chats, and was broader than it needed to be.",
+      "why": "The test is off and the data is being deleted, Anthropic says. Update the desktop app to clear the leftover code. Phone updates will follow.",
+      "sources": [
+        {
+          "label": "Anthropic's notice",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-29-1.jpg",
+        "alt": "A closed laptop wrapped in a rusty chain and padlock on red paving",
+        "credit": "Santeri Viinamäki / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Locked_computer_laptop.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Everyday tech",
+      "headline": "AI traffic lights meet Christmas shoppers, and the shoppers lose",
+      "text": "Smart lights in Saint-Jérôme, near Montreal, left drivers stuck outside Walmart and Costco on 22 December. One resident queued for an hour. The city says traffic beat forecasts and it has adjusted the system, a pilot covering 11 junctions.",
+      "why": "Similar lights cut average waits by 22% in Kirkland, another Montreal suburb, Tom's Hardware reports. Just perhaps not on the last Tuesday before Christmas.",
+      "sources": [
+        {
+          "label": "Noovo Info (in French)",
+          "url": "https://www.noovo.info/nouvelles/transport/article/les-nouveaux-feux-de-circulation-synchronises-par-ia-causent-des-embouteillages-a-saint-jerome/"
+        },
+        {
+          "label": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-29-2.jpg",
+        "alt": "Cars driving under red and green lane signals onto a large green steel bridge",
+        "caption": "Lane signals on Montreal's Jacques Cartier Bridge, not the lights in the story",
+        "credit": "Charles Hoffman from New York, United States / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_Bridge_traffic.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Creators and culture",
+      "headline": "Netflix edits a mocked shot in David Fincher's Cliff Booth film",
+      "text": "Viewers mocked two men riding backwards on a wagon and blamed AI. In the Netflix version they are gone, Entertainment Weekly reported. Fincher has said he used AI elsewhere in the film, but nobody has confirmed it made this shot.",
+      "why": "Streaming films can change after release, without notice. If you want to check, the shot comes about 43 minutes in. The wagon now drives itself.",
+      "sources": [
+        {
+          "label": "Entertainment Weekly, via AOL",
+          "url": "https://www.aol.com/articles/netflix-alters-apparent-ai-shot-235730000.html"
+        },
+        {
+          "label": "Digital Trends, via Yahoo",
+          "url": "https://yahoo.com/entertainment/movies/articles/netflix-quietly-removed-widely-mocked-191017133.html"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-29-3.jpg",
+        "alt": "A row of weathered wooden Old West shopfronts under a blue sky",
+        "caption": "A western film set in Tabernas, Spain, not from this film",
+        "credit": "Luis Rogelio HM / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Fort_Bravo_-_Cinema_Studios_(Tabernas)_-_003_(30661588696).jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "Californians get a right to reach a human, not just a chatbot",
+      "text": "From 1 January, companies with over 500 million dollars in yearly revenue may not pass off customer service chatbots as human. In business hours, they must try to connect you to a person within 15 minutes or book a callback.",
+      "why": "In California, ask plainly for a human agent. You cannot sue under this law yourself: only public prosecutors can enforce it. Hospitals are partly exempt.",
+      "sources": [
+        {
+          "label": "CalMatters Digital Democracy",
+          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+        },
+        {
+          "label": "San Francisco Chronicle, via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/15-laws-californians-must-start-130000907.html"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-29-4.jpg",
+        "alt": "A person with dark hair, seen from behind, wearing a phone headset at a desk",
+        "credit": "Panelxf / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Telephone_Headset.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "cropped"
+      }
+    }
+  ],
+  "tool": {
+    "name": "FutureMe",
+    "text": "Write an email to yourself and choose the day it arrives, from months to decades away. Good for resolutions, since next December's you will know how they went. Pick \"private\" unless you want strangers reading it, and confirm your email address or it will not be delivered.",
+    "good_for": "Anyone making New Year promises",
+    "price": "Free with ads. Optional paid Premium removes them and adds photos",
+    "url": "https://www.futureme.org/",
+    "label": "Write to future you",
+    "sources": [
+      {
+        "label": "FutureMe",
+        "url": "https://www.futureme.org/"
+      },
+      {
+        "label": "FutureMe FAQ",
+        "url": "https://api.futureme.org/faq"
+      }
+    ]
+  },
+  "fact": {
+    "text": "On 31 December 2008, Microsoft's 30GB Zune music players froze en masse. Their clocks could not cope with the last day of a leap year. Microsoft's official advice: let the battery run flat and wait for January.",
+    "sources": [
+      {
+        "label": "Computerworld",
+        "url": "https://www.computerworld.com/article/2529992/zune-chokes-on-leap-year-bug.html"
+      }
+    ]
+  },
+  "click": {
+    "label": "Read the study on AI scribes and billing",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2843524",
+    "text": "The original paper behind the 3,044 dollar figure, covering 1.2 million visits at UCSF Health. It is short, and frank about what it cannot prove."
+  },
+  "number": {
+    "value": "Nearly 19,000",
+    "context": "Software security flaws identified so far this December, up from about 5,400 a year earlier, according to research group Epoch AI, cited by TechCrunch. Install those updates.",
+    "sources": [
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      }
+    ]
+  }
+}

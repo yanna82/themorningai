@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning AI: Your doctor&#x27;s AI note-taker may be adding to your bill</title>
+<meta name="description" content="About a third of US doctors now use AI &quot;scribes&quot; that listen to visits and write the notes, the Washington Post reported on 26 December. One patient mentio">
+<link rel="canonical" href="https://themorningai.com/issues/2026-12-29.html">
+<style>
+  :root { --ink:#16140f; --paper:#faf6ee; --accent:#d9480f; --muted:#6b645c; --line:#d9d0c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  .sans { font-family:system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .topbar { display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid var(--ink); padding:10px 0; font:600 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  .masthead { text-align:center; padding:26px 0 14px; border-bottom:4px double var(--ink); }
+  .masthead h1 { margin:0; font:700 clamp(40px,8vw,72px)/1 Georgia, serif; letter-spacing:-1.5px; }
+  .masthead h1 em { color:var(--accent); font-style:normal; }
+  .masthead p { margin:10px 0 0; color:var(--muted); font:italic 17px Georgia, serif; }
+  .sample { background:#fff1de; border:1px dashed var(--accent); color:#7a3a05; font:13px system-ui, sans-serif; padding:8px 12px; margin:20px 0 0; text-align:center; }
+  .kicker { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .lead { padding:30px 0; border-bottom:1px solid var(--ink); }
+  .lead h2 { font:700 clamp(30px,5vw,46px)/1.12 Georgia, serif; margin:0 0 14px; letter-spacing:-.5px; }
+  .lead .dek { font-size:21px; line-height:1.5; color:#2c2924; margin:0 0 14px; max-width:720px; }
+  .why { border-left:3px solid var(--accent); padding:2px 0 2px 14px; color:#2c2924; font-size:17px; max-width:720px; }
+  .why b { font:700 12px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); display:block; }
+  .src { font:13px system-ui, sans-serif; margin-top:10px; }
+  .src a { color:var(--muted); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; }
+  .story { padding:24px 0; border-bottom:1px solid var(--line); }
+  .col:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .col:last-child { padding-left:28px; }
+  .story h3 { font:700 24px/1.2 Georgia, serif; margin:0 0 8px; }
+  .story p { margin:0 0 8px; font-size:17px; }
+  .story .why { font-size:15px; }
+  .extras { display:grid; grid-template-columns:1fr 1fr; gap:0; border-top:4px double var(--ink); margin-top:30px; }
+  .extra { padding:22px 0; }
+  .extra:first-child { padding-right:28px; border-right:1px solid var(--line); }
+  .extra:last-child { padding-left:28px; }
+  .extra h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .extra .big { font:700 44px/1 Georgia, serif; margin:0 0 6px; }
+  .extra p { margin:0; font-size:16px; }
+  .tool { border:1px solid var(--ink); background:#fff; padding:22px 24px; margin:28px 0 0; }
+  .tool h4, .fact h4 { font:700 12px system-ui, sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 8px; }
+  .tool h3 { font:700 28px/1.2 Georgia, serif; margin:0 0 10px; }
+  .tool p { margin:0 0 8px; font-size:17px; max-width:720px; }
+  .tool .meta { font:600 14px system-ui, sans-serif; color:var(--muted); }
+  .tool .go { font:600 15px system-ui, sans-serif; }
+  .fact { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:18px 0; margin:24px 0 0; }
+  .fact p { margin:0; font:italic 19px/1.5 Georgia, serif; max-width:760px; }
+  .coming { text-align:center; border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); padding:14px 0; margin:10px 0 0; font:italic 17px Georgia, serif; color:var(--muted); }
+  nav.archive { text-align:center; font:600 13px system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; margin:18px 0 0; }
+  a { color:var(--accent); }
+  footer { padding:22px 0 44px; color:var(--muted); font:13px/1.5 system-ui, sans-serif; text-align:center; }
+  @media (max-width:700px) {
+    .grid, .extras { grid-template-columns:1fr; }
+    .col:first-child, .col:last-child, .extra:first-child, .extra:last-child { padding-left:0; padding-right:0; border-right:0; }
+    .topbar span:last-child { display:none; }
+  }
+  @media (min-width:1000px) {
+    .wrap { max-width:1180px; }
+    main { display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); grid-template-areas:"l l l m m m m m m r r r" "t t t t c c c c n n n n" "f f f f f f f f f f f f"; }
+    .grid, .extras { display:contents; }
+    .lead { grid-area:m; padding:28px 30px; border-bottom:0; }
+    .lead h2 { font-size:clamp(38px,4vw,52px); }
+    .lead .dek, .lead .why { max-width:none; }
+    .col:first-child { grid-area:l; padding:4px 24px 0 0; }
+    .col:last-child { grid-area:r; padding:4px 0 0 24px; border-left:1px solid var(--line); }
+    .story:last-child { border-bottom:0; }
+    .story h3 { font-size:20px; }
+    .story p { font-size:15px; line-height:1.5; }
+    .story .why { font-size:14px; line-height:1.5; }
+    .tool, .extra { border-top:4px double var(--ink); }
+    .tool { grid-area:t; margin:0; border-width:4px 1px 0 0; border-style:double solid solid; border-color:var(--ink) var(--line); background:#f1eadb; padding:22px 24px; }
+    .tool h3 { font-size:24px; }
+    .extra { padding:22px 26px; }
+    .extra:first-child { grid-area:c; border-right:1px solid var(--line); }
+    .extra:last-child { grid-area:n; padding-right:0; border-right:0; }
+    .fact { grid-area:f; margin:0; border:0; border-top:1px solid var(--ink); padding:22px 0; text-align:center; }
+    .fact p { margin:0 auto; max-width:820px; }
+    .coming, nav.archive { grid-column:1 / -1; }
+  }
+  figure.pic { margin:0 0 14px; }
+  figure.pic img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; background:#e8e0d0; }
+  figure.pic figcaption { font:12px/1.4 system-ui, sans-serif; color:var(--muted); margin-top:5px; }
+  figure.pic figcaption a { color:var(--muted); }
+  /* Columns always end level: photos grow to take up any spare height. */
+  @media (min-width:701px) {
+    .col, .story { display:flex; flex-direction:column; }
+    .story { flex:1 0 auto; }
+    .story > .src { margin-top:auto; padding-top:10px; }
+    .story figure.pic { flex:1 0 auto; display:flex; flex-direction:column; }
+    figure.pic img { flex:1 0 auto; }
+  }
+  @media (min-width:1000px) {
+    .lead { display:flex; flex-direction:column; }
+    .lead figure.pic { flex:1 0 auto; display:flex; flex-direction:column; }
+    /* No lead photo: the tool box moves under the lead and fills the middle column. */
+    main.nophoto { grid-template-rows:auto 1fr; grid-template-areas:"l l l m m m m m m r r r" "l l l t t t t t t r r r" "c c c c c c n n n n n n" "f f f f f f f f f f f f"; }
+    main.nophoto .tool { border-width:1px 0 0; border-style:solid; border-color:var(--ink); }
+  }
+</style>
+<script data-goatcounter="https://tmai.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>Tuesday, 29 December 2026</span><span>Five stories. Two minutes.</span></div>
+  <header class="masthead">
+    <h1><a href=".././" style="color:inherit;text-decoration:none">The Morning <em>AI</em></a></h1>
+    <p>Everything in AI worth knowing before your coffee gets cold.</p>
+  </header>
+  <main>
+<article class="lead">
+<div class="kicker">Top story</div>
+<figure class="pic"><img src="../images/2026-12-29-lead.jpg" alt="An empty doctor&#x27;s exam room with a padded table, a chair and wall-mounted instruments" loading="lazy"><figcaption>A doctor&#x27;s exam room, not one from the story &middot; <a href="https://commons.wikimedia.org/wiki/File:Exam_room_in_a_doctor%27s_office.jpg" rel="noopener">Harrison Keely / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> &middot; cropped</figcaption></figure><h2>Your doctor&#x27;s AI note-taker may be adding to your bill</h2>
+<p class="dek">About a third of US doctors now use AI &quot;scribes&quot; that listen to visits and write the notes, the Washington Post reported on 26 December. One patient mentioned trying for a baby at a yearly checkup and was billed over 700 dollars, including for a test she never had. Mass General Brigham is cancelling it but denies overbilling. A University of California study estimated 3,044 dollars in extra billing per doctor yearly. It did not show the extra was unjustified.</p>
+<div class="why"><b>Why it matters</b>Ask whether an AI is taking notes. You can say no, the Post says. At a free checkup, ask before raising an extra problem whether it will count as a separate visit. Then read the bill, and query any test you do not remember having.</div>
+<div class="src">Source: <a href="https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html" rel="noopener">Washington Post, via Yahoo News</a> &middot; <a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2843524" rel="noopener">Study in JAMA Network Open</a></div>
+</article>
+<section class="grid">
+<div class="col">
+<article class="story">
+<div class="kicker">Scams, security and privacy</div>
+<figure class="pic"><img src="../images/2026-12-29-1.jpg" alt="A closed laptop wrapped in a rusty chain and padlock on red paving" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Locked_computer_laptop.jpg" rel="noopener">Santeri Viinamäki / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> &middot; cropped</figcaption></figure><h3>Anthropic pulls a hidden device check from its Claude desktop app</h3>
+<p>Outside developers found the check, which gathered hardware IDs, antivirus status and more. Anthropic says the fraud test reached fewer than 10% of personal accounts using the app, never read chats, and was broader than it needed to be.</p>
+<div class="why"><b>Why it matters</b>The test is off and the data is being deleted, Anthropic says. Update the desktop app to clear the leftover code. Phone updates will follow.</div>
+<div class="src">Source: <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" rel="noopener">Anthropic&#x27;s notice</a> &middot; <a href="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" rel="noopener">The Next Web</a></div>
+</article>
+<article class="story">
+<div class="kicker">Everyday tech</div>
+<figure class="pic"><img src="../images/2026-12-29-2.jpg" alt="Cars driving under red and green lane signals onto a large green steel bridge" loading="lazy"><figcaption>Lane signals on Montreal&#x27;s Jacques Cartier Bridge, not the lights in the story &middot; <a href="https://commons.wikimedia.org/wiki/File:Jacques_Cartier_Bridge_traffic.jpg" rel="noopener">Charles Hoffman from New York, United States / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener">CC BY-SA 2.0</a> &middot; cropped</figcaption></figure><h3>AI traffic lights meet Christmas shoppers, and the shoppers lose</h3>
+<p>Smart lights in Saint-Jérôme, near Montreal, left drivers stuck outside Walmart and Costco on 22 December. One resident queued for an hour. The city says traffic beat forecasts and it has adjusted the system, a pilot covering 11 junctions.</p>
+<div class="why"><b>Why it matters</b>Similar lights cut average waits by 22% in Kirkland, another Montreal suburb, Tom&#x27;s Hardware reports. Just perhaps not on the last Tuesday before Christmas.</div>
+<div class="src">Source: <a href="https://www.noovo.info/nouvelles/transport/article/les-nouveaux-feux-de-circulation-synchronises-par-ia-causent-des-embouteillages-a-saint-jerome/" rel="noopener">Noovo Info (in French)</a> &middot; <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program" rel="noopener">Tom&#x27;s Hardware</a></div>
+</article>
+</div>
+<div class="col">
+<article class="story">
+<div class="kicker">Creators and culture</div>
+<figure class="pic"><img src="../images/2026-12-29-3.jpg" alt="A row of weathered wooden Old West shopfronts under a blue sky" loading="lazy"><figcaption>A western film set in Tabernas, Spain, not from this film &middot; <a href="https://commons.wikimedia.org/wiki/File:Fort_Bravo_-_Cinema_Studios_(Tabernas)_-_003_(30661588696).jpg" rel="noopener">Luis Rogelio HM / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener">CC BY-SA 2.0</a> &middot; cropped</figcaption></figure><h3>Netflix edits a mocked shot in David Fincher&#x27;s Cliff Booth film</h3>
+<p>Viewers mocked two men riding backwards on a wagon and blamed AI. In the Netflix version they are gone, Entertainment Weekly reported. Fincher has said he used AI elsewhere in the film, but nobody has confirmed it made this shot.</p>
+<div class="why"><b>Why it matters</b>Streaming films can change after release, without notice. If you want to check, the shot comes about 43 minutes in. The wagon now drives itself.</div>
+<div class="src">Source: <a href="https://www.aol.com/articles/netflix-alters-apparent-ai-shot-235730000.html" rel="noopener">Entertainment Weekly, via AOL</a> &middot; <a href="https://yahoo.com/entertainment/movies/articles/netflix-quietly-removed-widely-mocked-191017133.html" rel="noopener">Digital Trends, via Yahoo</a></div>
+</article>
+<article class="story">
+<div class="kicker">Rules and courts</div>
+<figure class="pic"><img src="../images/2026-12-29-4.jpg" alt="A person with dark hair, seen from behind, wearing a phone headset at a desk" loading="lazy"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Telephone_Headset.jpg" rel="noopener">Panelxf / Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a> &middot; cropped</figcaption></figure><h3>Californians get a right to reach a human, not just a chatbot</h3>
+<p>From 1 January, companies with over 500 million dollars in yearly revenue may not pass off customer service chatbots as human. In business hours, they must try to connect you to a person within 15 minutes or book a callback.</p>
+<div class="why"><b>Why it matters</b>In California, ask plainly for a human agent. You cannot sue under this law yourself: only public prosecutors can enforce it. Hospitals are partly exempt.</div>
+<div class="src">Source: <a href="https://calmatters.digitaldemocracy.org/bills/b-29278" rel="noopener">CalMatters Digital Democracy</a> &middot; <a href="https://www.yahoo.com/news/politics/articles/15-laws-californians-must-start-130000907.html" rel="noopener">San Francisco Chronicle, via Yahoo News</a></div>
+</article>
+</div>
+</section>
+<section class="extras">
+<div class="extra">
+<h4>Worth a click</h4>
+<p><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2843524" rel="noopener">Read the study on AI scribes and billing</a>. The original paper behind the 3,044 dollar figure, covering 1.2 million visits at UCSF Health. It is short, and frank about what it cannot prove.</p>
+</div>
+<div class="extra">
+<h4>Number of the day</h4>
+<div class="big">Nearly 19,000</div>
+<p>Software security flaws identified so far this December, up from about 5,400 a year earlier, according to research group Epoch AI, cited by TechCrunch. Install those updates.</p><div class="src">Source: <a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/" rel="noopener">TechCrunch</a></div>
+</div>
+</section>
+<section class="tool">
+<h4>Tool of the day</h4>
+<h3>FutureMe</h3>
+<p>Write an email to yourself and choose the day it arrives, from months to decades away. Good for resolutions, since next December&#x27;s you will know how they went. Pick &quot;private&quot; unless you want strangers reading it, and confirm your email address or it will not be delivered.</p>
+<p class="meta">Good for: Anyone making New Year promises &middot; Price: Free with ads. Optional paid Premium removes them and adds photos</p>
+<p class="go"><a href="https://www.futureme.org/" rel="noopener">Write to future you</a></p>
+<div class="src">Source: <a href="https://www.futureme.org/" rel="noopener">FutureMe</a> &middot; <a href="https://api.futureme.org/faq" rel="noopener">FutureMe FAQ</a></div>
+</section>
+<section class="fact">
+<h4>Small but true</h4>
+<p>On 31 December 2008, Microsoft&#x27;s 30GB Zune music players froze en masse. Their clocks could not cope with the last day of a leap year. Microsoft&#x27;s official advice: let the battery run flat and wait for January.</p>
+<div class="src">Source: <a href="https://www.computerworld.com/article/2529992/zune-chokes-on-leap-year-bug.html" rel="noopener">Computerworld</a></div>
+</section>
+    <div class="coming">A new issue every morning. Bookmark this page.</div>
+    <nav class="archive"><a href="../archive/">Past issues</a></nav>
+  </main>
+  <footer>The Morning AI is an independent daily AI brief. Summaries are written with AI assistance and link to their sources. Always check the source before you rely on it.<br>Contact: <a href="mailto:netyanna@proton.me" style="color:inherit">netyanna@proton.me</a></footer>
+</div>
+</body>
+</html>
