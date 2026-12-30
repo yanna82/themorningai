@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-30",
+  "lead": {
+    "headline": "PlayStation's privacy policy lets Sony train AI on your data",
+    "dek": "Sony spent Christmas week emailing PlayStation users about a new global privacy policy. It lets the company use personal information to develop and train AI, Quartz reported on 29 December. The change took effect on 29 September, so the notice came about three months late. The policy also covers voice and text messages and gameplay recordings, PC Gamer says, though neither report shows which data has actually gone into AI. PC Gamer looked for an opt-out and found none.",
+    "why": "You can trim what Sony collects, even if you cannot refuse the AI part. In your account's privacy settings, limit the data you share and switch off personalised content. You can also ask Sony for a copy of your data. Neither report says these steps stop AI training.",
+    "sources": [
+      {
+        "label": "Quartz",
+        "url": "https://qz.com/what-sonys-ai-privacy-policy-covers"
+      },
+      {
+        "label": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/"
+      }
+    ],
+    "image": {
+      "src": "images/2026-12-30-lead.jpg",
+      "alt": "A white and black PlayStation 5 controller on a dark surface",
+      "credit": "Xephuwu / Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:KontrolerDualSense.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "cropped"
+    }
+  },
+  "stories": [
+    {
+      "tag": "Models and labs",
+      "headline": "Hackers stole code for two Gemini models over Christmas, Google says",
+      "text": "Google said on 29 December that an attacker used a flaw involving an employee credential to enter a test system on 24 and 25 December. Code for Gemini 4 Hydrogen and Carbon was taken. Google has not said how much.",
+      "why": "Google says it sees no sign that user data was reached. Be wary of any email urging you to \"secure your Gemini account\" now.",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-30-1.jpg",
+        "alt": "Glass and purple office building numbered 43 beside a curving path",
+        "caption": "Google's headquarters in Mountain View, California",
+        "credit": "Runner1928 / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Googleplex_building_43.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Everyday tech",
+      "headline": "Waymo cars can now drive with nobody inside in Pennsylvania",
+      "text": "The state gave its first driverless approval on 28 December. Waymo says empty cars will start in Philadelphia within weeks, with Pittsburgh next. Freeways are off limits, and paid rides still need separate approvals, one of which could take months.",
+      "why": "You may see an empty car before you can hail one. Towns must get at least 10 days' notice before driverless trips begin.",
+      "sources": [
+        {
+          "label": "WTAE Pittsburgh",
+          "url": "https://www.wtae.com/article/waymo-driverless-vehicles-allegheny-county/74810001"
+        },
+        {
+          "label": "FOX 29, via Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/waymo-approved-driverless-vehicle-operations-225445581.html"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-30-2.jpg",
+        "alt": "A white Waymo car with roof sensors parked on a sunny street lined with palms",
+        "caption": "A Waymo car in San Francisco, not Pennsylvania",
+        "credit": "4300streetcar / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Waymo_Jaguar_I-Pace_in_San_Francisco_January_2026.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Work and money",
+      "headline": "AI has job seekers going back to shaking hands",
+      "text": "Recruiters now handle over 300 applications per hire, triple the 2021 level, hiring platform Ashby says. With AI writing applications and AI sorting them, some applicants are returning to job fairs, Scripps News reported on 29 December.",
+      "why": "Keep applying online, one career expert advises, but plan a way to meet a person for each job you really want.",
+      "sources": [
+        {
+          "label": "Scripps News, via KKTV",
+          "url": "https://kktv.com/science-and-tech/artificial-intelligence/tired-of-sending-resumes-into-the-void-ai-is-driving-job-seekers-back-to-in-person-job-fairs"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-30-3.jpg",
+        "alt": "A crowd of visitors standing at recruitment stands in a large hall",
+        "caption": "A job fair in Nuremberg, Germany, not one from the report",
+        "credit": "U.S. Army USAGA by Jacqueline Haderlein / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Jobmesse_(Job_Fair)_Nurnberg_(7713577).jpg",
+        "license": "Public domain",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Creators and culture",
+      "headline": "Clark Gable has a new series, 66 years after his death",
+      "text": "An AI version of the actor, who died in 1960, stars in a December miniseries on the phone app Shortical, AFP reported on 29 December. An AI Bettie Page appears too. Both estates gave permission.",
+      "why": "Expect more familiar faces in new roles. Before you share a clip of a late star, check whether the family agreed to it.",
+      "sources": [
+        {
+          "label": "AFP, via Malay Mail",
+          "url": "https://malaymail.com/news/showbiz/2026/12/29/hollywood-warms-to-ai-as-film-industry-rethinks-technology-video/248745"
+        },
+        {
+          "label": "Deadline, via Yahoo",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/clark-gable-set-first-screen-022647676.html"
+        }
+      ],
+      "image": {
+        "src": "images/2026-12-30-4.jpg",
+        "alt": "Black and white film still of Clark Gable in a hat, chewing something, beside Claudette Colbert",
+        "caption": "The real Clark Gable, with Claudette Colbert, in It Happened One Night (1934)",
+        "credit": "Unknown author / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Clark_Gable_and_Claudette_Colbert_in_It_Happened_One_Night.jpg",
+        "license": "Public domain",
+        "changes": "cropped"
+      }
+    }
+  ],
+  "tool": {
+    "name": "Terms of Service; Didn't Read",
+    "text": "Volunteers read the small print for you. Look up a service for a grade from A to E, with its good and bad points. Google and Facebook both get an E. Many services have no grade yet, and the project says its method is still being tested.",
+    "good_for": "Anyone about to click \"I agree\"",
+    "price": "Free, funded by donations",
+    "url": "https://tosdr.org/en",
+    "label": "Look up a service",
+    "sources": [
+      {
+        "label": "ToS;DR",
+        "url": "https://tosdr.org/en"
+      },
+      {
+        "label": "How the grades work",
+        "url": "https://tosdr.org/classification"
+      }
+    ]
+  },
+  "fact": {
+    "text": "Bluetooth is named after a Viking-age king with a dead, blue-grey tooth. Harald Bluetooth united Denmark and Norway in 958. The name was only a placeholder until marketing found something better. The logo is his initials, in runes.",
+    "sources": [
+      {
+        "label": "Bluetooth SIG",
+        "url": "https://bluetooth.com/about-us/bluetooth-origin/"
+      }
+    ]
+  },
+  "click": {
+    "label": "See how AI finds heart risk in ordinary scans",
+    "url": "https://oxfordbrc.nihr.ac.uk/standard-non-contrast-ct-scans-reveal-hidden-coronary-inflammation-research-shows/",
+    "text": "Oxford researchers' account, from November, of a 19,110-patient study. AI spotted hidden inflammation that standard scoring misses. They say more research is needed before wide use in screening."
+  },
+  "number": {
+    "value": "Fourth",
+    "context": "Wyoming's place among US states declaring an emergency after AI-assisted cyberattacks, officials say. Some personal data was taken. Residents should check that state web addresses end in .wyo.gov.",
+    "sources": [
+      {
+        "label": "Wyoming Public Media",
+        "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+      }
+    ]
+  }
+}
