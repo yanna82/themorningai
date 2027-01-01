@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-01",
+  "lead": {
+    "headline": "Ski giant Vail's hack exposed 8.9 million email addresses, and some birthdays",
+    "dek": "Vail Resorts runs 42 ski areas in the US, Canada, Australia and Switzerland. Hackers published its stolen files on 6 December, and breach tracker Have I Been Pwned has now counted 8.9 million email addresses in them, BleepingComputer reported on 31 December. Some records also hold names, birth dates, Epic Pass purchases, partial card details and even estimated income. Vail told staff the intrusion was contained. It had posted no public notice when BleepingComputer checked.",
+    "why": "Ever bought a lift pass from Vail? Type your email into haveibeenpwned.com, which is free. Be wary of any message about your Epic Pass, a refund or a payment problem, even one that knows your birthday. Go to the resort's site yourself rather than tapping the link.",
+    "sources": [
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+      },
+      {
+        "label": "Have I Been Pwned",
+        "url": "https://haveibeenpwned.com/Pwnedwebsites"
+      }
+    ],
+    "image": {
+      "src": "images/2027-01-01-lead.jpg",
+      "alt": "A lone skier in a yellow jacket coming down a wide, snowy slope lined with fir trees",
+      "credit": "Brendan Gray / Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Powder_Day_Vail_Colorado_USA.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "cropped",
+      "caption": "A powder day at Vail, Colorado"
+    }
+  },
+  "stories": [
+    {
+      "tag": "Creators and culture",
+      "headline": "The 1931 Frankenstein film and two Nancy Drews are free to reuse",
+      "text": "US copyright on most 1931 works ended today, says Duke University's annual list. Also on it: the 1931 Dracula film, Chaplin's City Lights, Agatha Christie's The Sittaford Mystery and the song \"All of Me\", though not later recordings.",
+      "why": "In the US, you can copy, remix or film the 1931 versions. Later remakes stay protected, and other countries have their own dates.",
+      "sources": [
+        {
+          "label": "Duke Law School",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2027"
+        }
+      ],
+      "image": {
+        "src": "images/2027-01-01-1.jpg",
+        "alt": "Black and white film still of Frankenstein's monster kneeling by a lake beside a small girl holding flowers",
+        "credit": "Unknown author / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Frankenstein_and_Maria.jpg",
+        "license": "Public domain",
+        "changes": "cropped",
+        "caption": "Boris Karloff and Marilyn Harris in Frankenstein (1931)"
+      }
+    },
+    {
+      "tag": "Everyday apps",
+      "headline": "How to make the Gemini pop-ups in Google Docs go away",
+      "text": "Tired of a box offering to write for you? In a document, click Gemini in the top menu, choose \"bottom bar preferences\" and switch the bar off, TechCrunch explained on 30 December. Google keeps testing features, so others may appear.",
+      "why": "Gmail's settings can turn off smart features more widely. You may lose handy ones too, such as flights added to your calendar.",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+        }
+      ],
+      "image": {
+        "src": "images/2027-01-01-2.jpg",
+        "alt": "Hands typing on a laptop on someone's lap, with an alarm clock resting beside the keyboard",
+        "credit": "Shixart1985 / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Hands_are_typing_on_a_laptop_keyboard_while_a_clock_rests_next_to_the_device.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "Minnesota health insurers can no longer let AI refuse your treatment",
+      "text": "From today, a health professional must make any decision to deny prior authorization, the approval insurers require before some care. AI may still process requests. The law sets no penalty for breaking it, KSTP reported on 31 December.",
+      "why": "It covers plans sold or renewed from today. If you are refused, ask who made the decision, and ask for the reason in writing.",
+      "sources": [
+        {
+          "label": "KSTP",
+          "url": "https://kstp.com/accountability/ai-cannot-deny-healthcare-coverage-starting-in-the-new-year/"
+        }
+      ],
+      "image": {
+        "src": "images/2027-01-01-3.jpg",
+        "alt": "A domed white stone building behind a wide, snow-covered lawn",
+        "credit": "Tony Webster from Minneapolis, Minnesota, United States / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Winter_at_the_Minnesota_State_Capitol,_Saint_Paul_MNLEG_(26610790928).jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "changes": "cropped",
+        "caption": "Minnesota's State Capitol in Saint Paul"
+      }
+    },
+    {
+      "tag": "Models and labs",
+      "headline": "Two Xiaomi robots folded 3,294 boxes in 20 hours, the company says",
+      "text": "They worked nonstop in its car factory, Xiaomi says, running a new AI model it described on 30 December. Elsewhere they struggled: across 48 tasks in unfamiliar places, the model succeeded 54% of the time. With tools, it managed 28%.",
+      "why": "Repeating one job is not the same as coping with your kitchen. When a robot video impresses you, look for the failure rate.",
+      "sources": [
+        {
+          "label": "Xiaomi Robotics",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+        }
+      ],
+      "image": {
+        "src": "images/2027-01-01-4.jpg",
+        "alt": "Head and shoulders of a shiny white humanoid robot wearing dark glasses",
+        "credit": "Humanrobo / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:TOPIO_3_3.JPG",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "changes": "cropped",
+        "caption": "TOPIO, an older humanoid robot, not one of Xiaomi's"
+      }
+    }
+  ],
+  "tool": {
+    "name": "Standard Ebooks",
+    "text": "Out-of-copyright books, proofread and properly typeset by volunteers, with decent covers. Pick a title, then the file for your Kindle, Kobo or other reader. Kindle owners must use a cable or the Kindle's own browser, because emailing the file will not work.",
+    "good_for": "Anyone who resolved to read more",
+    "price": "Free, with optional donations",
+    "url": "https://standardebooks.org/",
+    "label": "Browse the books",
+    "sources": [
+      {
+        "label": "Standard Ebooks",
+        "url": "https://standardebooks.org/"
+      },
+      {
+        "label": "How to load the books",
+        "url": "https://standardebooks.org/help/how-to-use-our-ebooks"
+      }
+    ]
+  },
+  "fact": {
+    "text": "On New Year's Day 2000, a millennium countdown page for the US Naval Observatory, keeper of an official master clock, gave the year as 19100. It took 45 minutes to fix. The clock itself was fine.",
+    "sources": [
+      {
+        "label": "Computerworld",
+        "url": "https://www.computerworld.com/article/1372130/y2k-glitch-a-black-eye-for-naval-observatory.html"
+      }
+    ]
+  },
+  "click": {
+    "label": "See what else became free today",
+    "url": "https://cspd.law.duke.edu/publicdomainday/2027",
+    "text": "Duke's full guide to the class of 1931, from Dalí's melting clocks to early Mickey Mouse cartoons. It is frank about the exceptions, which are many."
+  },
+  "number": {
+    "value": "103 minutes",
+    "context": "Length of a fan's AI-made Demon Slayer film, posted on 26 December. It passed 17 million views before Sony had it removed, TheWrap reports. The fan's verdict: \"expensive lesson\".",
+    "sources": [
+      {
+        "label": "TheWrap",
+        "url": "https://www.thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown/"
+      },
+      {
+        "label": "Deadline, via Yahoo",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/sony-music-entertainment-japan-pulls-200740963.html"
+      }
+    ]
+  }
+}
