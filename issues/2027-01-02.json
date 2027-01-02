@@ -1,0 +1,173 @@
+{
+  "date": "2027-01-02",
+  "lead": {
+    "headline": "Some Italian bank apps are off until Monday after a Christmas cyberattack",
+    "dek": "CSE, which runs computer systems for 223 Italian banks, was attacked at Christmas. About five million customers were locked out of online banking, The Record reported on 31 December. CSE then planned to keep online services off until 4 January. Its chief says no money or customer data was stolen, and that the attack came \"via AI\". At least 18 banks in six European countries have restricted services in two weeks, though some did so as a precaution.",
+    "why": "One affected bank, Banca Popolare Pugliese, says its app returns on Monday at 07:00, and that cash machines and card terminals still work. Wherever you live, carry your physical card, know your PIN and keep a little cash at home. Ignore any message offering to \"unlock\" your account.",
+    "sources": [
+      {
+        "label": "The Record",
+        "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+      },
+      {
+        "label": "Banca Popolare Pugliese",
+        "url": "https://www.bpp.it/"
+      }
+    ],
+    "image": {
+      "src": "images/2027-01-02-lead.jpg",
+      "alt": "Large pale stone palace with arched windows and palm trees in front",
+      "caption": "The Bank of Italy's headquarters in Rome, not one of the banks affected",
+      "credit": "Carlo Raso / Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Banca_d%E2%80%99Italia,_Palazzo_Koch,_Roma_(2015).jpg",
+      "license": "Public domain",
+      "changes": "cropped"
+    }
+  },
+  "stories": [
+    {
+      "tag": "Everyday apps",
+      "headline": "Gmail will stop collecting your Yahoo and Outlook mail this month",
+      "text": "Two features end in January: Gmailify, and \"Check mail from other accounts\", which pulls outside mail into Gmail on the web. Messages already imported will stay. Google has not named the day, Android Authority reported on 27 December.",
+      "why": "Use either one? Set up automatic forwarding from the old account, or add that account to the Gmail phone app.",
+      "sources": [
+        {
+          "label": "Gmail Help",
+          "url": "https://support.google.com/mail/answer/17101213?hl=en"
+        },
+        {
+          "label": "Android Authority",
+          "url": "https://www.androidauthority.com/gmail-pop-support-gmailify-ending-january-3750007/"
+        }
+      ],
+      "image": {
+        "src": "images/2027-01-02-1.jpg",
+        "alt": "A hand opening a small metal post office box stuffed with envelopes",
+        "credit": "United States Postal Service / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:USPS_Post_office_boxes_1.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Rules and courts",
+      "headline": "Indian court throws out a ruling after spotting signs of AI",
+      "text": "A lower court had backed a travel agency over 640 cancelled Akasa Air tickets. Delhi's High Court found the same cases described in conflicting ways, PTI reported on 30 December. Judges may use AI, it said, but must check everything.",
+      "why": "The case must now be decided again. If AI drafts something you will sign, open every source it cites first.",
+      "sources": [
+        {
+          "label": "PTI, via Deccan Herald",
+          "url": "https://deccanherald.com/india/delhi/delhi-high-court-sets-aside-commercial-court-verdict-against-akasa-air-over-use-of-ai-by-judicial-officer-4271763"
+        },
+        {
+          "label": "Delhi High Court",
+          "url": "https://delhihighcourt.nic.in/app/showFileJudgment/PMS16122026RFAC2842026_152152.pdf"
+        }
+      ],
+      "image": {
+        "src": "images/2027-01-02-2.jpg",
+        "alt": "White, orange and purple Akasa Air plane on a runway",
+        "caption": "An Akasa Air plane. The dispute was over cancelled tickets",
+        "credit": "Krish Aarush / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Akasa_Air_737_max_8-200.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Chips, energy and data centres",
+      "headline": "US clears a second plan for data centres in space",
+      "text": "Startup Starcloud may launch up to 88,000 satellites that do AI computing in orbit, Engadget reported on 31 December. It has until the end of 2040 to finish. About 14,500 satellites circle Earth today, SiliconANGLE says.",
+      "why": "Nothing changes overhead tonight. But astronomers warn that huge fleets leave bright streaks across telescope images, so enjoy the dark skies you have.",
+      "sources": [
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+        },
+        {
+          "label": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/"
+        }
+      ],
+      "image": {
+        "src": "images/2027-01-02-3.jpg",
+        "alt": "Telescope image in tiles, with white satellite streaks crossing a field of stars",
+        "caption": "Trails left by Starlink satellites, not Starcloud's",
+        "credit": "CTIO/NOIRLab/NSF/AURA/DECam DELVE Survey / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Imaged_from_CTIO.jpeg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "changes": "cropped"
+      }
+    },
+    {
+      "tag": "Models and labs",
+      "headline": "AI is inventing maths that even mathematicians find strange",
+      "text": "OpenAI says its agents used a new idea, \"tensor geometry\", to prove the Riemann hypothesis, a famous puzzle from 1859. Computer checks passed, The Next Web reported on 1 January, but the paper has not been peer reviewed.",
+      "why": "Maths suits AI because computers can check the answers. Your chatbot's advice on health or money comes with no such check.",
+      "sources": [
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/tensor-geometry-openai-ai-new-maths-theory"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        }
+      ],
+      "image": {
+        "src": "images/2027-01-02-4.jpg",
+        "alt": "An old blackboard covered in chalk formulas",
+        "credit": "Roman Mager roman_lazygeek / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "changes": "cropped"
+      }
+    }
+  ],
+  "tool": {
+    "name": "Kiwix",
+    "text": "Wikipedia without the internet. Install the reader, download a library from its catalogue, then search and read it anywhere. Full versions take a lot of space, so start small: the \"mini\" edition keeps only introductions and fact boxes, and is about 95% smaller.",
+    "good_for": "Long flights, patchy signal and power cuts",
+    "price": "Free, funded by donations and grants",
+    "url": "https://get.kiwix.org/en/solutions/applications/kiwix-reader/",
+    "label": "Get the reader",
+    "sources": [
+      {
+        "label": "Kiwix",
+        "url": "https://get.kiwix.org/en/solutions/applications/kiwix-reader/"
+      },
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id997079563"
+      }
+    ]
+  },
+  "fact": {
+    "text": "The earliest documented password theft was by a student who wanted more computer time. In 1962, Allan Scherr got an MIT machine to print everyone's passwords. He confessed to the lab's director some 25 years later, and kept his PhD.",
+    "sources": [
+      {
+        "label": "Wired, via Gizmodo",
+        "url": "https://gizmodo.com/the-world-s-first-computer-password-it-was-useless-too-5879856"
+      }
+    ]
+  },
+  "click": {
+    "label": "See how AI designs a better flaw",
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "text": "MIT's own account of using AI to place tiny defects in materials for fusion magnets. It worked in simulation. Real experiments come next, the researchers hope."
+  },
+  "number": {
+    "value": "53%",
+    "context": "Share of US adults aged 18 to 24 who would refuse to engage with AI-made content, up from 43% a year earlier, according to a Bain survey.",
+    "sources": [
+      {
+        "label": "Fast Company",
+        "url": "https://www.fastcompany.com/91663008/gen-zs-hate-for-ai-grows-53-reject-ai-content-says-report"
+      }
+    ]
+  }
+}
